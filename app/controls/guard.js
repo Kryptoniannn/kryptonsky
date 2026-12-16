@@ -1,3 +1,5 @@
+const { appendFileSync } = require("node:fs");
+const { join } = require("node:path");
 const { setTimeout: wait } = require("node:timers/promises");
 const {
   controlMap,
@@ -45,7 +47,17 @@ function signature({ action, x, y, dy, text }, item) {
   if (action === "scroll") return JSON.stringify([action, dy]);
   return JSON.stringify([action, text]);
 }
-const stale = () => {
+function debugLog(site, detail) {
+  if (!process.env.OPENSKY_DEBUG_LOG) return;
+  try {
+    appendFileSync(
+      join(process.env.APPDATA || ".", "Opensky", "debug.log"),
+      JSON.stringify({ at: new Date().toISOString(), site, detail }) + "\n",
+    );
+  } catch {}
+}
+const stale = (site, detail) => {
+  debugLog(site, detail);
   throw Error("Paused · The target changed. Ask again.");
 };
 
@@ -101,11 +113,13 @@ class Guard {
   // the same name. Never replace it with a new snapshot at this position.
   async select(item) {
     const { signal } = this;
-    if (!(await this.access.run("matches", item.target))) stale();
+    if (!(await this.access.run("matches", item.target)))
+      stale("select-matches", item.name);
     signal.throwIfAborted();
     const frame = await this.read();
     signal.throwIfAborted();
-    if (!frame || hit([item], item.x, item.y) !== item) stale();
+    if (!frame || hit([item], item.x, item.y) !== item)
+      stale("select-hit", item.name);
     this.observation = { frame, map: [item] };
   }
   async point(text, language) {
@@ -169,10 +183,12 @@ class Guard {
     const frame = observation?.frame ?? (await this.read());
     if (!observation) this.observation = { frame, map: null };
     signal.throwIfAborted();
-    if (!frame) stale();
+    if (!frame) stale("before-no-frame", step.action);
     // A saved sequence can outlive the connection for which someone
     // reduced model prompts. Always review its sensitive steps.
+    let approved = false;
     if (review && (requireReview || this.asks(step, item))) {
+      approved = true;
       if (!(await this.approve({ step, item, frame, signal })))
         throw Error("Action cancelled");
       signal.throwIfAborted();
@@ -181,11 +197,16 @@ class Guard {
       await check(true);
     }
     // A target must still look as it did in the proposal after confirmation.
-    // This also protects unlabelled controls and apps with no accessibility API.
-    {
+    // This also protects unlabelled controls and apps with no accessibility
+    // API. When a named control was resolved and the user was not shown a
+    // proposal (reduced prompting), the semantic identity checks in
+    // press/recheck guard the action instead; pixel patches on animated
+    // screens only produce false pauses there.
+    if (!item ? click : approved) {
       const now = await this.read();
       signal.throwIfAborted();
-      if (!this.patchMatches(frame, now, step)) stale();
+      if (!this.patchMatches(frame, now, step))
+        stale("before-patch", step.action);
     }
     await check();
     if (!item) return { frame };
@@ -223,7 +244,7 @@ class Guard {
   }
   // A re-rendered web control gets a new native identity even though it is
   // visibly the same button. Accept one unambiguous equivalent (same
-  // window, name and role, center within ~2.5% of the screen width) instead
+  // window, name and role, center within ~6% of the screen width) instead
   // of pausing on the identity change alone.
   async resolve(target) {
     const bounds = this.bounds();
@@ -243,7 +264,7 @@ class Guard {
           item.name === name,
       )
       .map((item) => ({ item, d: Math.hypot(item.x - cx, item.y - cy) }))
-      .filter(({ d }) => d <= 25)
+      .filter(({ d }) => d <= 60)
       .sort((a, b) => a.d - b.d);
     if (!near.length) return null;
     if (near.length > 1 && near[1].d - near[0].d < 10) return null;
@@ -259,12 +280,17 @@ class Guard {
         resolved = await this.resolve(target);
         signal.throwIfAborted();
       }
-      if (!resolved) stale();
+      if (!resolved) stale("recheck-unresolved", target.control?.name);
     }
     signal.throwIfAborted();
-    const now = await this.read();
-    signal.throwIfAborted();
-    if (!this.patchMatches(frame, now, step)) stale();
+    // With a semantically matched/resolved control, identity already proves
+    // the target; only pixel-only clicks still need the patch comparison.
+    if (!target) {
+      const now = await this.read();
+      signal.throwIfAborted();
+      if (!this.patchMatches(frame, now, step))
+        stale("recheck-patch", step.action);
+    }
     return resolved;
   }
   async after(step, more) {

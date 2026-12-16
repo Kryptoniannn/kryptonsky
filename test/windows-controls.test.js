@@ -219,7 +219,7 @@ test("Windows bounds unresponsive helpers", async (t) => {
   t.mock.timers.enable({ apis: ["setTimeout"] });
   const child = bridge();
   const result = child.adapter.matches(target);
-  t.mock.timers.tick(1999);
+  t.mock.timers.tick(4500);
   assert.equal(child.killed, true);
   assert.equal(await result, false);
 });

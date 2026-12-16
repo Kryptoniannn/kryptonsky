@@ -432,6 +432,45 @@ test("recheck re-resolves a re-rendered control instead of pausing on identity a
     /changed/,
   );
 });
+test("reduced prompting skips pixel patches when a control is resolved", async () => {
+  const centered = setup({
+    reviewMode: () => "never",
+    screen: ["changed"],
+  });
+  await centered.guard.observe("before");
+  assert.deepEqual(await centered.guard.before(click, noop), {
+    pressed: true,
+  });
+  assert.deepEqual(centered.events, ["press"]);
+  const typing = setup({
+    reviewMode: () => "never",
+    screen: ["changed"],
+  });
+  await typing.guard.observe("before");
+  assert.deepEqual(
+    await typing.guard.before({ action: "type", text: "hi" }, noop),
+    { frame: "before" },
+  );
+  assert.deepEqual(typing.events, []);
+});
+test("recheck trusts a matched control over an animated patch", async () => {
+  const { guard } = setup({ screen: ["before", "changed"] });
+  await guard.observe("before");
+  const before = await guard.before({ ...click, x: 520 }, noop);
+  assert.equal(await guard.recheck(before, { ...click, x: 520 }), undefined);
+});
+test("recheck re-resolves a control that reflowed further away", async () => {
+  let calls = 0;
+  const { guard } = setup({
+    snapshot: () =>
+      view(calls++ ? { ...button, id: "reflowed", x: 610 } : button),
+    matches: () => false,
+  });
+  await guard.observe("before");
+  const before = await guard.before({ ...click, x: 520 }, noop);
+  const resolved = await guard.recheck(before, { ...click, x: 520 });
+  assert.equal(resolved.x, 550);
+});
 test("no progress stops a dependent batch and blocks even a slightly shifted repeat of a native press", async () => {
   const { guard, events } = setup();
   await guard.observe("before");

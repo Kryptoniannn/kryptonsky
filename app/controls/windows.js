@@ -61,7 +61,7 @@ public sealed class ActiveWindow {
   readonly CacheRequest cache = new CacheRequest();
   readonly TreeWalker walker = TreeWalker.ControlViewWalker;
   readonly Stopwatch timer = Stopwatch.StartNew();
-  int remaining = 512;
+  int remaining = 4096;
   AutomationElement target;
 
   static string Identity(AutomationElement element, string prefix) {
@@ -153,7 +153,7 @@ public sealed class ActiveWindow {
   }
 
   bool Done() {
-    return remaining <= 0 || timer.ElapsedMilliseconds >= 600 || controls.Count >= 96;
+    return remaining <= 0 || timer.ElapsedMilliseconds >= 1500 || controls.Count >= 96;
   }
 
   public void Walk() { Visit(root, 0); }
@@ -350,7 +350,7 @@ function createAdapter(start = process.platform === "win32" && spawn) {
         resolve(value);
       };
       const cancel = () => finish(failure);
-      const timeout = 1850,
+      const timeout = 4500,
         deadline = performance.now() + timeout;
       const timer = setTimeout(cancel, timeout);
       try {

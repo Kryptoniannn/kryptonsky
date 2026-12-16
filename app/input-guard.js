@@ -76,18 +76,37 @@ async function typeWindowsText(text, driver, check, delay) {
   const target = driver.active();
   for (const character of text) {
     await check();
-    if (!target) throw Error("Paused · The target changed. Ask again.");
+    if (!target) {
+      debugStale("type-no-target");
+      throw Error("Paused · The target changed. Ask again.");
+    }
     if (driver.active() !== target) {
       // Popups/IME can mirror or briefly steal the foreground. Recheck
       // once; only a persistent change stops the string.
       await delay(40);
       await check();
-      if (driver.active() !== target)
+      if (driver.active() !== target) {
+        debugStale("type-active-changed");
         throw Error("Paused · The target changed. Ask again.");
+      }
     }
     await driver.type(character);
     await delay(15);
   }
+}
+
+function debugStale(site) {
+  if (!process.env.OPENSKY_DEBUG_LOG) return;
+  try {
+    require("node:fs").appendFileSync(
+      require("node:path").join(
+        process.env.APPDATA || ".",
+        "Opensky",
+        "debug.log",
+      ),
+      JSON.stringify({ at: new Date().toISOString(), site }) + "\n",
+    );
+  } catch {}
 }
 
 // Windows fires on key down. Only keys held at the first sample may
