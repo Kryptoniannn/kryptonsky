@@ -343,4 +343,4 @@ I built KryptonSky with **[GPT-6.3 Astra](https://developers.openai.com/api/docs
 
 KryptonSky is an independent project. You can use, change and fork the app under the [MIT license](LICENSE). The desktop drivers, tests and artwork are here too. You don’t need an KryptonSky account or a private backend. Third-party tools, models and hosted services have their own terms. [Benchmark credits](demo/README.md#credits).
 
-Copyright 2026 Kryptoniannn. Portions copyright 2026 Saad Kamal and Opensky contributors; their MIT notice is kept in [LICENSE](LICENSE).
+Copyright 2026 Kryptoniannn.
