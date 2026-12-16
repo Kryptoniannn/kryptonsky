@@ -5,6 +5,7 @@ const { PassThrough } = require("node:stream");
 const { local, validate, tool } = require("../app/commands");
 const {
   openWindowsApp,
+  focusWindowsApp,
   safeAppQuery,
   matchStartApp,
   queryStartApps,
@@ -282,6 +283,44 @@ test("the Start Apps query is a fixed command parsed defensively", async () => {
   child.emit("close", 0);
   assert.deepEqual(await pending, [startList[0]]);
 });
+test("focus brings a running window forward through a fixed script", async () => {
+  const child = new EventEmitter();
+  child.stdin = new PassThrough();
+  child.stdin.lines = [];
+  child.stdin.on("data", (chunk) => child.stdin.lines.push(chunk.toString()));
+  let command;
+  const pending = focusWindowsApp("Illustrator", {
+    env: { SystemRoot: "C:\\Windows" },
+    run: (file, args, options) => {
+      command = { file, args, options };
+      return child;
+    },
+  });
+  assert.match(command.file, /powershell\.exe$/i);
+  assert.equal(command.options.shell, false);
+  assert.ok(!command.args.join(" ").includes("Illustrator"));
+  assert.match(command.args.at(-1), /SetForegroundWindow/);
+  assert.deepEqual(child.stdin.lines, ["Illustrator\n"]);
+  child.emit("close", 0);
+  await pending;
+  for (const [code, message] of [
+    [2, /is not running/],
+    [1, /Could not bring Illustrator to the front/],
+  ]) {
+    const failing = new EventEmitter();
+    failing.stdin = new PassThrough();
+    failing.stdin.on("error", () => {});
+    const result = focusWindowsApp("Illustrator", {
+      run: () => failing,
+    });
+    failing.emit("close", code);
+    await assert.rejects(result, message);
+  }
+  await assert.rejects(
+    focusWindowsApp("C:\\Apps\\Code.exe", { run: assert.fail }),
+    /Unsupported app/,
+  );
+});
 test(
   "Windows accepts plain app names for resolution and local opens",
   { skip: process.platform !== "win32" },
@@ -293,6 +332,13 @@ test(
       action: "open",
       text: "illustrator",
     });
+    assert.deepEqual(validate([{ action: "focus", text: "Illustrator" }]), [
+      { action: "focus", text: "illustrator" },
+    ]);
+    assert.throws(
+      () => validate([{ action: "focus", text: "C:\\Apps\\Code.exe" }]),
+      /Unsupported app/,
+    );
   },
 );
 

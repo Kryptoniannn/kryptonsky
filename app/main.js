@@ -42,7 +42,11 @@ const {
   whisperLanguage,
 } = require("./languages");
 const { LocalCommands, folders, programs, validate } = require("./commands");
-const { windowsApps, openWindowsApp } = require("./windows-apps");
+const {
+  windowsApps,
+  openWindowsApp,
+  focusWindowsApp,
+} = require("./windows-apps");
 const Live = require("./realtime");
 const { Gemini } = require("./gemini");
 const LocalVision = require("./local-vision");
@@ -681,6 +685,13 @@ async function openProgram(name) {
     });
   else await shell.openExternal(target);
 }
+// Bring an already running app to the front. Never start another instance.
+async function focusProgram(name) {
+  if (process.platform === "win32") return focusWindowsApp(name);
+  const target = programs[name]?.[mac ? 0 : 1] ?? name;
+  if (mac) await promisify(execFile)("/usr/bin/open", ["-a", target]);
+  else await promisify(execFile)("wmctrl", ["-a", name]);
+}
 let executing;
 async function act(steps, localOnly = false) {
   try {
@@ -739,7 +750,7 @@ async function execute(steps, localOnly, resolveStep) {
     if (token !== epoch) throw Error("Cancelled");
     const pointerInput = a.includes("click") || a === "scroll" || a === "drag";
     let observed;
-    if (!["label", "line", "box", "open", "record"].includes(a))
+    if (!["label", "line", "box", "open", "focus", "record"].includes(a))
       observed = await check();
     status(tr(a.replaceAll("_", " ") + "…"));
     // Approval may move the pointer. Preserve the original destination for
@@ -807,6 +818,20 @@ async function execute(steps, localOnly, resolveStep) {
         // A mistyped or missing app is a result, not a session-ending
         // pause: report it, skip dependent steps, keep listening.
         result = [result, "Could not open " + s.text + ". " + e.message]
+          .filter(Boolean)
+          .join(" ");
+        break;
+      }
+      if (!localOnly) await delay(220);
+      await verify();
+      if (guard.unverified) break;
+      continue;
+    }
+    if (a === "focus") {
+      try {
+        await focusProgram(s.text);
+      } catch (e) {
+        result = [result, "Could not focus " + s.text + ". " + e.message]
           .filter(Boolean)
           .join(" ");
         break;

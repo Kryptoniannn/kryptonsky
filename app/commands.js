@@ -235,6 +235,7 @@ class LocalCommands {
 }
 const actions = [
   "open",
+  "focus",
   "move",
   "click",
   "double_click",
@@ -305,11 +306,11 @@ function validate(steps) {
     if (!s || !actions.includes(s.action)) throw Error("Unsupported action");
     const { action: a, x, y, x2, y2, w, h } = s;
     if (
-      ["open", "type", "press", "label"].includes(a) &&
+      ["open", "focus", "type", "press", "label"].includes(a) &&
       (typeof s.text !== "string" || !s.text || s.text.length > 5000)
     )
       throw Error("Invalid text");
-    if (a === "open") {
+    if (a === "open" || a === "focus") {
       const name = appName(s.text);
       // On Windows a plain display name is resolved against installed apps
       // at launch; paths, URLs and executables still fail here.

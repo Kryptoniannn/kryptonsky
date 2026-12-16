@@ -136,6 +136,75 @@ function queryStartApps(run = spawn, env = process.env) {
   });
 }
 
+// Bring an already running window to the front instead of starting a new
+// background instance. The query only travels on stdin; the command is fixed.
+const focusScript = String.raw`
+$ErrorActionPreference = 'Stop'
+$query = [Console]::In.ReadToEnd().Trim()
+if (!$query) { exit 1 }
+Add-Type -TypeDefinition @'
+using System;
+using System.Runtime.InteropServices;
+public class SkyFocus {
+  [DllImport("user32.dll")] public static extern bool SetForegroundWindow(IntPtr h);
+  [DllImport("user32.dll")] public static extern bool ShowWindow(IntPtr h, int cmd);
+  [DllImport("user32.dll")] public static extern bool IsIconic(IntPtr h);
+  [DllImport("user32.dll")] public static extern bool BringWindowToTop(IntPtr h);
+}
+'@
+$match = Get-Process | Where-Object { $_.MainWindowHandle -ne 0 -and ($_.ProcessName -like "*$query*" -or $_.MainWindowTitle -like "*$query*") } | Select-Object -First 1
+if (!$match) { exit 2 }
+$h = $match.MainWindowHandle
+if ([SkyFocus]::IsIconic($h)) { [void][SkyFocus]::ShowWindow($h, 9) }
+if (![SkyFocus]::SetForegroundWindow($h)) { [void][SkyFocus]::BringWindowToTop($h) }
+exit 0
+`;
+function focusWindowsApp(name, { run = spawn, env = process.env } = {}) {
+  if (!safeAppQuery(name)) return Promise.reject(Error("Unsupported app"));
+  return new Promise((resolve, reject) => {
+    let settled = false;
+    const finish = (error) => {
+      if (settled) return;
+      settled = true;
+      clearTimeout(timer);
+      if (error) reject(error);
+      else resolve();
+    };
+    const timer = setTimeout(
+      () => finish(Error("Could not check running Windows apps.")),
+      15000,
+    );
+    let child;
+    try {
+      child = run(
+        path.join(
+          env.SystemRoot || "C:\\Windows",
+          "System32",
+          "WindowsPowerShell",
+          "v1.0",
+          "powershell.exe",
+        ),
+        ["-NoProfile", "-NonInteractive", "-Command", focusScript],
+        { shell: false, windowsHide: true, stdio: ["pipe", "pipe", "ignore"] },
+      );
+    } catch {
+      return finish(Error("Could not check running Windows apps."));
+    }
+    child.once("error", () =>
+      finish(Error("Could not check running Windows apps.")),
+    );
+    child.stdin.once("error", () =>
+      finish(Error("Could not check running Windows apps.")),
+    );
+    child.once("close", (code) => {
+      if (code === 0) return finish(null);
+      if (code === 2) return finish(Error(name + " is not running."));
+      finish(Error("Could not bring " + name + " to the front."));
+    });
+    child.stdin.end(name + "\n");
+  });
+}
+
 function isFile(file) {
   try {
     // Do not follow an install directory or executable redirected elsewhere.
@@ -248,6 +317,7 @@ async function openWindowsApp(
 module.exports = {
   windowsApps,
   openWindowsApp,
+  focusWindowsApp,
   safeAppQuery,
   matchStartApp,
   queryStartApps,
