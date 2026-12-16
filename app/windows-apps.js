@@ -27,6 +27,115 @@ const apps = {
 };
 const windowsApps = Object.freeze(Object.keys(apps));
 
+// A display-name query is only ever matched against the OS app list below;
+// it is never interpolated into a command line or file path.
+const blockedAppNames = new Set(["constructor", "prototype", "__proto__"]);
+function safeAppQuery(name) {
+  return (
+    typeof name === "string" &&
+    name.length >= 2 &&
+    name.length <= 64 &&
+    name.trim().split(/\s+/).length <= 3 &&
+    /^[\p{L}\p{N}][\p{L}\p{N} .&'’+\-()]*$/u.test(name) &&
+    !/\.exe$/i.test(name) &&
+    !name.includes("..") &&
+    !blockedAppNames.has(name.trim().toLowerCase())
+  );
+}
+function normalizeAppName(name) {
+  return String(name ?? "")
+    .toLowerCase()
+    .replace(/\s+/g, " ")
+    .trim()
+    .replace(/\.app$/, "")
+    .replace(/(?:\s+(?:\d{4}|\d+(?:\.\d+)+|\(x64\)|\(x86\)))+\s*$/, "")
+    .trim();
+}
+function safeAppId(id) {
+  return (
+    typeof id === "string" &&
+    id.length > 0 &&
+    id.length <= 512 &&
+    !/[\u0000-\u001f\u007f"]/.test(id)
+  );
+}
+// Match tiers: exact name, installed name inside the query, then query
+// inside the installed name. An ambiguous tier matches nothing.
+function matchStartApp(query, list) {
+  const wanted = normalizeAppName(query);
+  if (!wanted || !Array.isArray(list)) return null;
+  const wantedWords = wanted.split(" ");
+  const rows = list
+    .filter((row) => row && safeAppId(row.AppID))
+    .map((row) => ({ row, name: normalizeAppName(row.Name) }))
+    .filter(({ name }) => !!name);
+  const tiers = [
+    (name) => name === wanted,
+    (name) => name.split(" ").every((word) => wantedWords.includes(word)),
+    (name) => wantedWords.every((word) => name.split(" ").includes(word)),
+  ];
+  for (const tier of tiers) {
+    const hits = rows.filter(({ name }) => tier(name));
+    if (hits.length === 1) return hits[0].row;
+    if (hits.length > 1) return null;
+  }
+  return null;
+}
+function queryStartApps(run = spawn, env = process.env) {
+  return new Promise((resolve, reject) => {
+    let settled = false;
+    const fail = () => Error("Could not check installed Windows apps.");
+    const finish = (error, value) => {
+      if (settled) return;
+      settled = true;
+      clearTimeout(timer);
+      if (error) reject(error);
+      else resolve(value);
+    };
+    const timer = setTimeout(() => finish(fail()), 15000);
+    let child;
+    try {
+      child = run(
+        path.join(
+          env.SystemRoot || "C:\\Windows",
+          "System32",
+          "WindowsPowerShell",
+          "v1.0",
+          "powershell.exe",
+        ),
+        [
+          "-NoProfile",
+          "-NonInteractive",
+          "-Command",
+          "Get-StartApps | ConvertTo-Json -Compress",
+        ],
+        { shell: false, windowsHide: true, stdio: ["pipe", "pipe", "ignore"] },
+      );
+    } catch {
+      return finish(fail());
+    }
+    let out = "";
+    child.stdout.setEncoding("utf8");
+    child.stdout.on("data", (chunk) => {
+      out += chunk;
+      if (out.length > 8 * 1024 * 1024) {
+        child.kill();
+        finish(fail());
+      }
+    });
+    child.once("error", () => finish(fail()));
+    child.once("close", (code) => {
+      if (code !== 0) return finish(fail());
+      try {
+        const parsed = JSON.parse(out);
+        finish(null, Array.isArray(parsed) ? parsed : parsed ? [parsed] : []);
+      } catch {
+        finish(fail());
+      }
+    });
+  });
+}
+
 function isFile(file) {
   try {
     // Do not follow an install directory or executable redirected elsewhere.
@@ -52,7 +161,9 @@ function registered(family) {
   return result === 122 && count.readUInt32LE() > 0; // ERROR_INSUFFICIENT_BUFFER
 }
 
-// No PATH search. Only fixed locations or an exact packaged app ID can launch.
+// No PATH search. Listed apps use fixed locations or an exact packaged app
+// ID. Any other safe display name is resolved against the OS-registered
+// Start menu apps and launched only by the ID Windows returned for it.
 async function openWindowsApp(
   name,
   {
@@ -60,17 +171,48 @@ async function openWindowsApp(
     exists = isFile,
     installed = registered,
     run = spawn,
+    startApps = queryStartApps,
   } = {},
 ) {
-  if (!windowsApps.includes(name)) throw Error("Unsupported app");
+  const known = windowsApps.includes(name);
+  if (!known && !safeAppQuery(name)) throw Error("Unsupported app");
   const app = apps[name];
+  const label = app?.label ?? name;
   const candidates = [];
   const add = (root, relative) => {
     if (/^[a-z]:[\\/]/i.test(root) && !root.split(/[\\/]/).includes(".."))
       candidates.push(path.join(root, relative));
   };
   const args = [];
-  if (app.id) {
+  if (!known) {
+    let found;
+    try {
+      found = matchStartApp(name, await startApps());
+    } catch {
+      throw Error("Could not check installed Windows apps.");
+    }
+    if (!found) throw Error("Unsupported app");
+    // Classic Win32 Start menu entries embed the exe path after the
+    // Program Files known-folder GUID; shell:AppsFolder does not reliably
+    // launch those, so prefer the registered path when it exists.
+    const raw = found.AppID;
+    const embedded =
+      /^\{6D809377-6AF0-444B-8957-A3773F02200E\}\\([\s\S]+)$/.exec(raw);
+    const direct = embedded
+      ? path.join(env.ProgramFiles || "", embedded[1])
+      : raw;
+    if (
+      /\.exe$/i.test(direct) &&
+      /^[a-z]:[\\/]/i.test(direct) &&
+      !direct.split(/[\\/]/).includes("..") &&
+      exists(direct)
+    )
+      candidates.push(direct);
+    else {
+      add(env.SystemRoot, "explorer.exe");
+      args.push("shell:AppsFolder\\" + raw);
+    }
+  } else if (app.id) {
     try {
       if (installed(app.id.split("!")[0])) add(env.SystemRoot, "explorer.exe");
     } catch {
@@ -88,9 +230,7 @@ async function openWindowsApp(
   }
   const file = candidates.find(exists);
   if (!file)
-    throw Error(
-      app.label + " was not found in a standard Windows installation.",
-    );
+    throw Error(label + " was not found in a standard Windows installation.");
   try {
     const child = run(file, args, {
       detached: true,
@@ -101,8 +241,14 @@ async function openWindowsApp(
     child.unref();
   } catch {
     // A spawn error can contain the user's full installation path.
-    throw Error("Could not open " + app.label + ".");
+    throw Error("Could not open " + label + ".");
   }
 }
 
-module.exports = { windowsApps, openWindowsApp };
+module.exports = {
+  windowsApps,
+  openWindowsApp,
+  safeAppQuery,
+  matchStartApp,
+  queryStartApps,
+};

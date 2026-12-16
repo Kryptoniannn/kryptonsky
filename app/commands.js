@@ -1,6 +1,6 @@
 const { quickCommand } = require("./languages");
 const { shortcut } = require("./shortcuts");
-const { windowsApps } = require("./windows-apps");
+const { windowsApps, safeAppQuery } = require("./windows-apps");
 const folders = ["desktop", "downloads", "documents", "pictures", "videos"];
 const programs = {
   calendar: ["Calendar", "outlookcal:"],
@@ -165,6 +165,21 @@ function local(input, language, platform = process.platform) {
           (platform === "win32" && windowsApps.includes(name))))
     )
       return { action: "open", text: name };
+    // Windows resolves any other installed app by display name at launch.
+    // Built-in shortcut phrases ("open a new tab") keep priority below, and
+    // compound requests ("open calculator and click") still go to a model.
+    if (
+      platform === "win32" &&
+      kind !== "folder" &&
+      !folders.includes(name) &&
+      name !== "app" &&
+      name.length >= 3 &&
+      !/\b(?:and|then)\b/.test(name) &&
+      safeAppQuery(name) &&
+      !shortcut(text, platform) &&
+      !quickCommand(input, language)
+    )
+      return { action: "open", text: name };
   }
   const step = shortcut(text, platform);
   if (step) return step;
@@ -261,7 +276,10 @@ const tool = {
               type: "string",
               description:
                 "Literal typing, label, shortcut or app name: " +
-                appNames.join(", "),
+                appNames.join(", ") +
+                (process.platform === "win32"
+                  ? ", or any other installed Windows app by display name"
+                  : ""),
             },
             dy: {
               type: "integer",
@@ -290,7 +308,13 @@ function validate(steps) {
       throw Error("Invalid text");
     if (a === "open") {
       const name = appName(s.text);
-      if (!appNames.includes(name)) throw Error("Unsupported app");
+      // On Windows a plain display name is resolved against installed apps
+      // at launch; paths, URLs and executables still fail here.
+      if (
+        !appNames.includes(name) &&
+        !(process.platform === "win32" && safeAppQuery(name))
+      )
+        throw Error("Unsupported app");
       s.text = name;
     }
     if (a === "press") {

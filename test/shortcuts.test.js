@@ -446,22 +446,32 @@ test("open accepts listed programs in any case and common aliases", () => {
   }
 });
 
-test("open still rejects web addresses and anything unlisted", () => {
+test("open still rejects web addresses, paths and executables", () => {
   for (const text of [
-    "YouTube",
-    "youtube.com",
     "https://www.youtube.com/",
     "chrome.exe",
     "/tmp",
     "__proto__",
+    "Constructor",
     "file:///etc/passwd",
     "javascript:alert(1)",
     "ms-settings:",
-    "Constructor",
   ])
     assert.throws(
       () => validate([{ action: "open", text }]),
       /Unsupported app/,
       text,
     );
+  // Plain display names are resolved against installed apps at launch on
+  // Windows; everywhere else the listed programs remain the whole menu.
+  for (const text of ["YouTube", "youtube.com"]) {
+    if (process.platform === "win32")
+      assert.doesNotThrow(() => validate([{ action: "open", text }]), text);
+    else
+      assert.throws(
+        () => validate([{ action: "open", text }]),
+        /Unsupported app/,
+        text,
+      );
+  }
 });

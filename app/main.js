@@ -660,7 +660,10 @@ async function openProgram(name) {
     return;
   }
   if (linux) return driver.launch(name);
-  if (process.platform === "win32" && windowsApps.includes(name))
+  if (
+    process.platform === "win32" &&
+    (windowsApps.includes(name) || !programs[name])
+  )
     return openWindowsApp(name);
   const target = programs[name][mac ? 0 : 1];
   if (mac) await promisify(execFile)("/usr/bin/open", ["-a", target]);
@@ -792,7 +795,16 @@ async function execute(steps, localOnly, resolveStep) {
       continue;
     }
     if (a === "open") {
-      await openProgram(s.text);
+      try {
+        await openProgram(s.text);
+      } catch (e) {
+        // A mistyped or missing app is a result, not a session-ending
+        // pause: report it, skip dependent steps, keep listening.
+        result = [result, "Could not open " + s.text + ". " + e.message]
+          .filter(Boolean)
+          .join(" ");
+        break;
+      }
       if (!localOnly) await delay(220);
       await verify();
       if (guard.unverified) break;

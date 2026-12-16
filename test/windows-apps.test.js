@@ -1,8 +1,14 @@
 const { test } = require("node:test");
 const assert = require("node:assert/strict");
 const { EventEmitter } = require("node:events");
+const { PassThrough } = require("node:stream");
 const { local, validate, tool } = require("../app/commands");
-const { openWindowsApp } = require("../app/windows-apps");
+const {
+  openWindowsApp,
+  safeAppQuery,
+  matchStartApp,
+  queryStartApps,
+} = require("../app/windows-apps");
 
 test("only Windows advertises and accepts these installed apps", () => {
   const names =
@@ -171,6 +177,124 @@ test("package lookup errors omit system details", async () => {
     { message: "Could not check whether Teams is installed." },
   );
 });
+
+const startList = [
+  {
+    Name: "Adobe Illustrator 2026",
+    AppID:
+      "{6D809377-6AF0-444B-8957-A3773F02200E}\\Adobe\\Adobe Illustrator 2026\\Support Files\\Contents\\Windows\\Illustrator.exe",
+  },
+  {
+    Name: "Adobe Photoshop 2026",
+    AppID:
+      "{6D809377-6AF0-444B-8957-A3773F02200E}\\Adobe\\Adobe Photoshop 2026\\Support Files\\Contents\\Windows\\Photoshop.exe",
+  },
+  { Name: "Microsoft Word", AppID: "Microsoft.Office.WINWORD.EXE.15" },
+  { Name: "Broken", AppID: 'bad"id' },
+];
+test("installed Windows apps resolve by display name without ambiguity", () => {
+  assert.equal(matchStartApp("illustrator", startList), startList[0]);
+  assert.equal(matchStartApp("Adobe Illustrator", startList), startList[0]);
+  assert.equal(matchStartApp("Illustrator 2026", startList), startList[0]);
+  assert.equal(matchStartApp("photoshop", startList), startList[1]);
+  assert.equal(matchStartApp("adobe", startList), null);
+  assert.equal(matchStartApp("unknown app", startList), null);
+  assert.equal(matchStartApp("word", startList), startList[2]);
+  assert.equal(matchStartApp("../illustrator", startList), null);
+});
+test("only plain short display names can be app queries", () => {
+  for (const name of [
+    "illustrator",
+    "Adobe Illustrator",
+    "Visual Studio Code",
+    "A & B",
+    "Notes+",
+  ])
+    assert.equal(safeAppQuery(name), true, name);
+  for (const name of [
+    "",
+    "a",
+    "word and type hello",
+    "excel.exe",
+    "C:\\Apps\\Code.exe",
+    "https://example.org",
+    "__proto__",
+    "Constructor",
+    "word /m",
+    null,
+    42,
+  ])
+    assert.equal(safeAppQuery(name), false, String(name));
+});
+test("an installed Windows app launches by its registered identifier", async () => {
+  const explorer = "C:\\Windows\\explorer.exe";
+  await openWindowsApp("illustrator", {
+    env,
+    exists: (path) => path === explorer,
+    startApps: async () => startList,
+    run: launch(explorer, ["shell:AppsFolder\\" + startList[0].AppID]),
+  });
+  await assert.rejects(
+    openWindowsApp("illustrator", {
+      env,
+      startApps: async () => [],
+      run: assert.fail,
+    }),
+    /Unsupported app/,
+  );
+  await assert.rejects(
+    openWindowsApp("illustrator", {
+      env,
+      startApps: async () => {
+        throw Error("private detail");
+      },
+      run: assert.fail,
+    }),
+    { message: "Could not check installed Windows apps." },
+  );
+});
+test("classic apps launch by their registered executable path", async () => {
+  const direct =
+    "C:\\Program Files\\Adobe\\Adobe Illustrator 2026\\Support Files\\Contents\\Windows\\Illustrator.exe";
+  await openWindowsApp("illustrator", {
+    env,
+    exists: (path) => path === direct,
+    startApps: async () => startList,
+    run: launch(direct),
+  });
+});
+test("the Start Apps query is a fixed command parsed defensively", async () => {
+  const child = new EventEmitter();
+  child.stdout = new PassThrough();
+  child.kill = () => {};
+  let seen;
+  const pending = queryStartApps(
+    (file, args, options) => {
+      seen = { file, args, options };
+      return child;
+    },
+    { SystemRoot: "C:\\Windows" },
+  );
+  assert.match(seen.file, /powershell\.exe$/i);
+  assert.equal(seen.options.shell, false);
+  assert.ok(!seen.args.join(" ").includes("illustrator"));
+  child.stdout.write(JSON.stringify([startList[0]]));
+  child.emit("close", 0);
+  assert.deepEqual(await pending, [startList[0]]);
+});
+test(
+  "Windows accepts plain app names for resolution and local opens",
+  { skip: process.platform !== "win32" },
+  () => {
+    assert.deepEqual(validate([{ action: "open", text: "Illustrator" }]), [
+      { action: "open", text: "illustrator" },
+    ]);
+    assert.deepEqual(local("open illustrator", "en", "win32"), {
+      action: "open",
+      text: "illustrator",
+    });
+  },
+);
 
 test(
   "Windows can query a package without starting Explorer",
