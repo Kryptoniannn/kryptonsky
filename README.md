@@ -6,8 +6,6 @@
 
 **KryptonSky is a free AI desktop agent for macOS, Windows and Linux.** Tell it what to do by voice or text. It can open apps, point to buttons, click, scroll and type across windows. Use ChatGPT through Codex, stream your screen with Gemini Live or [run offline with Ollama and Whisper](docs/local.md).
 
-> Forked from [Opensky](https://github.com/saadkamal/opensky) by Saad Kamal (MIT). KryptonSky is maintained by [Kryptoniannn](https://github.com/Kryptoniannn), with additional Windows fixes (installed-app launching, steadier desktop control).
-
 **[Download KryptonSky](#download)** · [Quick start](#quick-start) · [Compare with Skydive](#kryptonsky-vs-openai-skydive) · [FAQ](#frequently-asked-questions) · [74 languages](docs/languages/README.md)
 
 <p align="center">
@@ -345,4 +343,4 @@ I built KryptonSky with **[GPT-6.3 Astra](https://developers.openai.com/api/docs
 
 KryptonSky is an independent project. You can use, change and fork the app under the [MIT license](LICENSE). The desktop drivers, tests and artwork are here too. You don’t need an KryptonSky account or a private backend. Third-party tools, models and hosted services have their own terms. [Benchmark credits](demo/README.md#credits).
 
-Copyright 2026 Saad Kamal and KryptonSky contributors.
+Copyright 2026 Kryptoniannn. Portions copyright 2026 Saad Kamal and Opensky contributors; their MIT notice is kept in [LICENSE](LICENSE).
