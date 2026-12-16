@@ -41,9 +41,13 @@ function patchMatches(old, current, step) {
   const first = a.toBitmap(),
     second = b.toBitmap();
   if (!first.length || first.length !== second.length) return false;
-  // Ignore small JPEG fluctuations and a blinking caret, not a new button.
+  // Ignore small JPEG fluctuations, a blinking caret, cursor movement and
+  // routine animation (spinners, shimmer), not a replaced target. The old
+  // 0.3% allowance (~78 pixels on a click patch, capped at 320 on a full
+  // frame) paused on almost every animated page; 2% still catches a patch
+  // that was wholesale replaced.
   let different = 0;
-  const limit = Math.min(320, Math.ceil((first.length / 4) * 0.003));
+  const limit = Math.max(320, Math.ceil((first.length / 4) * 0.02));
   for (let i = 0; i < first.length; i += 4) {
     if (
       Math.abs(first[i] - second[i]) +

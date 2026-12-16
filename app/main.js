@@ -843,7 +843,28 @@ async function execute(steps, localOnly, resolveStep) {
     }
     if (a.includes("click")) {
       if (!localOnly) {
-        await guard.recheck(before, s);
+        const resolved = await guard.recheck(before, s);
+        if (resolved) {
+          // The control was re-rendered a few pixels away: aim at its
+          // current center instead of the stale proposal point.
+          last = {
+            x:
+              bounds.x +
+              Math.min(
+                bounds.width - 1,
+                Math.round((resolved.x * bounds.width) / 1000),
+              ),
+            y:
+              bounds.y +
+              Math.min(
+                bounds.height - 1,
+                Math.round((resolved.y * bounds.height) / 1000),
+              ),
+          };
+          await driver.move(
+            mac || compositor ? last : screen.dipToScreenPoint(last),
+          );
+        }
         const current = await check();
         if (process.platform === "win32")
           alignWindowsPointer(last, current, screen, driver.move, mode);

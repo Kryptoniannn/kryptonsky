@@ -63,6 +63,22 @@ test("Stop or takeover during a Windows typing pause prevents further input", as
   }
 });
 
+test("Windows typing survives a transient foreground change", async () => {
+  const typed = [];
+  let calls = 0;
+  const driver = {
+    active: () => (++calls === 3 ? 2n : 1n),
+    type: (value) => typed.push(value),
+  };
+  await typeWindowsText(
+    "abc",
+    driver,
+    () => {},
+    async () => {},
+  );
+  assert.deepEqual(typed, ["a", "b", "c"]);
+});
+
 test("Windows never sends the rest of a string to another window", async () => {
   for (const next of [2n, null]) {
     const typed = [];

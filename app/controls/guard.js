@@ -1,5 +1,12 @@
 const { setTimeout: wait } = require("node:timers/promises");
-const { controlMap, hints, hit, pointTarget, findLabel } = require("./map");
+const {
+  controlMap,
+  hints,
+  hit,
+  pointTarget,
+  findLabel,
+  cleanName,
+} = require("./map");
 
 const uncertain =
   "No visible change. Inspect the next image. Do not repeat this input or assume it worked.";
@@ -212,15 +219,53 @@ class Guard {
         );
       return { pressed: true };
     }
-    return { frame, target: item.target };
+    return { frame, target: item.target, number: item.number };
   }
-  async recheck({ target, frame }, step) {
+  // A re-rendered web control gets a new native identity even though it is
+  // visibly the same button. Accept one unambiguous equivalent (same
+  // window, name and role, center within ~2.5% of the screen width) instead
+  // of pausing on the identity change alone.
+  async resolve(target) {
+    const bounds = this.bounds();
+    if (!bounds) return null;
+    const { control } = target;
+    const cx =
+      ((control.x + control.width / 2 - bounds.x) * 1000) / bounds.width;
+    const cy =
+      ((control.y + control.height / 2 - bounds.y) * 1000) / bounds.height;
+    const name = cleanName(control.name);
+    if (!name) return null;
+    const near = (await this.map())
+      .filter(
+        (item) =>
+          item.target.window === target.window &&
+          item.role === control.role &&
+          item.name === name,
+      )
+      .map((item) => ({ item, d: Math.hypot(item.x - cx, item.y - cy) }))
+      .filter(({ d }) => d <= 25)
+      .sort((a, b) => a.d - b.d);
+    if (!near.length) return null;
+    if (near.length > 1 && near[1].d - near[0].d < 10) return null;
+    return near[0].item;
+  }
+  async recheck({ target, frame, number }, step) {
     const { signal } = this;
-    if (target && !(await this.access.run("matches", target))) stale();
+    let resolved;
+    // Numbered selections were approved as that exact control: never
+    // silently substitute a re-rendered equivalent for them.
+    if (target && !(await this.access.run("matches", target))) {
+      if (number == null) {
+        resolved = await this.resolve(target);
+        signal.throwIfAborted();
+      }
+      if (!resolved) stale();
+    }
     signal.throwIfAborted();
     const now = await this.read();
     signal.throwIfAborted();
     if (!this.patchMatches(frame, now, step)) stale();
+    return resolved;
   }
   async after(step, more) {
     if (!mutates(step)) return "";

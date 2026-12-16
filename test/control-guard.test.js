@@ -391,6 +391,47 @@ test("a fresh patch is checked at the raw click even if the app lacks controls",
   await assert.rejects(guard.recheck(result, click), /changed/);
   assert.deepEqual(events, ["ask"]);
 });
+test("recheck re-resolves a re-rendered control instead of pausing on identity alone", async () => {
+  const offCenter = { ...click, x: 520 };
+  const sequence = (views) => {
+    let index = 0;
+    return () => views[Math.min(index++, views.length - 1)];
+  };
+  // Same button, new native id, center moved ~17 normalized units.
+  const moved = { ...button, id: "re-rendered-id", x: 570 };
+  const { guard } = setup({
+    snapshot: sequence([view(button), view(moved)]),
+    matches: () => false,
+  });
+  await guard.observe("before");
+  const before = await guard.before(offCenter, noop);
+  const resolved = await guard.recheck(before, offCenter);
+  assert.equal(resolved.name, "Search");
+  assert.equal(resolved.x, 517);
+  assert.equal(resolved.target.control.id, "re-rendered-id");
+  // A same-named control far away is a different target: still pause.
+  const far = setup({
+    snapshot: sequence([view(button), view({ ...button, x: 900 })]),
+    matches: () => false,
+  });
+  await far.guard.observe("before");
+  const farBefore = await far.guard.before(offCenter, noop);
+  await assert.rejects(far.guard.recheck(farBefore, offCenter), /changed/);
+  // Two equally plausible equivalents are ambiguous: still pause.
+  const ambiguous = setup({
+    snapshot: sequence([
+      view(button),
+      view({ ...button, x: 558 }, { ...button, id: "other", x: 562 }),
+    ]),
+    matches: () => false,
+  });
+  await ambiguous.guard.observe("before");
+  const ambBefore = await ambiguous.guard.before(offCenter, noop);
+  await assert.rejects(
+    ambiguous.guard.recheck(ambBefore, offCenter),
+    /changed/,
+  );
+});
 test("no progress stops a dependent batch and blocks even a slightly shifted repeat of a native press", async () => {
   const { guard, events } = setup();
   await guard.observe("before");

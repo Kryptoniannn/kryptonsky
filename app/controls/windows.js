@@ -34,8 +34,11 @@ public sealed class ControlInfo {
   public double x, y, width, height;
 
   public bool Same(ControlInfo other) {
+    // Identity is exact; geometry tolerates subpixel/layout jitter of a few
+    // pixels (scrollbar appearing, hover resize) that web apps do constantly.
     return other != null && id == other.id && role == other.role && name == other.name &&
-      x == other.x && y == other.y && width == other.width && height == other.height;
+      Math.Abs(x - other.x) <= 8 && Math.Abs(y - other.y) <= 8 &&
+      Math.Abs(width - other.width) <= 8 && Math.Abs(height - other.height) <= 8;
   }
 }
 
@@ -271,7 +274,13 @@ function sameTarget(reply, window, expected) {
   const current = item(reply.controls[0]);
   return (
     current &&
-    Object.keys(expected).every((key) => current[key] === expected[key])
+    current.id === expected.id &&
+    current.role === expected.role &&
+    current.name === expected.name &&
+    Math.abs(current.x - expected.x) <= 8 &&
+    Math.abs(current.y - expected.y) <= 8 &&
+    Math.abs(current.width - expected.width) <= 8 &&
+    Math.abs(current.height - expected.height) <= 8
   );
 }
 

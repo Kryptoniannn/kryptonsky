@@ -76,8 +76,15 @@ async function typeWindowsText(text, driver, check, delay) {
   const target = driver.active();
   for (const character of text) {
     await check();
-    if (!target || driver.active() !== target)
-      throw Error("Paused · The target changed. Ask again.");
+    if (!target) throw Error("Paused · The target changed. Ask again.");
+    if (driver.active() !== target) {
+      // Popups/IME can mirror or briefly steal the foreground. Recheck
+      // once; only a persistent change stops the string.
+      await delay(40);
+      await check();
+      if (driver.active() !== target)
+        throw Error("Paused · The target changed. Ask again.");
+    }
     await driver.type(character);
     await delay(15);
   }

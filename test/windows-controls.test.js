@@ -133,6 +133,23 @@ test("Windows rejects stale, missing and ambiguous hits before invoking", async 
   }
 });
 
+test("Windows tolerates a few pixels of layout jitter but not a moved control", async () => {
+  for (const [change, ok] of [
+    [{ x: control.x + 4 }, true],
+    [{ y: control.y - 6 }, true],
+    [{ width: control.width + 8 }, true],
+    [{ height: control.height - 8 }, true],
+    [{ x: control.x + 40 }, false],
+    [{ width: control.width + 40 }, false],
+  ]) {
+    const child = bridge();
+    const result = child.adapter.matches(target);
+    child.send({ window, controls: [{ ...control, ...change }] });
+    child.close();
+    assert.equal(await result, ok);
+  }
+});
+
 test("Windows never presses non-buttons or retries an uncertain invocation", async () => {
   for (const role of [
     "link",
