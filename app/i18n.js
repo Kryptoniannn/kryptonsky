@@ -12,8 +12,8 @@ const korean = {
   "Paused · The target changed. Ask again.":
     "일시 중지 · 대상이 변경되었습니다. 다시 요청하세요.",
   "Wayland · Local commands only": "Wayland · 로컬 명령만 사용",
-  "Focus a window before opening Opensky.":
-    "Opensky를 열기 전에 대상 창을 선택하세요.",
+  "Focus a window before opening KryptonSky.":
+    "KryptonSky를 열기 전에 대상 창을 선택하세요.",
   "Use one active display on niri or Sway.":
     "niri 또는 Sway에서는 디스플레이 하나만 활성화하세요.",
   "Check your niri or Sway session.": "niri 또는 Sway 세션을 확인하세요.",
@@ -35,8 +35,8 @@ const korean = {
   "Stop live sharing before showing numbers.":
     "번호를 표시하려면 먼저 실시간 공유를 중지하세요.",
   "Share control names with the model": "모델에 컨트롤 이름 공유",
-  "Opensky checks targets locally. This also sends active window labels and positions with screen requests. Labels may include private text you can’t see.":
-    "Opensky는 기기에서 대상을 확인합니다. 이 옵션을 켜면 화면 요청과 함께 활성 창의 컨트롤 이름과 위치도 보냅니다. 화면에 보이지 않는 개인 정보가 포함될 수 있습니다.",
+  "KryptonSky checks targets locally. This also sends active window labels and positions with screen requests. Labels may include private text you can’t see.":
+    "KryptonSky는 기기에서 대상을 확인합니다. 이 옵션을 켜면 화면 요청과 함께 활성 창의 컨트롤 이름과 위치도 보냅니다. 화면에 보이지 않는 개인 정보가 포함될 수 있습니다.",
   "Review this action": "작업 확인",
   "Waiting for approval": "승인 대기 중",
   "Check the active app before continuing.":
@@ -104,17 +104,17 @@ const korean = {
   "Updates from GitHub": "GitHub 업데이트",
   "Check GitHub daily for updates": "매일 GitHub에서 업데이트 확인",
   Language: "언어",
-  "Start Opensky at login": "로그인할 때 Opensky 시작",
-  "Opens quietly in the tray with the shortcut ready. The microphone and screen stay off until you ask. Quit closes Opensky until the next login or launch.":
-    "Opensky가 트레이에서 조용히 시작되며 단축키를 바로 사용할 수 있습니다. 사용자가 요청하기 전에는 마이크와 화면 공유가 꺼져 있습니다. 종료하면 다음에 로그인하거나 앱을 실행할 때까지 Opensky가 닫혀 있습니다.",
-  "Available in the installed app. Use an OS launcher shortcut to open Opensky from a closed state.":
-    "설치된 앱에서 사용할 수 있습니다. Opensky가 종료된 상태에서는 운영체제의 앱 실행 바로가기로 열 수 있습니다.",
+  "Start KryptonSky at login": "로그인할 때 KryptonSky 시작",
+  "Opens quietly in the tray with the shortcut ready. The microphone and screen stay off until you ask. Quit closes KryptonSky until the next login or launch.":
+    "KryptonSky가 트레이에서 조용히 시작되며 단축키를 바로 사용할 수 있습니다. 사용자가 요청하기 전에는 마이크와 화면 공유가 꺼져 있습니다. 종료하면 다음에 로그인하거나 앱을 실행할 때까지 KryptonSky가 닫혀 있습니다.",
+  "Available in the installed app. Use an OS launcher shortcut to open KryptonSky from a closed state.":
+    "설치된 앱에서 사용할 수 있습니다. KryptonSky가 종료된 상태에서는 운영체제의 앱 실행 바로가기로 열 수 있습니다.",
   "Pointer tolerance": "포인터 이동 허용 범위",
   "Sensitive · 5 px": "민감 · 5 px",
   "Standard · 10 px": "표준 · 10 px",
   "Controller · 16 px": "컨트롤러 · 16 px",
-  "Choose Controller for stick drift. Larger movements still pause Opensky. Changes apply immediately.":
-    "스틱 쏠림이 있다면 컨트롤러를 선택하세요. 허용 범위를 넘으면 Opensky가 일시 정지됩니다. 변경 사항은 즉시 적용됩니다.",
+  "Choose Controller for stick drift. Larger movements still pause KryptonSky. Changes apply immediately.":
+    "스틱 쏠림이 있다면 컨트롤러를 선택하세요. 허용 범위를 넘으면 KryptonSky가 일시 정지됩니다. 변경 사항은 즉시 적용됩니다.",
   "Settings ↗": "설정 ↗",
   Restricted: "사용 제한됨",
   "Allow voice commands. Optional for typing.":
@@ -127,8 +127,8 @@ const korean = {
   "OpenAI-compatible API": "OpenAI 호환 API",
   "Base URL": "기본 URL",
   "API key (optional)": "API 키(선택 사항)",
-  "Use HTTPS or a local server. Opensky adds /chat/completions.":
-    "HTTPS 또는 로컬 서버를 사용하세요. Opensky가 /chat/completions를 덧붙입니다.",
+  "Use HTTPS or a local server. KryptonSky adds /chat/completions.":
+    "HTTPS 또는 로컬 서버를 사용하세요. KryptonSky가 /chat/completions를 덧붙입니다.",
   "Saving a new URL clears the previous key and turns off automatic listening.":
     "새 URL을 저장하면 이전 키가 삭제되고 자동 듣기가 꺼집니다.",
   "Save the new API URL first. You can then turn on automatic listening here.":
@@ -165,14 +165,14 @@ const korean = {
   "X11 input via xdotool.": "xdotool을 통해 X11 입력을 제어합니다.",
   "Install grim to capture your display.":
     "화면을 캡처하려면 grim을 설치하세요.",
-  "Drag to move Opensky": "드래그하여 Opensky 이동",
-  "Ask Opensky…": "Opensky에 요청하세요…",
+  "Drag to move KryptonSky": "드래그하여 KryptonSky 이동",
+  "Ask KryptonSky…": "KryptonSky에 요청하세요…",
   Command: "명령",
   Settings: "설정",
   Stop: "중지",
   "Start voice": "음성 시작",
   Dismiss: "닫기",
-  "Welcome to Opensky": "Opensky에 오신 것을 환영합니다",
+  "Welcome to KryptonSky": "KryptonSky에 오신 것을 환영합니다",
   "Set up your desktop assistant": "데스크톱 도우미를 설정하세요",
   "Close settings": "설정 닫기",
   Connection: "연결",
@@ -203,9 +203,10 @@ const korean = {
   "Listen for spoken commands.": "음성 명령을 듣습니다.",
   "Check all permissions": "모든 권한 확인",
   "Listen automatically on launch": "앱을 열 때 자동으로 듣기",
-  "Show Opensky": "Opensky 열기",
+  "Show KryptonSky": "KryptonSky 열기",
   "Custom instructions": "사용자 지정 지침",
-  "How should Opensky work with you?": "Opensky가 어떻게 작업하면 좋을까요?",
+  "How should KryptonSky work with you?":
+    "KryptonSky가 어떻게 작업하면 좋을까요?",
   "Slower mouse movement": "마우스를 천천히 움직이기",
   "Action approval": "작업 승인",
   "Ask for every action": "모든 작업 전에 확인",
@@ -213,8 +214,8 @@ const korean = {
   "Never ask": "묻지 않음",
   "“Ask for clicks only” and “Never ask” let the model type, use keyboard shortcuts, record your screen and replace your clipboard without asking. “Never ask” also allows clicks. Numbered selections always require approval.":
     "‘클릭만 확인’과 ‘묻지 않음’을 선택하면 모델이 승인 없이 텍스트를 입력하고, 단축키를 사용하고, 화면을 녹화하고, 클립보드 내용을 덮어쓸 수 있습니다. ‘묻지 않음’에서는 클릭도 허용됩니다. 번호로 선택할 때는 항상 승인이 필요합니다.",
-  "While working, Opensky moves to the tray. Use the shortcut to bring it back, or choose Stop from the tray.":
-    "작업 중에는 Opensky가 트레이로 이동합니다. 단축키로 다시 열거나 트레이에서 ‘중지’를 선택하세요.",
+  "While working, KryptonSky moves to the tray. Use the shortcut to bring it back, or choose Stop from the tray.":
+    "작업 중에는 KryptonSky가 트레이로 이동합니다. 단축키로 다시 열거나 트레이에서 ‘중지’를 선택하세요.",
   "Local commands & shortcuts": "로컬 명령 및 단축키",
   "Try “open calculator”, “scroll down”, “press primary+a”, “type Hello”, “label Look here”, “screenshot” or “record 3”. Drag the logo to move the bar. Press Esc twice to stop and hide.":
     "‘open calculator’, ‘scroll down’, ‘press primary+a’, ‘type Hello’, ‘label Look here’, ‘screenshot’, ‘record 3’ 같은 내장 명령을 사용해 보세요. 로고를 드래그하면 입력창을 옮길 수 있습니다. Esc를 두 번 누르면 작업을 멈추고 창을 숨깁니다.",
@@ -250,17 +251,17 @@ const korean = {
   "Live audio + video": "실시간 음성 및 화면",
   "Voice + screen": "음성 및 화면",
   "Text + screen": "텍스트 및 화면",
-  "Starts streaming mic audio and screen images to the local MiniCPM server when Opensky opens.":
-    "Opensky가 열리면 마이크 음성과 화면 이미지가 로컬 MiniCPM 서버로 전송됩니다.",
+  "Starts streaming mic audio and screen images to the local MiniCPM server when KryptonSky opens.":
+    "KryptonSky가 열리면 마이크 음성과 화면 이미지가 로컬 MiniCPM 서버로 전송됩니다.",
   "Starts the microphone on launch. Whisper transcribes speech locally. Your selected vision model gets text and screen images as needed.":
     "시작할 때 마이크가 켜집니다. Whisper가 음성을 로컬에서 받아쓰고, 선택한 비전 모델은 필요한 경우 텍스트와 화면 이미지를 받습니다.",
-  "Opening Opensky will stream your mic and primary screen to {provider} until you stop. API charges may apply.":
-    "Opensky를 열면 중지할 때까지 마이크 음성과 주 화면이 {provider}에 전송됩니다. API 요금이 부과될 수 있습니다.",
+  "Opening KryptonSky will stream your mic and primary screen to {provider} until you stop. API charges may apply.":
+    "KryptonSky를 열면 중지할 때까지 마이크 음성과 주 화면이 {provider}에 전송됩니다. API 요금이 부과될 수 있습니다.",
   "OpenRouter and Google": "OpenRouter와 Google",
-  "Starts streaming microphone audio to OpenAI when Opensky opens.":
-    "Opensky를 열면 마이크 음성이 OpenAI로 전송됩니다.",
-  "Starts the microphone when Opensky opens. Spoken commands and screen images go to {provider}.":
-    "Opensky를 열면 마이크가 켜집니다. 음성 명령과 화면 이미지는 {provider}에 전송됩니다.",
+  "Starts streaming microphone audio to OpenAI when KryptonSky opens.":
+    "KryptonSky를 열면 마이크 음성이 OpenAI로 전송됩니다.",
+  "Starts the microphone when KryptonSky opens. Spoken commands and screen images go to {provider}.":
+    "KryptonSky를 열면 마이크가 켜집니다. 음성 명령과 화면 이미지는 {provider}에 전송됩니다.",
   " · Voice": " · 음성",
   "Custom model…": "사용자 지정 모델…",
   "Finish signing in in your browser…": "브라우저에서 로그인을 완료하세요…",
@@ -304,9 +305,9 @@ const korean = {
   Screen: "화면",
   "{permission} access failed. {error}":
     "{permission} 권한을 확인하지 못했습니다. {error}",
-  " After granting access, quit and reopen Opensky.":
-    " 권한을 허용한 뒤 Opensky를 종료하고 다시 여세요.",
-  "Opensky settings": "Opensky 설정",
+  " After granting access, quit and reopen KryptonSky.":
+    " 권한을 허용한 뒤 KryptonSky를 종료하고 다시 여세요.",
+  "KryptonSky settings": "KryptonSky 설정",
   "Choose a connection, then check access.":
     "연결 방식을 선택한 뒤 권한을 확인하세요.",
   "Manage your connection and desktop access.":
@@ -320,10 +321,11 @@ const korean = {
   Listening: "듣는 중",
   Working: "작업 중",
   "Tray only": "트레이에서만 열기",
-  "Quit Opensky": "Opensky 종료",
-  "Opensky · Sharing screen and microphone": "Opensky · 화면 및 마이크 공유 중",
-  "Opensky · Listening": "Opensky · 듣는 중",
-  "Opensky · Working": "Opensky · 작업 중",
+  "Quit KryptonSky": "KryptonSky 종료",
+  "KryptonSky · Sharing screen and microphone":
+    "KryptonSky · 화면 및 마이크 공유 중",
+  "KryptonSky · Listening": "KryptonSky · 듣는 중",
+  "KryptonSky · Working": "KryptonSky · 작업 중",
   "Listening…": "듣는 중…",
   Done: "완료",
   "Screenshot copied": "화면 캡처를 복사했습니다",
@@ -389,8 +391,8 @@ const simplifiedChinese = {
   "Paused · The target changed. Ask again.":
     "已暂停 · 目标已改变，请重新发出命令。",
   "Wayland · Local commands only": "Wayland · 仅限本地命令",
-  "Focus a window before opening Opensky.":
-    "打开 Opensky 前，请先选中目标窗口。",
+  "Focus a window before opening KryptonSky.":
+    "打开 KryptonSky 前，请先选中目标窗口。",
   "Use one active display on niri or Sway.":
     "在 niri 或 Sway 中，请只启用一台显示器。",
   "Check your niri or Sway session.": "请检查 niri 或 Sway 会话。",
@@ -410,8 +412,8 @@ const simplifiedChinese = {
     "当前窗口中没有找到支持的控件。",
   "Stop live sharing before showing numbers.": "请先停止实时共享，再显示编号。",
   "Share control names with the model": "与模型共享控件名称",
-  "Opensky checks targets locally. This also sends active window labels and positions with screen requests. Labels may include private text you can’t see.":
-    "Opensky 会在本机核对操作目标。开启后，请求模型分析屏幕时还会发送当前窗口中的控件标签和位置。标签可能包含屏幕上看不到的私密文本。",
+  "KryptonSky checks targets locally. This also sends active window labels and positions with screen requests. Labels may include private text you can’t see.":
+    "KryptonSky 会在本机核对操作目标。开启后，请求模型分析屏幕时还会发送当前窗口中的控件标签和位置。标签可能包含屏幕上看不到的私密文本。",
   "Review this action": "确认此操作",
   "Waiting for approval": "正在等待批准",
   "Check the active app before continuing.": "继续前请确认当前应用。",
@@ -428,7 +430,7 @@ const simplifiedChinese = {
   "Replace the clipboard with a screenshot": "用截图替换剪贴板内容",
   "‹ Back": "‹ 返回",
   "Help me choose": "帮我选择",
-  "What would you like to use?": "你想怎么使用 Opensky？",
+  "What would you like to use?": "你想怎么使用 KryptonSky？",
   "Live screen sharing": "实时共享屏幕",
   "Gemini Live with a Google or OpenRouter key":
     "用 Google 或 OpenRouter 密钥连接 Gemini Live",
@@ -474,17 +476,17 @@ const simplifiedChinese = {
   "Updates from GitHub": "从 GitHub 获取更新",
   "Check GitHub daily for updates": "每天在 GitHub 上检查更新",
   Language: "语言",
-  "Start Opensky at login": "登录系统时启动 Opensky",
-  "Opens quietly in the tray with the shortcut ready. The microphone and screen stay off until you ask. Quit closes Opensky until the next login or launch.":
-    "Opensky 会在系统托盘中静默启动，快捷键可立即使用。麦克风和屏幕共享在你主动发起请求前保持关闭。退出后，Opensky 会保持关闭，直到下次登录或手动启动。",
-  "Available in the installed app. Use an OS launcher shortcut to open Opensky from a closed state.":
-    "仅已安装的应用支持此选项。Opensky 已退出时，可以通过操作系统的启动快捷方式重新打开。",
+  "Start KryptonSky at login": "登录系统时启动 KryptonSky",
+  "Opens quietly in the tray with the shortcut ready. The microphone and screen stay off until you ask. Quit closes KryptonSky until the next login or launch.":
+    "KryptonSky 会在系统托盘中静默启动，快捷键可立即使用。麦克风和屏幕共享在你主动发起请求前保持关闭。退出后，KryptonSky 会保持关闭，直到下次登录或手动启动。",
+  "Available in the installed app. Use an OS launcher shortcut to open KryptonSky from a closed state.":
+    "仅已安装的应用支持此选项。KryptonSky 已退出时，可以通过操作系统的启动快捷方式重新打开。",
   "Pointer tolerance": "指针移动容差",
   "Sensitive · 5 px": "灵敏 · 5 像素",
   "Standard · 10 px": "标准 · 10 像素",
   "Controller · 16 px": "手柄 · 16 像素",
-  "Choose Controller for stick drift. Larger movements still pause Opensky. Changes apply immediately.":
-    "摇杆有漂移时请选择“手柄”。移动幅度较大时，Opensky 仍会暂停。更改立即生效。",
+  "Choose Controller for stick drift. Larger movements still pause KryptonSky. Changes apply immediately.":
+    "摇杆有漂移时请选择“手柄”。移动幅度较大时，KryptonSky 仍会暂停。更改立即生效。",
   "Settings ↗": "设置 ↗",
   Restricted: "受限",
   "Allow voice commands. Optional for typing.":
@@ -497,8 +499,8 @@ const simplifiedChinese = {
   "OpenAI-compatible API": "兼容 OpenAI 的 API",
   "Base URL": "基础 URL",
   "API key (optional)": "API 密钥（可选）",
-  "Use HTTPS or a local server. Opensky adds /chat/completions.":
-    "请使用 HTTPS 或本地服务器。Opensky 会自动添加 /chat/completions。",
+  "Use HTTPS or a local server. KryptonSky adds /chat/completions.":
+    "请使用 HTTPS 或本地服务器。KryptonSky 会自动添加 /chat/completions。",
   "Saving a new URL clears the previous key and turns off automatic listening.":
     "保存新地址会清除原来的密钥，并关闭自动监听。",
   "Save the new API URL first. You can then turn on automatic listening here.":
@@ -529,14 +531,14 @@ const simplifiedChinese = {
     "已找到 Hyprland 工具。请仅使用一台显示器。",
   "X11 input via xdotool.": "通过 xdotool 在 X11 中输入。",
   "Install grim to capture your display.": "请安装 grim 以截取屏幕画面。",
-  "Drag to move Opensky": "拖动以移动 Opensky",
-  "Ask Opensky…": "问问 Opensky…",
+  "Drag to move KryptonSky": "拖动以移动 KryptonSky",
+  "Ask KryptonSky…": "问问 KryptonSky…",
   Command: "指令",
   Settings: "设置",
   Stop: "停止",
   "Start voice": "启动语音",
   Dismiss: "关闭",
-  "Welcome to Opensky": "欢迎使用 Opensky",
+  "Welcome to KryptonSky": "欢迎使用 KryptonSky",
   "Set up your desktop assistant": "设置你的桌面助手",
   "Close settings": "关闭设置",
   Connection: "连接",
@@ -566,9 +568,9 @@ const simplifiedChinese = {
   "Listen for spoken commands.": "接收语音指令。",
   "Check all permissions": "检查所有权限",
   "Listen automatically on launch": "启动时自动监听",
-  "Show Opensky": "显示 Opensky",
+  "Show KryptonSky": "显示 KryptonSky",
   "Custom instructions": "自定义指令",
-  "How should Opensky work with you?": "希望 Opensky 如何配合你工作？",
+  "How should KryptonSky work with you?": "希望 KryptonSky 如何配合你工作？",
   "Slower mouse movement": "减慢鼠标移动速度",
   "Action approval": "操作审批",
   "Ask for every action": "每次操作前询问",
@@ -576,8 +578,8 @@ const simplifiedChinese = {
   "Never ask": "从不询问",
   "“Ask for clicks only” and “Never ask” let the model type, use keyboard shortcuts, record your screen and replace your clipboard without asking. “Never ask” also allows clicks. Numbered selections always require approval.":
     "选择“仅点击前询问”或“从不询问”后，模型可以直接输入文字、使用键盘快捷键、录制屏幕和覆盖剪贴板内容。“从不询问”还允许直接点击。按编号选择时始终需要确认。",
-  "While working, Opensky moves to the tray. Use the shortcut to bring it back, or choose Stop from the tray.":
-    "执行任务时，Opensky 会移到系统托盘。按快捷键可再次显示，或在托盘中选择“停止”。",
+  "While working, KryptonSky moves to the tray. Use the shortcut to bring it back, or choose Stop from the tray.":
+    "执行任务时，KryptonSky 会移到系统托盘。按快捷键可再次显示，或在托盘中选择“停止”。",
   "Local commands & shortcuts": "本地指令与快捷键",
   "Try “open calculator”, “scroll down”, “press primary+a”, “type Hello”, “label Look here”, “screenshot” or “record 3”. Drag the logo to move the bar. Press Esc twice to stop and hide.":
     "试试“open calculator”、“scroll down”、“press primary+a”、“type Hello”、“label Look here”、“screenshot”或“record 3”。拖动图标可移动指令栏。连按两次 Esc 可停止并隐藏指令栏。",
@@ -613,17 +615,17 @@ const simplifiedChinese = {
   "Live audio + video": "实时音视频",
   "Voice + screen": "语音 + 屏幕",
   "Text + screen": "文字 + 屏幕",
-  "Starts streaming mic audio and screen images to the local MiniCPM server when Opensky opens.":
-    "打开 Opensky 时，麦克风音频和屏幕画面就会开始实时传输到本地 MiniCPM 服务器。",
+  "Starts streaming mic audio and screen images to the local MiniCPM server when KryptonSky opens.":
+    "打开 KryptonSky 时，麦克风音频和屏幕画面就会开始实时传输到本地 MiniCPM 服务器。",
   "Starts the microphone on launch. Whisper transcribes speech locally. Your selected vision model gets text and screen images as needed.":
     "启动时开启麦克风。Whisper 在本机将语音转为文字。文字和屏幕画面会按需发送给所选的视觉模型。",
-  "Opening Opensky will stream your mic and primary screen to {provider} until you stop. API charges may apply.":
-    "打开 Opensky 后，麦克风音频和主屏幕画面会实时传输给 {provider}，直到你停止监听。可能会产生 API 费用。",
+  "Opening KryptonSky will stream your mic and primary screen to {provider} until you stop. API charges may apply.":
+    "打开 KryptonSky 后，麦克风音频和主屏幕画面会实时传输给 {provider}，直到你停止监听。可能会产生 API 费用。",
   "OpenRouter and Google": "OpenRouter 和 Google",
-  "Starts streaming microphone audio to OpenAI when Opensky opens.":
-    "打开 Opensky 时，麦克风音频就会开始实时传输给 OpenAI。",
-  "Starts the microphone when Opensky opens. Spoken commands and screen images go to {provider}.":
-    "打开 Opensky 时会开启麦克风。语音指令和屏幕画面会发送给 {provider}。",
+  "Starts streaming microphone audio to OpenAI when KryptonSky opens.":
+    "打开 KryptonSky 时，麦克风音频就会开始实时传输给 OpenAI。",
+  "Starts the microphone when KryptonSky opens. Spoken commands and screen images go to {provider}.":
+    "打开 KryptonSky 时会开启麦克风。语音指令和屏幕画面会发送给 {provider}。",
   " · Voice": " · 语音",
   "Custom model…": "自定义模型…",
   "Finish signing in in your browser…": "请在浏览器中完成登录…",
@@ -664,9 +666,9 @@ const simplifiedChinese = {
   Test: "测试",
   Screen: "屏幕",
   "{permission} access failed. {error}": "无法访问{permission}。{error}",
-  " After granting access, quit and reopen Opensky.":
-    " 授权后，请退出并重新打开 Opensky。",
-  "Opensky settings": "Opensky 设置",
+  " After granting access, quit and reopen KryptonSky.":
+    " 授权后，请退出并重新打开 KryptonSky。",
+  "KryptonSky settings": "KryptonSky 设置",
   "Choose a connection, then check access.": "选择连接方式，然后检查权限。",
   "Manage your connection and desktop access.": "管理连接和桌面访问权限。",
   "Enter your {provider} API key or choose another connection.":
@@ -678,10 +680,11 @@ const simplifiedChinese = {
   Listening: "正在监听",
   Working: "正在处理",
   "Tray only": "仅通过托盘打开",
-  "Quit Opensky": "退出 Opensky",
-  "Opensky · Sharing screen and microphone": "Opensky · 正在共享屏幕和麦克风",
-  "Opensky · Listening": "Opensky · 正在监听",
-  "Opensky · Working": "Opensky · 正在处理",
+  "Quit KryptonSky": "退出 KryptonSky",
+  "KryptonSky · Sharing screen and microphone":
+    "KryptonSky · 正在共享屏幕和麦克风",
+  "KryptonSky · Listening": "KryptonSky · 正在监听",
+  "KryptonSky · Working": "KryptonSky · 正在处理",
   "Listening…": "正在监听…",
   Done: "已完成",
   "Screenshot copied": "已复制截图",
@@ -756,14 +759,14 @@ const simplifiedChinese = {
   "label…": "正在添加标签…",
   "line…": "正在画线…",
   "box…": "正在画框…",
-  "Opensky updates": "Opensky 更新",
+  "KryptonSky updates": "KryptonSky 更新",
   Later: "稍后",
   OK: "确定",
   "Checking for updates…": "正在检查更新…",
-  "Opensky is up to date": "Opensky 已是最新版本",
+  "KryptonSky is up to date": "KryptonSky 已是最新版本",
   "You’re running {version}. No newer compatible download is available.":
     "当前版本为 {version}，没有可用的兼容更新。",
-  "Opensky {version} is available": "Opensky {version} 已发布",
+  "KryptonSky {version} is available": "KryptonSky {version} 已发布",
   "Review the update or install it later from the tray.":
     "查看此次更新，或稍后从系统托盘安装。",
   "Current version {version}. Download the update now? You’ll choose when to restart.":
@@ -775,7 +778,7 @@ const simplifiedChinese = {
   "Update downloaded": "更新已下载",
   "Stop the current session, then choose Check for Updates again to restart.":
     "请先停止当前会话，再次选择“检查更新”即可重启。",
-  "Opensky {version} is ready": "Opensky {version} 已准备就绪",
+  "KryptonSky {version} is ready": "KryptonSky {version} 已准备就绪",
   "Restart to install the update. Your preferences will be preserved.":
     "重启后将安装更新。你的偏好设置会保留。",
   "Restart and install": "重启并安装",
@@ -786,7 +789,7 @@ const simplifiedChinese = {
     "请检查网络连接，或从 GitHub 下载发布版本。",
   "View releases": "查看所有版本",
   "Downloading update · {percent}%": "正在下载更新 · {percent}%",
-  "Downloading Opensky {version}…": "正在下载 Opensky {version}…",
+  "Downloading KryptonSky {version}…": "正在下载 KryptonSky {version}…",
   "Unknown connection.": "未知的连接方式。",
   "Use a locally installed model.": "请使用本机已安装的模型。",
   "Select a supported Gemini Live model.": "请选择受支持的 Gemini Live 模型。",
@@ -811,8 +814,8 @@ const simplifiedChinese = {
   "Sign-in cancelled.": "登录已取消。",
   "Microphone access is restricted by this Mac’s policy.":
     "这台 Mac 的策略限制了麦克风访问。",
-  "Turn on Opensky in System Settings → Privacy & Security → Microphone. Then quit and reopen Opensky.":
-    "请在“系统设置 → 隐私与安全性 → 麦克风”中启用 Opensky，然后退出并重新打开 Opensky。",
+  "Turn on KryptonSky in System Settings → Privacy & Security → Microphone. Then quit and reopen KryptonSky.":
+    "请在“系统设置 → 隐私与安全性 → 麦克风”中启用 KryptonSky，然后退出并重新打开 KryptonSky。",
   "Whisper cannot transcribe this language. Use text or change your connection or language.":
     "Whisper 无法转写这种语言。请输入文字，或更换连接方式或语言。",
   "Add an OpenAI API key in Settings first.":
@@ -847,8 +850,8 @@ const traditionalChinese = {
   "Paused · The target changed. Ask again.":
     "已暫停 · 目標已變更，請重新發出指令。",
   "Wayland · Local commands only": "Wayland · 僅限本機指令",
-  "Focus a window before opening Opensky.":
-    "開啟 Opensky 前，請先選取目標視窗。",
+  "Focus a window before opening KryptonSky.":
+    "開啟 KryptonSky 前，請先選取目標視窗。",
   "Use one active display on niri or Sway.":
     "在 niri 或 Sway 中，請只啟用一台顯示器。",
   "Check your niri or Sway session.": "請檢查 niri 或 Sway 工作階段。",
@@ -868,8 +871,8 @@ const traditionalChinese = {
     "目前的視窗中找不到支援的控制項。",
   "Stop live sharing before showing numbers.": "請先停止即時分享，再顯示編號。",
   "Share control names with the model": "與模型分享控制項名稱",
-  "Opensky checks targets locally. This also sends active window labels and positions with screen requests. Labels may include private text you can’t see.":
-    "Opensky 會在本機核對操作目標。開啟後，要求模型分析螢幕時也會傳送目前視窗中的控制項標籤和位置。標籤可能包含螢幕上看不到的私人文字。",
+  "KryptonSky checks targets locally. This also sends active window labels and positions with screen requests. Labels may include private text you can’t see.":
+    "KryptonSky 會在本機核對操作目標。開啟後，要求模型分析螢幕時也會傳送目前視窗中的控制項標籤和位置。標籤可能包含螢幕上看不到的私人文字。",
   "Review this action": "確認此操作",
   "Waiting for approval": "正在等候核准",
   "Check the active app before continuing.": "繼續前請確認目前的應用程式。",
@@ -886,7 +889,7 @@ const traditionalChinese = {
   "Replace the clipboard with a screenshot": "以螢幕截圖取代剪貼簿內容",
   "‹ Back": "‹ 返回",
   "Help me choose": "幫我選擇",
-  "What would you like to use?": "你想如何使用 Opensky？",
+  "What would you like to use?": "你想如何使用 KryptonSky？",
   "Live screen sharing": "即時分享螢幕",
   "Gemini Live with a Google or OpenRouter key":
     "使用 Google 或 OpenRouter 金鑰連線至 Gemini Live",
@@ -932,17 +935,17 @@ const traditionalChinese = {
   "Updates from GitHub": "從 GitHub 取得更新",
   "Check GitHub daily for updates": "每天在 GitHub 上檢查更新",
   Language: "語言",
-  "Start Opensky at login": "登入系統時啟動 Opensky",
-  "Opens quietly in the tray with the shortcut ready. The microphone and screen stay off until you ask. Quit closes Opensky until the next login or launch.":
-    "Opensky 會在系統匣中靜默啟動，快速鍵可立即使用。麥克風與螢幕分享在你主動提出請求前保持關閉。結束程式後，Opensky 會保持關閉，直到下次登入或手動啟動。",
-  "Available in the installed app. Use an OS launcher shortcut to open Opensky from a closed state.":
-    "僅已安裝的應用程式支援此選項。Opensky 已結束時，可以透過作業系統的啟動捷徑重新開啟。",
+  "Start KryptonSky at login": "登入系統時啟動 KryptonSky",
+  "Opens quietly in the tray with the shortcut ready. The microphone and screen stay off until you ask. Quit closes KryptonSky until the next login or launch.":
+    "KryptonSky 會在系統匣中靜默啟動，快速鍵可立即使用。麥克風與螢幕分享在你主動提出請求前保持關閉。結束程式後，KryptonSky 會保持關閉，直到下次登入或手動啟動。",
+  "Available in the installed app. Use an OS launcher shortcut to open KryptonSky from a closed state.":
+    "僅已安裝的應用程式支援此選項。KryptonSky 已結束時，可以透過作業系統的啟動捷徑重新開啟。",
   "Pointer tolerance": "指標移動容許值",
   "Sensitive · 5 px": "靈敏 · 5 像素",
   "Standard · 10 px": "標準 · 10 像素",
   "Controller · 16 px": "控制器 · 16 像素",
-  "Choose Controller for stick drift. Larger movements still pause Opensky. Changes apply immediately.":
-    "搖桿有飄移時請選擇「控制器」。移動幅度較大時，Opensky 仍會暫停。變更立即生效。",
+  "Choose Controller for stick drift. Larger movements still pause KryptonSky. Changes apply immediately.":
+    "搖桿有飄移時請選擇「控制器」。移動幅度較大時，KryptonSky 仍會暫停。變更立即生效。",
   "Settings ↗": "設定 ↗",
   Restricted: "受限制",
   "Allow voice commands. Optional for typing.":
@@ -955,8 +958,8 @@ const traditionalChinese = {
   "OpenAI-compatible API": "相容於 OpenAI 的 API",
   "Base URL": "基底網址",
   "API key (optional)": "API 金鑰（選填）",
-  "Use HTTPS or a local server. Opensky adds /chat/completions.":
-    "請使用 HTTPS 或本機伺服器。Opensky 會自動加上 /chat/completions。",
+  "Use HTTPS or a local server. KryptonSky adds /chat/completions.":
+    "請使用 HTTPS 或本機伺服器。KryptonSky 會自動加上 /chat/completions。",
   "Saving a new URL clears the previous key and turns off automatic listening.":
     "儲存新網址會清除原本的金鑰，並關閉自動聆聽。",
   "Save the new API URL first. You can then turn on automatic listening here.":
@@ -987,14 +990,14 @@ const traditionalChinese = {
     "已找到 Hyprland 工具。請只使用一台顯示器。",
   "X11 input via xdotool.": "透過 xdotool 在 X11 中輸入。",
   "Install grim to capture your display.": "請安裝 grim 以擷取螢幕畫面。",
-  "Drag to move Opensky": "拖曳以移動 Opensky",
-  "Ask Opensky…": "問問 Opensky…",
+  "Drag to move KryptonSky": "拖曳以移動 KryptonSky",
+  "Ask KryptonSky…": "問問 KryptonSky…",
   Command: "指令",
   Settings: "設定",
   Stop: "停止",
   "Start voice": "啟動語音",
   Dismiss: "關閉",
-  "Welcome to Opensky": "歡迎使用 Opensky",
+  "Welcome to KryptonSky": "歡迎使用 KryptonSky",
   "Set up your desktop assistant": "設定你的桌面助理",
   "Close settings": "關閉設定",
   Connection: "連線",
@@ -1025,9 +1028,9 @@ const traditionalChinese = {
   "Listen for spoken commands.": "接收語音指令。",
   "Check all permissions": "檢查所有權限",
   "Listen automatically on launch": "啟動時自動聆聽",
-  "Show Opensky": "顯示 Opensky",
+  "Show KryptonSky": "顯示 KryptonSky",
   "Custom instructions": "自訂指令",
-  "How should Opensky work with you?": "希望 Opensky 如何配合你工作？",
+  "How should KryptonSky work with you?": "希望 KryptonSky 如何配合你工作？",
   "Slower mouse movement": "降低滑鼠移動速度",
   "Action approval": "操作核准",
   "Ask for every action": "每次操作前詢問",
@@ -1035,8 +1038,8 @@ const traditionalChinese = {
   "Never ask": "從不詢問",
   "“Ask for clicks only” and “Never ask” let the model type, use keyboard shortcuts, record your screen and replace your clipboard without asking. “Never ask” also allows clicks. Numbered selections always require approval.":
     "選擇「僅點擊前詢問」或「從不詢問」後，模型可以直接輸入文字、使用鍵盤快速鍵、錄製螢幕和覆寫剪貼簿內容。「從不詢問」還允許直接點擊。以編號選取時一律需要確認。",
-  "While working, Opensky moves to the tray. Use the shortcut to bring it back, or choose Stop from the tray.":
-    "執行任務時，Opensky 會移至系統匣。按快速鍵可再次顯示，或在系統匣選擇「停止」。",
+  "While working, KryptonSky moves to the tray. Use the shortcut to bring it back, or choose Stop from the tray.":
+    "執行任務時，KryptonSky 會移至系統匣。按快速鍵可再次顯示，或在系統匣選擇「停止」。",
   "Local commands & shortcuts": "本機指令與快速鍵",
   "Try “open calculator”, “scroll down”, “press primary+a”, “type Hello”, “label Look here”, “screenshot” or “record 3”. Drag the logo to move the bar. Press Esc twice to stop and hide.":
     "試試「open calculator」、「scroll down」、「press primary+a」、「type Hello」、「label Look here」、「screenshot」或「record 3」。拖曳圖示可移動指令列。連按兩次 Esc 可停止並隱藏指令列。",
@@ -1072,17 +1075,17 @@ const traditionalChinese = {
   "Live audio + video": "即時影音",
   "Voice + screen": "語音 + 螢幕",
   "Text + screen": "文字 + 螢幕",
-  "Starts streaming mic audio and screen images to the local MiniCPM server when Opensky opens.":
-    "開啟 Opensky 時，麥克風音訊和螢幕畫面就會開始即時傳送至本機 MiniCPM 伺服器。",
+  "Starts streaming mic audio and screen images to the local MiniCPM server when KryptonSky opens.":
+    "開啟 KryptonSky 時，麥克風音訊和螢幕畫面就會開始即時傳送至本機 MiniCPM 伺服器。",
   "Starts the microphone on launch. Whisper transcribes speech locally. Your selected vision model gets text and screen images as needed.":
     "啟動時開啟麥克風。Whisper 在本機將語音轉成文字。文字和螢幕畫面會視需要傳送給所選的視覺模型。",
-  "Opening Opensky will stream your mic and primary screen to {provider} until you stop. API charges may apply.":
-    "開啟 Opensky 後，麥克風音訊和主螢幕畫面會即時傳送給 {provider}，直到你停止聆聽。可能會產生 API 費用。",
+  "Opening KryptonSky will stream your mic and primary screen to {provider} until you stop. API charges may apply.":
+    "開啟 KryptonSky 後，麥克風音訊和主螢幕畫面會即時傳送給 {provider}，直到你停止聆聽。可能會產生 API 費用。",
   "OpenRouter and Google": "OpenRouter 和 Google",
-  "Starts streaming microphone audio to OpenAI when Opensky opens.":
-    "開啟 Opensky 時，麥克風音訊就會開始即時傳送給 OpenAI。",
-  "Starts the microphone when Opensky opens. Spoken commands and screen images go to {provider}.":
-    "開啟 Opensky 時會開啟麥克風。語音指令和螢幕畫面會傳送給 {provider}。",
+  "Starts streaming microphone audio to OpenAI when KryptonSky opens.":
+    "開啟 KryptonSky 時，麥克風音訊就會開始即時傳送給 OpenAI。",
+  "Starts the microphone when KryptonSky opens. Spoken commands and screen images go to {provider}.":
+    "開啟 KryptonSky 時會開啟麥克風。語音指令和螢幕畫面會傳送給 {provider}。",
   " · Voice": " · 語音",
   "Custom model…": "自訂模型…",
   "Finish signing in in your browser…": "請在瀏覽器中完成登入…",
@@ -1123,9 +1126,9 @@ const traditionalChinese = {
   Test: "測試",
   Screen: "螢幕",
   "{permission} access failed. {error}": "無法存取{permission}。{error}",
-  " After granting access, quit and reopen Opensky.":
-    " 授予權限後，請結束並重新開啟 Opensky。",
-  "Opensky settings": "Opensky 設定",
+  " After granting access, quit and reopen KryptonSky.":
+    " 授予權限後，請結束並重新開啟 KryptonSky。",
+  "KryptonSky settings": "KryptonSky 設定",
   "Choose a connection, then check access.": "選擇連線方式，然後檢查權限。",
   "Manage your connection and desktop access.": "管理連線和桌面存取權限。",
   "Enter your {provider} API key or choose another connection.":
@@ -1137,10 +1140,11 @@ const traditionalChinese = {
   Listening: "正在聆聽",
   Working: "正在處理",
   "Tray only": "僅從系統匣開啟",
-  "Quit Opensky": "結束 Opensky",
-  "Opensky · Sharing screen and microphone": "Opensky · 正在分享螢幕與麥克風",
-  "Opensky · Listening": "Opensky · 正在聆聽",
-  "Opensky · Working": "Opensky · 正在處理",
+  "Quit KryptonSky": "結束 KryptonSky",
+  "KryptonSky · Sharing screen and microphone":
+    "KryptonSky · 正在分享螢幕與麥克風",
+  "KryptonSky · Listening": "KryptonSky · 正在聆聽",
+  "KryptonSky · Working": "KryptonSky · 正在處理",
   "Listening…": "正在聆聽…",
   Done: "已完成",
   "Screenshot copied": "已複製螢幕截圖",
@@ -1215,14 +1219,14 @@ const traditionalChinese = {
   "label…": "正在新增標籤…",
   "line…": "正在畫線…",
   "box…": "正在畫框…",
-  "Opensky updates": "Opensky 更新",
+  "KryptonSky updates": "KryptonSky 更新",
   Later: "稍後",
   OK: "確定",
   "Checking for updates…": "正在檢查更新…",
-  "Opensky is up to date": "Opensky 已是最新版本",
+  "KryptonSky is up to date": "KryptonSky 已是最新版本",
   "You’re running {version}. No newer compatible download is available.":
     "目前版本為 {version}，沒有可用的相容更新。",
-  "Opensky {version} is available": "Opensky {version} 已推出",
+  "KryptonSky {version} is available": "KryptonSky {version} 已推出",
   "Review the update or install it later from the tray.":
     "查看這次更新，或稍後從系統匣安裝。",
   "Current version {version}. Download the update now? You’ll choose when to restart.":
@@ -1234,7 +1238,7 @@ const traditionalChinese = {
   "Update downloaded": "更新已下載",
   "Stop the current session, then choose Check for Updates again to restart.":
     "請先停止目前的工作階段，再次選擇「檢查更新」即可重新啟動。",
-  "Opensky {version} is ready": "Opensky {version} 已準備就緒",
+  "KryptonSky {version} is ready": "KryptonSky {version} 已準備就緒",
   "Restart to install the update. Your preferences will be preserved.":
     "重新啟動後將安裝更新。你的偏好設定會保留。",
   "Restart and install": "重新啟動並安裝",
@@ -1245,7 +1249,7 @@ const traditionalChinese = {
     "請檢查網路連線，或從 GitHub 下載發行版本。",
   "View releases": "檢視所有版本",
   "Downloading update · {percent}%": "正在下載更新 · {percent}%",
-  "Downloading Opensky {version}…": "正在下載 Opensky {version}…",
+  "Downloading KryptonSky {version}…": "正在下載 KryptonSky {version}…",
   "Unknown connection.": "未知的連線方式。",
   "Use a locally installed model.": "請使用本機已安裝的模型。",
   "Select a supported Gemini Live model.": "請選擇支援的 Gemini Live 模型。",
@@ -1270,8 +1274,8 @@ const traditionalChinese = {
   "Sign-in cancelled.": "已取消登入。",
   "Microphone access is restricted by this Mac’s policy.":
     "這部 Mac 的政策限制了麥克風存取權限。",
-  "Turn on Opensky in System Settings → Privacy & Security → Microphone. Then quit and reopen Opensky.":
-    "請在「系統設定 → 隱私權與安全性 → 麥克風」中開啟 Opensky，然後結束並重新開啟 Opensky。",
+  "Turn on KryptonSky in System Settings → Privacy & Security → Microphone. Then quit and reopen KryptonSky.":
+    "請在「系統設定 → 隱私權與安全性 → 麥克風」中開啟 KryptonSky，然後結束並重新開啟 KryptonSky。",
   "Whisper cannot transcribe this language. Use text or change your connection or language.":
     "Whisper 無法將此語言轉成文字。請輸入文字，或改用其他連線方式或語言。",
   "Add an OpenAI API key in Settings first.":

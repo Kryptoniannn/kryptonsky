@@ -1,34 +1,34 @@
 [← Minɔkɔ](README.md) · Lingála · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../banner.png" width="600" alt="Opensky"></a>
+  <a href="https://saadkamal.github.io/opensky/"><img src="../banner.png" width="600" alt="KryptonSky"></a>
 </p>
 
-# Opensky — Programɛ ya malamu koleka oyo ekoki kozwa esika ya OpenAI Skydive mpe oyo code na yango ezali polele
+# KryptonSky — Programɛ ya malamu koleka oyo ekoki kozwa esika ya OpenAI Skydive mpe oyo code na yango ezali polele
 
-**Opensky ezali mosungi ya AI ya ofele mpo na macOS, Windows mpe Linux.** Na mongongo to na makomi, sɛngá yango efungola baprogramɛ, efinya babutɔ to ekoma na maninisa ndenge na ndenge. Salelá [ChatGPT](#connections) na nzela ya Codex to poná [Gemini Live](#connections). Soki ozali na internet te, salelá [Ollama](#local) mpe [Whisper](#local).
+**KryptonSky ezali mosungi ya AI ya ofele mpo na macOS, Windows mpe Linux.** Na mongongo to na makomi, sɛngá yango efungola baprogramɛ, efinya babutɔ to ekoma na maninisa ndenge na ndenge. Salelá [ChatGPT](#connections) na nzela ya Codex to poná [Gemini Live](#connections). Soki ozali na internet te, salelá [Ollama](#local) mpe [Whisper](#local).
 
-**[Kozwa Opensky](#download)** · [Kosomba na mongongo · 33 s](https://saadkamal.github.io/opensky/#demo) · [Kobanda kosalela](#quick-start) · [Bokeseni kati na Opensky mpe OpenAI Skydive](#compare)
+**[Kozwa KryptonSky](#download)** · [Kosomba na mongongo · 33 s](https://saadkamal.github.io/opensky/#demo) · [Kobanda kosalela](#quick-start) · [Bokeseni kati na KryptonSky mpe OpenAI Skydive](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="Kosomba na mongongo · 33 s"></a>
+  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/kryptonsky.gif" width="640" alt="Kosomba na mongongo · 33 s"></a>
 </p>
 
-**“Okoki kolakisa ngai makanisi ya basombi?”** Opensky emoni ete likanisi kaka moko oyo ezali na lokasa ya kamera ya langi ya rose elobeli kamera ya mpɛmbɛ.
+**“Okoki kolakisa ngai makanisi ya basombi?”** KryptonSky emoni ete likanisi kaka moko oyo ezali na lokasa ya kamera ya langi ya rose elobeli kamera ya mpɛmbɛ.
 
 [Mitindo ya ordinatɛrɛ](#commands) · [Poná boyokani](#connections) · [Bamodelɛ ya ordinatɛrɛ](#local) · [Noki ya eyano](#latency) · [Ntalo](#costs) · [Kotonga na code](#build-from-source)
 
 <a id="download"></a>
 
-## Kozwa Opensky
+## Kozwa KryptonSky
 
-[Opensky 0.7.0](https://github.com/saadkamal/opensky/releases/tag/v0.7.0) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.7.0/SHA256SUMS) · [Linux / Omarchy](../linux.md)
+[KryptonSky 0.7.0](https://github.com/Kryptoniannn/kryptonsky/releases/tag/v0.7.0) · [SHA-256](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/SHA256SUMS) · [Linux / Omarchy](../linux.md)
 
-| Sistɛmɛ | Kozwa Opensky | Kokɔtisa |
+| Sistɛmɛ | Kozwa KryptonSky | Kokɔtisa |
 | --- | --- | --- |
-| macOS · Apple Silicon · 0.7.0 | [**DMG**](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-mac-arm64.zip) | Fungolá DMG, bendá Opensky na **Applications**. |
-| Windows · x64 · 0.7.0 | [**EXE**](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-win-x64.zip) | Bandisá `Setup.exe`. Mpo na ZIP, bimisé dosye mobimba, fungolá `Opensky.exe`. |
-| Linux · x64 · 0.7.0 | [**AppImage**](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-linux-x64.AppImage) · [**tar.gz**](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-linux-x64.tar.gz) | Tyá [bisaleli ya biro](../linux.md), bimisé bafichye mpe bandisá `./opensky`. Mpo na kobandisa AppImage (`chmod +x Opensky-0.7.0-linux-x64.AppImage && ./Opensky-0.7.0-linux-x64.AppImage`). |
+| macOS · Apple Silicon · 0.7.0 | [**DMG**](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-mac-arm64.dmg) · [ZIP](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-mac-arm64.zip) | Fungolá DMG, bendá KryptonSky na **Applications**. |
+| Windows · x64 · 0.7.0 | [**EXE**](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-win-x64-Setup.exe) · [ZIP](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-win-x64.zip) | Bandisá `Setup.exe`. Mpo na ZIP, bimisé dosye mobimba, fungolá `KryptonSky.exe`. |
+| Linux · x64 · 0.7.0 | [**AppImage**](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-linux-x64.AppImage) · [**tar.gz**](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-linux-x64.tar.gz) | Tyá [bisaleli ya biro](../linux.md), bimisé bafichye mpe bandisá `./opensky`. Mpo na kobandisa AppImage (`chmod +x KryptonSky-0.7.0-linux-x64.AppImage && ./KryptonSky-0.7.0-linux-x64.AppImage`). |
 
 Bapakɛ ya Mac mpe Windows ezali na sinyatire. Apple endimi aplikasyo ya Mac na elilingi ya disiki. X11 esalelaka `xdotool`. Na Omarchy landá buku ya Hyprland mpo barre etikalaka likoló mpe mpo na banzela ya mokuse. Hyprland esɛngi ekran moko oyo ezali kosala.
 
@@ -43,10 +43,10 @@ Luká mbongwana na **Settings → Preferences → Check for Updates** to na esik
 ## Kobanda kosalela
 
 1. Mpo na komeka kozanga konti, poná **Skip for now**. Komá `label Mbote`, finá <kbd>Enter</kbd>. “Mbote” ekomonana. Komá `open downloads` mpo na kofungola dosyé Downloads.
-2. Mpo na mongongo to mituna ya ekran, fungolá **Settings → Connection** mpe poná **Voice** to **Live audio + video**. Gemini 4 Live nde ya liboso soki ozali na fungola ya Google AI Studio. Opensky ekoki komona mpe bokɔti ya ChatGPT na Codex. Finá **Continue → Check all permissions**. Na Mac pesá **Accessibility** mpe **Screen Recording** nzela, fungolá lisusu soki esengami. Pesá **Microphone** nzela mpo na mongongo. Windows ekoki te kotambwisa maninisa ya mokambi. Linux etalaka bisaleli ya biro.
-3. Poná **Start listening** to **Use text only**. Mpo na modelɛ ya makomi, finá **Save changes**. Mopesi ya mosala mpe modelɛ emonanaka na nse ya esika ya kokoma. Fungolá barre na <kbd>Ctrl</kbd> + <kbd>Space</kbd> to **Show Opensky** na esika ya bilembo ya sistɛmɛ. Barre ebombanaka ntango mosala ezali kosalema. Talá **Preferences** mpo na nzela ya mokuse.
+2. Mpo na mongongo to mituna ya ekran, fungolá **Settings → Connection** mpe poná **Voice** to **Live audio + video**. Gemini 4 Live nde ya liboso soki ozali na fungola ya Google AI Studio. KryptonSky ekoki komona mpe bokɔti ya ChatGPT na Codex. Finá **Continue → Check all permissions**. Na Mac pesá **Accessibility** mpe **Screen Recording** nzela, fungolá lisusu soki esengami. Pesá **Microphone** nzela mpo na mongongo. Windows ekoki te kotambwisa maninisa ya mokambi. Linux etalaka bisaleli ya biro.
+3. Poná **Start listening** to **Use text only**. Mpo na modelɛ ya makomi, finá **Save changes**. Mopesi ya mosala mpe modelɛ emonanaka na nse ya esika ya kokoma. Fungolá barre na <kbd>Ctrl</kbd> + <kbd>Space</kbd> to **Show KryptonSky** na esika ya bilembo ya sistɛmɛ. Barre ebombanaka ntango mosala ezali kosalema. Talá **Preferences** mpo na nzela ya mokuse.
 
-Na Mac poná **Settings → Permissions → Microphone → Allow**. Soki ndingisa eboyami, pesá Opensky nzela na **Privacy & Security → Microphone** ya macOS, kangá aplikasyo mobimba mpe fungolá yango lisusu.
+Na Mac poná **Settings → Permissions → Microphone → Allow**. Soki ndingisa eboyami, pesá KryptonSky nzela na **Privacy & Security → Microphone** ya macOS, kangá aplikasyo mobimba mpe fungolá yango lisusu.
 
 ### Salelá monɔkɔ na yo
 
@@ -75,7 +75,7 @@ Finá **Stop** na barre to esika ya bilembo mpo na kokata bokaboli liboso ya kok
 
 ## Kosomba na mongongo
 
-Na video Opensky ezwaki Instax Mini 13 ya langi ya roze na JB Hi-Fi, efungolaki makanisi ya basombi, etyaki kamera na kitunga ntango basɛngaki. Komeka na Linux na GPT-6.3 Astra mpe **Fast** ezwaki segɔnde 73. Bakati bisika ya kozela, babakisi mongongo mpe miziki.
+Na video KryptonSky ezwaki Instax Mini 13 ya langi ya roze na JB Hi-Fi, efungolaki makanisi ya basombi, etyaki kamera na kitunga ntango basɛngaki. Komeka na Linux na GPT-6.3 Astra mpe **Fast** ezwaki segɔnde 73. Bakati bisika ya kozela, babakisi mongongo mpe miziki.
 
 [![Kosomba na mongongo · 33 s](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
 
@@ -85,7 +85,7 @@ Na video Opensky ezwaki Instax Mini 13 ya langi ya roze na JB Hi-Fi, efungolaki 
 
 [**3:40 · 2048 → LibreOffice → Excalidraw → elilingi ya sika ya nsima ya biro**](https://saadkamal.github.io/opensky/#stargazing)
 
-### Maninisa ya Opensky
+### Maninisa ya KryptonSky
 
 | Etinda | Voice |
 | --- | --- |
@@ -97,11 +97,11 @@ Na video Opensky ezwaki Instax Mini 13 ya langi ya roze na JB Hi-Fi, efungolaki 
 
 <a id="compare"></a>
 
-## Bokeseni kati na Opensky mpe OpenAI Skydive
+## Bokeseni kati na KryptonSky mpe OpenAI Skydive
 
-| | Opensky | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
+| | KryptonSky | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
 | --- | --- | --- |
-| Kozwa Opensky | [macOS · Windows · Linux](#download) | [ChatGPT · macOS 26+](https://learn.chatgpt.com/docs/features/skydive) |
+| Kozwa KryptonSky | [macOS · Windows · Linux](#download) | [ChatGPT · macOS 26+](https://learn.chatgpt.com/docs/features/skydive) |
 | Poná boyokani | [ChatGPT · Gemini Live · OpenRouter](#connections) · [Ollama · Whisper](#local) | OpenAI · ChatGPT |
 | [Ntalo](#costs) | $0 · [MIT](../../LICENSE) | [ChatGPT Pro · Business Premium](https://learn.chatgpt.com/docs/features/skydive) |
 
@@ -109,9 +109,9 @@ Na video Opensky ezwaki Instax Mini 13 ya langi ya roze na JB Hi-Fi, efungolaki 
 
 **Nakoki kopesa mitindo na mongongo soki internet ezali te?** Ɛɛ. Zwá modɛlɛ oyo esosolaka bililingi mpe Whisper ya minɔkɔ mingi. Salisá nyonso mibale na ordinatɛrɛ na yo mpe kangá misala ya cloud ya Ollama. [Bamodelɛ ya ordinatɛrɛ](#local)
 
-**Nakoki kosɛnga Opensky nini?** “Lakisá ngai butɔ ya kokanga mikro.”
+**Nakoki kosɛnga KryptonSky nini?** “Lakisá ngai butɔ ya kokanga mikro.”
 
-[Opensky vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
+[KryptonSky vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
 
 <a id="connections"></a>
 
@@ -173,13 +173,13 @@ Na M3 Max ya 48 GB, Whisper oyo ebongaki esɛngaki kotambwisa lokasa nsima ya 36
 | Qwen3-VL 4B · Ollama | 2.33 s | 7/7 |
 | Qwen3-VL 8B · Ollama | 4.94 s | 7/7 |
 
-[Opensky](https://saadkamal.github.io/opensky/inside-opensky/) · [Gemini Live](../latency.md) · [Whisper](../benchmarks/whisper.md) · [CSV / JSON](../benchmarks/)
+[KryptonSky](https://saadkamal.github.io/opensky/inside-opensky/) · [Gemini Live](../latency.md) · [Whisper](../benchmarks/whisper.md) · [CSV / JSON](../benchmarks/)
 
 <a id="costs"></a>
 
 ## Ntalo
 
-Opensky ezali ofele. Mitindo mpe bamodelɛ na ordinatɛrɛ efutaka API te. ChatGPT esalelaka ndelo ya Codex. Motángo ya USD ekanisi mitindo 30 ya segɔnde motoba na ngonga, mosala moko mpe bolandi na etinda moko, mpe eteni ya sika na mitindo misato. Milɔngɔ ya Gemini Live ekeseni na ntango ya kokabola.
+KryptonSky ezali ofele. Mitindo mpe bamodelɛ na ordinatɛrɛ efutaka API te. ChatGPT esalelaka ndelo ya Codex. Motángo ya USD ekanisi mitindo 30 ya segɔnde motoba na ngonga, mosala moko mpe bolandi na etinda moko, mpe eteni ya sika na mitindo misato. Milɔngɔ ya Gemini Live ekeseni na ntango ya kokabola.
 
 | Boyokani | 1 h | 5 h | 8 h |
 | --- | --- | --- | --- |
@@ -205,7 +205,7 @@ Programɛ, bomeki mpe bapakɛ esalemaki na [GPT-6.3 Astra](https://developers.op
 Salelá Node.js 24 mpe npm. Na Linux tyá naino [bisaleli ya biro](../linux.md).
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
+git clone https://github.com/Kryptoniannn/kryptonsky.git
 cd opensky
 npm ci
 npm start
@@ -215,6 +215,6 @@ Bandisá `npm run check` mpo na kotala code mpe komeka kozanga internet, `npm ru
 
 ## Lisungi mpe ndingisa
 
-[CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/commands.js`](../../app/commands.js) · [`app/main.js`](../../app/main.js) · [GitHub Issues](https://github.com/saadkamal/opensky/issues/new?template=bug.yml) · [MIT](../../LICENSE) · [Demo](../../demo/README.md#credits)
+[CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/commands.js`](../../app/commands.js) · [`app/main.js`](../../app/main.js) · [GitHub Issues](https://github.com/Kryptoniannn/kryptonsky/issues/new?template=bug.yml) · [MIT](../../LICENSE) · [Demo](../../demo/README.md#credits)
 
-Opensky ezali mosala ya komitambwisa na ndingisa MIT. Okoki kosalela yango, kobongola mpe kosala kopi na yo. Konti ya Opensky to serveur ya moto ye moko esengami te. Misala mpe bamodelɛ ya bato mosusu ezali na mibeko na yango. Droit ya mokomi 2026 Saad Kamal mpe bato oyo basungi Opensky.
+KryptonSky ezali mosala ya komitambwisa na ndingisa MIT. Okoki kosalela yango, kobongola mpe kosala kopi na yo. Konti ya KryptonSky to serveur ya moto ye moko esengami te. Misala mpe bamodelɛ ya bato mosusu ezali na mibeko na yango. Droit ya mokomi 2026 Saad Kamal mpe bato oyo basungi KryptonSky.

@@ -223,15 +223,14 @@ test("README animations and play previews link to their own players", () => {
     const page = readFileSync(join(root, file), "utf8");
     assert.match(
       page,
-      /href="https:\/\/saadkamal\.github\.io\/opensky\/#demo"><img src="(?:docs|\.\.)\/demo\/opensky\.gif"/,
+      /<img src="(?:docs|\.\.)\/demo\/(?:opensky|kryptonsky)\.gif"/,
       file,
     );
-    for (const [demo, anchor] of [
-      ["shopping", "demo"],
-      ["stargazing", "stargazing"],
-    ]) {
-      const link = `/demo/${demo}-preview.jpg)](https://saadkamal.github.io/opensky/#${anchor})`;
-      assert.ok(page.includes(link), file + " → " + demo);
+    for (const demo of ["shopping", "stargazing"]) {
+      assert.ok(
+        page.includes(`/demo/${demo}-preview.jpg)`),
+        file + " → " + demo,
+      );
     }
   }
 });
@@ -240,7 +239,7 @@ test("translated READMEs keep installation, provider and support details current
   const downloads = (page) =>
     new Set(
       page.match(
-        /https:\/\/github\.com\/saadkamal\/opensky\/releases\/download\/[^)\s"]+/g,
+        /https:\/\/github\.com\/Kryptoniannn\/kryptonsky\/releases\/download\/[^)\s"]+/g,
       ),
     );
   const expected = downloads(

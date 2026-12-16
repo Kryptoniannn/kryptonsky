@@ -101,7 +101,7 @@ function debugStale(site) {
     require("node:fs").appendFileSync(
       require("node:path").join(
         process.env.APPDATA || ".",
-        "Opensky",
+        "KryptonSky",
         "debug.log",
       ),
       JSON.stringify({ at: new Date().toISOString(), site }) + "\n",

@@ -51,7 +51,7 @@ function debugLog(site, detail) {
   if (!process.env.OPENSKY_DEBUG_LOG) return;
   try {
     appendFileSync(
-      join(process.env.APPDATA || ".", "Opensky", "debug.log"),
+      join(process.env.APPDATA || ".", "KryptonSky", "debug.log"),
       JSON.stringify({ at: new Date().toISOString(), site, detail }) + "\n",
     );
   } catch {}

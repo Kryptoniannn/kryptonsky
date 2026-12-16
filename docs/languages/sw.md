@@ -1,34 +1,34 @@
 [← Lugha](README.md) · Kiswahili · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../banner.png" width="600" alt="Opensky"></a>
+  <a href="https://saadkamal.github.io/opensky/"><img src="../banner.png" width="600" alt="KryptonSky"></a>
 </p>
 
-# Opensky — Mbadala bora wa OpenAI Skydive wenye msimbo huria
+# KryptonSky — Mbadala bora wa OpenAI Skydive wenye msimbo huria
 
-**Opensky ni msaidizi wa AI wa bila malipo kwa macOS, Windows na Linux.** Mwombe kwa sauti au maandishi afungue programu, abofye vitufe na aandike kwenye madirisha tofauti. Tumia [ChatGPT](#connections) kupitia Codex au chagua [Gemini Live](#connections). Tumia [Ollama](#local) na [Whisper](#local) kufanya kazi bila intaneti.
+**KryptonSky ni msaidizi wa AI wa bila malipo kwa macOS, Windows na Linux.** Mwombe kwa sauti au maandishi afungue programu, abofye vitufe na aandike kwenye madirisha tofauti. Tumia [ChatGPT](#connections) kupitia Codex au chagua [Gemini Live](#connections). Tumia [Ollama](#local) na [Whisper](#local) kufanya kazi bila intaneti.
 
-**[Pakua](#download)** · [Nunua kwa sauti · 33 s](https://saadkamal.github.io/opensky/#demo) · [Anza kutumia Opensky](#quick-start) · [Ulinganisho wa Opensky na OpenAI Skydive](#compare)
+**[Pakua](#download)** · [Nunua kwa sauti · 33 s](https://saadkamal.github.io/opensky/#demo) · [Anza kutumia KryptonSky](#quick-start) · [Ulinganisho wa KryptonSky na OpenAI Skydive](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="Nunua kwa sauti · 33 s"></a>
+  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/kryptonsky.gif" width="640" alt="Nunua kwa sauti · 33 s"></a>
 </p>
 
-**“Unaweza kunionyesha maoni ya wanunuzi?”** Opensky inatambua kuwa maoni pekee kwenye ukurasa wa kamera ya waridi yanahusu kamera nyeupe.
+**“Unaweza kunionyesha maoni ya wanunuzi?”** KryptonSky inatambua kuwa maoni pekee kwenye ukurasa wa kamera ya waridi yanahusu kamera nyeupe.
 
-[Amri za ndani](#commands) · [Chagua muunganisho](#connections) · [Endesha modeli ndani ya kompyuta](#local) · [Opensky hujibu kwa kasi gani?](#latency) · [Gharama](#costs) · [Jenga kutoka kwenye msimbo chanzo](#build-from-source)
+[Amri za ndani](#commands) · [Chagua muunganisho](#connections) · [Endesha modeli ndani ya kompyuta](#local) · [KryptonSky hujibu kwa kasi gani?](#latency) · [Gharama](#costs) · [Jenga kutoka kwenye msimbo chanzo](#build-from-source)
 
 <a id="download"></a>
 
 ## Pakua
 
-[Opensky 0.7.0](https://github.com/saadkamal/opensky/releases/tag/v0.7.0) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.7.0/SHA256SUMS) · [Linux / Omarchy](../linux.md)
+[KryptonSky 0.7.0](https://github.com/Kryptoniannn/kryptonsky/releases/tag/v0.7.0) · [SHA-256](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/SHA256SUMS) · [Linux / Omarchy](../linux.md)
 
 | Mfumo | Pakua | Usakinishaji |
 | --- | --- | --- |
-| macOS · Apple Silicon · 0.7.0 | [**DMG**](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-mac-arm64.zip) | Fungua DMG na uburute Opensky hadi kwenye **Applications**. |
-| Windows · x64 · 0.7.0 | [**EXE**](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-win-x64.zip) | Endesha `Setup.exe`. Ukitumia ZIP, toa folda yote, kisha fungua `Opensky.exe`. |
-| Linux · x64 · 0.7.0 | [**AppImage**](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-linux-x64.AppImage) · [**tar.gz**](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-linux-x64.tar.gz) | Sakinisha [zana za eneo-kazi](../linux.md), toa faili kutoka kwenye kumbukumbu, kisha endesha `./opensky`. Kuendesha AppImage (`chmod +x Opensky-0.7.0-linux-x64.AppImage && ./Opensky-0.7.0-linux-x64.AppImage`). |
+| macOS · Apple Silicon · 0.7.0 | [**DMG**](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-mac-arm64.dmg) · [ZIP](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-mac-arm64.zip) | Fungua DMG na uburute KryptonSky hadi kwenye **Applications**. |
+| Windows · x64 · 0.7.0 | [**EXE**](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-win-x64-Setup.exe) · [ZIP](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-win-x64.zip) | Endesha `Setup.exe`. Ukitumia ZIP, toa folda yote, kisha fungua `KryptonSky.exe`. |
+| Linux · x64 · 0.7.0 | [**AppImage**](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-linux-x64.AppImage) · [**tar.gz**](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-linux-x64.tar.gz) | Sakinisha [zana za eneo-kazi](../linux.md), toa faili kutoka kwenye kumbukumbu, kisha endesha `./opensky`. Kuendesha AppImage (`chmod +x KryptonSky-0.7.0-linux-x64.AppImage && ./KryptonSky-0.7.0-linux-x64.AppImage`). |
 
 Faili za Mac na Windows zimesainiwa. Apple imeidhinisha programu ya Mac na picha yake ya diski. X11 hutumia `xdotool`. Kwa Omarchy, fuata mwongozo wa Hyprland ili upau uelee na uweze kuweka njia za mkato. Ukitumia Hyprland, washa skrini moja tu.
 
@@ -40,13 +40,13 @@ Angalia masasisho katika **Settings → Preferences → Check for Updates** au k
 
 <a id="quick-start"></a>
 
-## Anza kutumia Opensky
+## Anza kutumia KryptonSky
 
 1. Kuijaribu bila akaunti, chagua **Skip for now**, andika `label Habari` kisha bonyeza <kbd>Enter</kbd>. Utaona “Habari”. Andika `open downloads` ili kufungua folda ya vipakuliwa.
-2. Kwa sauti au maswali kuhusu skrini, fungua **Settings → Connection**. Tafuta modeli yenye alama ya **Voice** au **Live audio + video**. Ukiwa na ufunguo wa Google AI Studio, Gemini 4 Live ndiyo chaguo la kwanza. Opensky pia inaweza kugundua muunganisho uliowekwa awali au kuingia kwa ChatGPT kupitia Codex. Chagua **Continue → Check all permissions**. Kwenye Mac, ruhusu **Accessibility** na **Screen Recording**, kisha fungua tena programu ikiombwa. Ruhusu **Microphone** kwa sauti. Windows haiwezi kudhibiti madirisha yenye ruhusa za msimamizi. Linux hukagua zana za eneo-kazi.
-3. Chagua **Start listening** au **Use text only**. Kwa modeli ya maandishi, tumia **Save changes**. Jina la mtoa huduma na modeli huonekana chini ya sehemu ya kuandika. Fungua upau kwa <kbd>Ctrl</kbd> + <kbd>Space</kbd> au **Show Opensky** kwenye trei ya mfumo. Upau hujificha kazi inapoendelea. Angalia **Preferences** ikiwa njia hiyo ya mkato inatumiwa na programu nyingine.
+2. Kwa sauti au maswali kuhusu skrini, fungua **Settings → Connection**. Tafuta modeli yenye alama ya **Voice** au **Live audio + video**. Ukiwa na ufunguo wa Google AI Studio, Gemini 4 Live ndiyo chaguo la kwanza. KryptonSky pia inaweza kugundua muunganisho uliowekwa awali au kuingia kwa ChatGPT kupitia Codex. Chagua **Continue → Check all permissions**. Kwenye Mac, ruhusu **Accessibility** na **Screen Recording**, kisha fungua tena programu ikiombwa. Ruhusu **Microphone** kwa sauti. Windows haiwezi kudhibiti madirisha yenye ruhusa za msimamizi. Linux hukagua zana za eneo-kazi.
+3. Chagua **Start listening** au **Use text only**. Kwa modeli ya maandishi, tumia **Save changes**. Jina la mtoa huduma na modeli huonekana chini ya sehemu ya kuandika. Fungua upau kwa <kbd>Ctrl</kbd> + <kbd>Space</kbd> au **Show KryptonSky** kwenye trei ya mfumo. Upau hujificha kazi inapoendelea. Angalia **Preferences** ikiwa njia hiyo ya mkato inatumiwa na programu nyingine.
 
-Kwenye Mac, chagua **Settings → Permissions → Microphone → Allow**. Ikiwa ruhusa ilikataliwa, ruhusu Opensky katika **Privacy & Security → Microphone** ya macOS, funga programu kabisa kisha uifungue tena.
+Kwenye Mac, chagua **Settings → Permissions → Microphone → Allow**. Ikiwa ruhusa ilikataliwa, ruhusu KryptonSky katika **Privacy & Security → Microphone** ya macOS, funga programu kabisa kisha uifungue tena.
 
 ### Tumia lugha yako
 
@@ -75,7 +75,7 @@ Kabla ya kuandika amri za ndani, bonyeza **Stop** kwenye upau au trei ili kukati
 
 ## Nunua kwa sauti
 
-Katika onyesho, Opensky ilipata Instax Mini 13 ya waridi kwenye JB Hi-Fi, ikafungua maoni ya wanunuzi, kisha ikaongeza kamera kwenye kikapu ilipoombwa. Jaribio la Linux kwa GPT-6.3 Astra katika hali ya **Fast** lilichukua sekunde 73. Vipindi vya kusubiri vilipunguzwa na masimulizi pamoja na muziki vikaongezwa.
+Katika onyesho, KryptonSky ilipata Instax Mini 13 ya waridi kwenye JB Hi-Fi, ikafungua maoni ya wanunuzi, kisha ikaongeza kamera kwenye kikapu ilipoombwa. Jaribio la Linux kwa GPT-6.3 Astra katika hali ya **Fast** lilichukua sekunde 73. Vipindi vya kusubiri vilipunguzwa na masimulizi pamoja na muziki vikaongezwa.
 
 [![Nunua kwa sauti · 33 s](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
 
@@ -85,7 +85,7 @@ Katika onyesho, Opensky ilipata Instax Mini 13 ya waridi kwenye JB Hi-Fi, ikafun
 
 [**3:40 · 2048 → LibreOffice → Excalidraw → mandharinyuma mapya ya eneo-kazi**](https://saadkamal.github.io/opensky/#stargazing)
 
-### Madirisha ya Opensky
+### Madirisha ya KryptonSky
 
 | Amri | Voice |
 | --- | --- |
@@ -97,9 +97,9 @@ Katika onyesho, Opensky ilipata Instax Mini 13 ya waridi kwenye JB Hi-Fi, ikafun
 
 <a id="compare"></a>
 
-## Ulinganisho wa Opensky na OpenAI Skydive
+## Ulinganisho wa KryptonSky na OpenAI Skydive
 
-| | Opensky | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
+| | KryptonSky | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
 | --- | --- | --- |
 | Pakua | [macOS · Windows · Linux](#download) | [ChatGPT · macOS 26+](https://learn.chatgpt.com/docs/features/skydive) |
 | Chagua muunganisho | [ChatGPT · Gemini Live · OpenRouter](#connections) · [Ollama · Whisper](#local) | OpenAI · ChatGPT |
@@ -109,9 +109,9 @@ Katika onyesho, Opensky ilipata Instax Mini 13 ya waridi kwenye JB Hi-Fi, ikafun
 
 **Je, ninaweza kutoa amri kwa sauti bila intaneti?** Ndiyo. Pakua modeli inayoweza kuelewa picha na toleo la Whisper linalotumia lugha nyingi. Endesha zote mbili kwenye kompyuta yako na uzime huduma za wingu za Ollama. [Endesha modeli ndani ya kompyuta](#local)
 
-**Ninaweza kuiomba Opensky ifanye nini?** “Nionyeshe kitufe cha kunyamazisha maikrofoni.”
+**Ninaweza kuiomba KryptonSky ifanye nini?** “Nionyeshe kitufe cha kunyamazisha maikrofoni.”
 
-[Opensky vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
+[KryptonSky vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
 
 <a id="connections"></a>
 
@@ -127,7 +127,7 @@ Katika onyesho, Opensky ilipata Instax Mini 13 ya waridi kwenye JB Hi-Fi, ikafun
 
 `GEMINI_API_KEY` · `OPENROUTER_API_KEY` · `AI_GATEWAY_API_KEY` · `OPENAI_API_KEY`
 
-Ingiza funguo kwenye **Settings → Connection** au weka thamani inayofaa katika mazingira kabla ya kuanzisha programu. Miunganisho yote miwili ya OpenRouter hutumia ufunguo mmoja. Ukibadilisha mtoa huduma, kusikiliza kiotomatiki huzimwa. Kwa [Ollama](https://ollama.com/download), zima huduma za wingu, endesha `ollama pull qwen3-vl:2b-instruct`, kisha chagua **Ollama** na modeli iliyosakinishwa kwenye `127.0.0.1:11434`. Kwa [MonstarX Studio](https://github.com/saadkamal/monstarx-studio) kwenye Mac au Windows, pakia modeli ya picha kama Qwen4, zima kushiriki kwenye mtandao, acha API kwenye `127.0.0.1:8080` na bonyeza **Refresh** kwenye Opensky.
+Ingiza funguo kwenye **Settings → Connection** au weka thamani inayofaa katika mazingira kabla ya kuanzisha programu. Miunganisho yote miwili ya OpenRouter hutumia ufunguo mmoja. Ukibadilisha mtoa huduma, kusikiliza kiotomatiki huzimwa. Kwa [Ollama](https://ollama.com/download), zima huduma za wingu, endesha `ollama pull qwen3-vl:2b-instruct`, kisha chagua **Ollama** na modeli iliyosakinishwa kwenye `127.0.0.1:11434`. Kwa [MonstarX Studio](https://github.com/saadkamal/monstarx-studio) kwenye Mac au Windows, pakia modeli ya picha kama Qwen4, zima kushiriki kwenye mtandao, acha API kwenye `127.0.0.1:8080` na bonyeza **Refresh** kwenye KryptonSky.
 
 <a id="local"></a>
 
@@ -159,7 +159,7 @@ Gemini Live na MiniCPM Live zinaendelea kushiriki skrini kuu na sauti hata wakat
 
 <a id="latency"></a>
 
-## Opensky hujibu kwa kasi gani?
+## KryptonSky hujibu kwa kasi gani?
 
 Katika jaribio la eneo-kazi lililoigizwa, mandharinyuma yalibadilika kutoka bluu hadi nyekundu sauti ilipokuwa ikicheza. Majibu yote manane yalitaja nyekundu. Muda wa kati wa kuunganisha na muda kutoka mwisho wa sauti hadi ombi la kwanza la tendo ulikuwa sekunde 0.83 na 1.31 kwa Gemini 4 Live ya Google, au 3.47 na 1.16 kwa Gemini 3.8 Live ya OpenRouter. Muda wa kubofya haukujumuishwa. Gemini Live ina kikomo cha [picha moja kwa sekunde](https://aistudio.google.com/docs/live-api/capabilities#sending-video). [Skydive](https://learn.chatgpt.com/docs/features/skydive) hutazama na kusikiliza wakati ikitenda. Kipimo cha OpenAI kinahusisha kuona badiliko na kubofya.
 
@@ -173,13 +173,13 @@ Kwenye M3 Max yenye GB 48 za kumbukumbu, Whisper iliyo tayari ilifikisha amri ya
 | Qwen3-VL 4B · Ollama | 2.33 s | 7/7 |
 | Qwen3-VL 8B · Ollama | 4.94 s | 7/7 |
 
-[Opensky](https://saadkamal.github.io/opensky/inside-opensky/) · [Gemini Live](../latency.md) · [Whisper](../benchmarks/whisper.md) · [CSV / JSON](../benchmarks/)
+[KryptonSky](https://saadkamal.github.io/opensky/inside-opensky/) · [Gemini Live](../latency.md) · [Whisper](../benchmarks/whisper.md) · [CSV / JSON](../benchmarks/)
 
 <a id="costs"></a>
 
 ## Gharama
 
-Opensky ni bure. Amri na modeli za ndani hazina ada za API. ChatGPT hutumia mgao wa Codex. Makadirio ya USD yanatumia amri 30 za sekunde sita kwa saa, tendo moja na ufuatiliaji kwa kila amri, na kikao kipya baada ya amri tatu. Safu mbili za Gemini Live zina idadi sawa ya amri, lakini muda tofauti wa kushiriki. Gharama halisi hutegemea matumizi.
+KryptonSky ni bure. Amri na modeli za ndani hazina ada za API. ChatGPT hutumia mgao wa Codex. Makadirio ya USD yanatumia amri 30 za sekunde sita kwa saa, tendo moja na ufuatiliaji kwa kila amri, na kikao kipya baada ya amri tatu. Safu mbili za Gemini Live zina idadi sawa ya amri, lakini muda tofauti wa kushiriki. Gharama halisi hutegemea matumizi.
 
 | Muunganisho | 1 h | 5 h | 8 h |
 | --- | --- | --- | --- |
@@ -194,7 +194,7 @@ Opensky ni bure. Amri na modeli za ndani hazina ada za API. ChatGPT hutumia mgao
 
 ## Utatuzi wa matatizo
 
-Orodha ikiwa tupu, washa seva yako na bonyeza **Refresh**. Ukiona **Text only**, kagua Whisper na ruhusa ya **Microphone**. Fungua tena Opensky baada ya kubadili ruhusa kwenye Mac. Kwenye Linux, kagua zana za eneo-kazi, usaidizi wa trei na Secret Service au KWallet kwa kuhifadhi funguo. Simamisha kazi ikiwa kibofyo hakilengi. MiniCPM ikikwama kupakia, ondoa modeli nyingine kubwa kutoka kwenye kumbukumbu.
+Orodha ikiwa tupu, washa seva yako na bonyeza **Refresh**. Ukiona **Text only**, kagua Whisper na ruhusa ya **Microphone**. Fungua tena KryptonSky baada ya kubadili ruhusa kwenye Mac. Kwenye Linux, kagua zana za eneo-kazi, usaidizi wa trei na Secret Service au KWallet kwa kuhifadhi funguo. Simamisha kazi ikiwa kibofyo hakilengi. MiniCPM ikikwama kupakia, ondoa modeli nyingine kubwa kutoka kwenye kumbukumbu.
 
 <a id="build-from-source"></a>
 
@@ -205,7 +205,7 @@ Programu, majaribio na vifurushi vilitengenezwa kwa [GPT-6.3 Astra](https://deve
 Tumia Node.js 24 na npm. Kwenye Linux, sakinisha [zana za eneo-kazi](../linux.md) kwanza.
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
+git clone https://github.com/Kryptoniannn/kryptonsky.git
 cd opensky
 npm ci
 npm start
@@ -215,6 +215,6 @@ Tumia `npm run check` kukagua umbizo na kuendesha majaribio bila intaneti, `npm 
 
 ## Michango na leseni
 
-[CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/commands.js`](../../app/commands.js) · [`app/main.js`](../../app/main.js) · [GitHub Issues](https://github.com/saadkamal/opensky/issues/new?template=bug.yml) · [MIT](../../LICENSE) · [Demo](../../demo/README.md#credits)
+[CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/commands.js`](../../app/commands.js) · [`app/main.js`](../../app/main.js) · [GitHub Issues](https://github.com/Kryptoniannn/kryptonsky/issues/new?template=bug.yml) · [MIT](../../LICENSE) · [Demo](../../demo/README.md#credits)
 
-Opensky ni mradi huru chini ya leseni ya MIT. Unaweza kuitumia, kuibadilisha na kutengeneza nakala yako. Akaunti ya Opensky wala seva binafsi haihitajiki. Huduma na modeli za wahusika wengine zina masharti yao. Hakimiliki 2026 Saad Kamal na wachangiaji wa Opensky.
+KryptonSky ni mradi huru chini ya leseni ya MIT. Unaweza kuitumia, kuibadilisha na kutengeneza nakala yako. Akaunti ya KryptonSky wala seva binafsi haihitajiki. Huduma na modeli za wahusika wengine zina masharti yao. Hakimiliki 2026 Saad Kamal na wachangiaji wa KryptonSky.

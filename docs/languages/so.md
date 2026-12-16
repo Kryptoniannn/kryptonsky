@@ -1,20 +1,20 @@
 [← Luqadaha](README.md) · Soomaali · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../banner.png" width="600" alt="Opensky"></a>
+  <a href="https://saadkamal.github.io/opensky/"><img src="../banner.png" width="600" alt="KryptonSky"></a>
 </p>
 
-# Opensky — Beddelka ugu fiican ee OpenAI Skydive ee koodhkiisu furan yahay
+# KryptonSky — Beddelka ugu fiican ee OpenAI Skydive ee koodhkiisu furan yahay
 
-**Opensky waa kaaliye AI oo bilaash ah oo ku shaqeeya macOS, Windows iyo Linux.** Cod ama qoraal ku weydii inuu furo barnaamijyo, gujiyo badhamo ama wax ku qoro daaqado kala duwan. Adeegso [ChatGPT](#connections) adigoo maraya Codex ama dooro [Gemini Live](#connections). Si aad u shaqayso internet la’aan, adeegso [Ollama](#local) iyo [Whisper](#local).
+**KryptonSky waa kaaliye AI oo bilaash ah oo ku shaqeeya macOS, Windows iyo Linux.** Cod ama qoraal ku weydii inuu furo barnaamijyo, gujiyo badhamo ama wax ku qoro daaqado kala duwan. Adeegso [ChatGPT](#connections) adigoo maraya Codex ama dooro [Gemini Live](#connections). Si aad u shaqayso internet la’aan, adeegso [Ollama](#local) iyo [Whisper](#local).
 
-**[Soo dejiso](#download)** · [Cod ku dukaamayso · 33 s](https://saadkamal.github.io/opensky/#demo) · [Bilowga](#quick-start) · [Isbarbardhigga Opensky iyo OpenAI Skydive](#compare)
+**[Soo dejiso](#download)** · [Cod ku dukaamayso · 33 s](https://saadkamal.github.io/opensky/#demo) · [Bilowga](#quick-start) · [Isbarbardhigga KryptonSky iyo OpenAI Skydive](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="Cod ku dukaamayso · 33 s"></a>
+  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/kryptonsky.gif" width="640" alt="Cod ku dukaamayso · 33 s"></a>
 </p>
 
-**“Ma i tusi kartaa faallooyinka macaamiisha?”** Opensky wuxuu ogaadaa in faallada keliya ee ku jirta bogga kamaradda casaanka khafiifka ah ay ku saabsan tahay nooca cad.
+**“Ma i tusi kartaa faallooyinka macaamiisha?”** KryptonSky wuxuu ogaadaa in faallada keliya ee ku jirta bogga kamaradda casaanka khafiifka ah ay ku saabsan tahay nooca cad.
 
 [Amarrada gudaha](#commands) · [Dooro isku xidhka](#connections) · [Moodeellada gudaha](#local) · [Xawaaraha jawaabta](#latency) · [Kharashyada](#costs) · [Ka dhis koodhka isha](#build-from-source)
 
@@ -22,13 +22,13 @@
 
 ## Soo dejiso
 
-[Opensky 0.7.0](https://github.com/saadkamal/opensky/releases/tag/v0.7.0) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.7.0/SHA256SUMS) · [Linux / Omarchy](../linux.md)
+[KryptonSky 0.7.0](https://github.com/Kryptoniannn/kryptonsky/releases/tag/v0.7.0) · [SHA-256](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/SHA256SUMS) · [Linux / Omarchy](../linux.md)
 
 | Nidaamka | Soo dejiso | Rakibidda |
 | --- | --- | --- |
-| macOS · Apple Silicon · 0.7.0 | [**DMG**](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-mac-arm64.zip) | Fur DMG, kadib Opensky u jiid galka **Applications**. |
-| Windows · x64 · 0.7.0 | [**EXE**](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-win-x64.zip) | Socodsii `Setup.exe`. Haddii aad ZIP adeegsato, soo saar galka oo dhan kadib fur `Opensky.exe`. |
-| Linux · x64 · 0.7.0 | [**AppImage**](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-linux-x64.AppImage) · [**tar.gz**](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-linux-x64.tar.gz) | Rakib [qalabka shaashadda](../linux.md), fur xidhmada, kadib socodsii `./opensky`. Si aad u socodsiiso AppImage (`chmod +x Opensky-0.7.0-linux-x64.AppImage && ./Opensky-0.7.0-linux-x64.AppImage`). |
+| macOS · Apple Silicon · 0.7.0 | [**DMG**](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-mac-arm64.dmg) · [ZIP](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-mac-arm64.zip) | Fur DMG, kadib KryptonSky u jiid galka **Applications**. |
+| Windows · x64 · 0.7.0 | [**EXE**](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-win-x64-Setup.exe) · [ZIP](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-win-x64.zip) | Socodsii `Setup.exe`. Haddii aad ZIP adeegsato, soo saar galka oo dhan kadib fur `KryptonSky.exe`. |
+| Linux · x64 · 0.7.0 | [**AppImage**](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-linux-x64.AppImage) · [**tar.gz**](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-linux-x64.tar.gz) | Rakib [qalabka shaashadda](../linux.md), fur xidhmada, kadib socodsii `./opensky`. Si aad u socodsiiso AppImage (`chmod +x KryptonSky-0.7.0-linux-x64.AppImage && ./KryptonSky-0.7.0-linux-x64.AppImage`). |
 
 Xidhmooyinka Mac iyo Windows waa la saxeexay. Apple waxay ansixisay barnaamijka Mac iyo sawirka diskiisa. X11 wuxuu adeegsadaa `xdotool`. Omarchy, ka eeg hagaha Hyprland sida loo sabbeeyo baarka loona dejiyo furayaasha gaagaaban. Hyprland wuxuu u baahan yahay hal shaashad oo shaqaynaysa.
 
@@ -43,10 +43,10 @@ Ka hubi cusboonaysiinta **Settings → Preferences → Check for Updates** ama s
 ## Bilowga
 
 1. Si aad u tijaabiso akoon la’aan, dooro **Skip for now**. Qor `label Salaan` oo riix <kbd>Enter</kbd>. “Salaan” ayaa soo muuqanaysa. Qor `open downloads` si aad u furto galka Downloads.
-2. Cod iyo su’aalo ku saabsan shaashadda, fur **Settings → Connection**. Dooro moodeel ay ku qoran tahay **Voice** ama **Live audio + video**. Furaha Google AI Studio wuxuu bilaabaa Gemini 4 Live. Opensky sidoo kale wuxuu heli karaa adeeg hore loo dejiyay ama galitaanka ChatGPT ee Codex. Dooro **Continue → Check all permissions**. Mac-ga sii **Accessibility** iyo **Screen Recording**, oo dib u fur barnaamijka haddii lagu faro. Sii **Microphone** codka. Windows ma xakameeyo daaqadaha leh awood maamule. Linux wuxuu hubiyaa qalabka loo baahan yahay.
-3. Dooro **Start listening** ama **Use text only**. Moodeel qoraal ah ku kaydi **Save changes**. Adeegga iyo moodeelka waxay ka muuqdaan hoosta goobta gelinta. Baarka ku fur <kbd>Ctrl</kbd> + <kbd>Space</kbd> ama **Show Opensky** ee saxanka nidaamka. Baarku wuu qarsoomaa inta hawshu socoto. Ka eeg **Preferences** haddii fure kale isku dhaco.
+2. Cod iyo su’aalo ku saabsan shaashadda, fur **Settings → Connection**. Dooro moodeel ay ku qoran tahay **Voice** ama **Live audio + video**. Furaha Google AI Studio wuxuu bilaabaa Gemini 4 Live. KryptonSky sidoo kale wuxuu heli karaa adeeg hore loo dejiyay ama galitaanka ChatGPT ee Codex. Dooro **Continue → Check all permissions**. Mac-ga sii **Accessibility** iyo **Screen Recording**, oo dib u fur barnaamijka haddii lagu faro. Sii **Microphone** codka. Windows ma xakameeyo daaqadaha leh awood maamule. Linux wuxuu hubiyaa qalabka loo baahan yahay.
+3. Dooro **Start listening** ama **Use text only**. Moodeel qoraal ah ku kaydi **Save changes**. Adeegga iyo moodeelka waxay ka muuqdaan hoosta goobta gelinta. Baarka ku fur <kbd>Ctrl</kbd> + <kbd>Space</kbd> ama **Show KryptonSky** ee saxanka nidaamka. Baarku wuu qarsoomaa inta hawshu socoto. Ka eeg **Preferences** haddii fure kale isku dhaco.
 
-Mac-ga, dooro **Settings → Permissions → Microphone → Allow**. Haddii oggolaanshaha la diiday, Opensky u oggolow **Privacy & Security → Microphone** ee macOS, ka bax barnaamijka gabi ahaan oo dib u fur.
+Mac-ga, dooro **Settings → Permissions → Microphone → Allow**. Haddii oggolaanshaha la diiday, KryptonSky u oggolow **Privacy & Security → Microphone** ee macOS, ka bax barnaamijka gabi ahaan oo dib u fur.
 
 ### Afkaaga isticmaal
 
@@ -75,7 +75,7 @@ Dooro **Stop** baarka ama saxanka nidaamka si aad u joojiso gudbinta ka hor inta
 
 ## Cod ku dukaamayso
 
-Bandhiggu wuxuu tusayaa Opensky oo JB Hi-Fi ka helaya Instax Mini 13 casaan khafiif ah, furaya faallooyinka, dabadeedna ku daraya dambiisha marka la codsado. Tijaabada Linux, GPT-6.3 Astra iyo **Fast** waxay qaadatay 73 ilbiriqsi. Hakadyada waa la jaray, cod iyo muusigna waa lagu daray.
+Bandhiggu wuxuu tusayaa KryptonSky oo JB Hi-Fi ka helaya Instax Mini 13 casaan khafiif ah, furaya faallooyinka, dabadeedna ku daraya dambiisha marka la codsado. Tijaabada Linux, GPT-6.3 Astra iyo **Fast** waxay qaadatay 73 ilbiriqsi. Hakadyada waa la jaray, cod iyo muusigna waa lagu daray.
 
 [![Cod ku dukaamayso · 33 s](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
 
@@ -85,7 +85,7 @@ Bandhiggu wuxuu tusayaa Opensky oo JB Hi-Fi ka helaya Instax Mini 13 casaan khaf
 
 [**3:40 · 2048 → LibreOffice → Excalidraw → sawir cusub oo shaashadda ah**](https://saadkamal.github.io/opensky/#stargazing)
 
-### Daaqadaha Opensky
+### Daaqadaha KryptonSky
 
 | Amar | Voice |
 | --- | --- |
@@ -97,9 +97,9 @@ Bandhiggu wuxuu tusayaa Opensky oo JB Hi-Fi ka helaya Instax Mini 13 casaan khaf
 
 <a id="compare"></a>
 
-## Isbarbardhigga Opensky iyo OpenAI Skydive
+## Isbarbardhigga KryptonSky iyo OpenAI Skydive
 
-| | Opensky | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
+| | KryptonSky | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
 | --- | --- | --- |
 | Soo dejiso | [macOS · Windows · Linux](#download) | [ChatGPT · macOS 26+](https://learn.chatgpt.com/docs/features/skydive) |
 | Dooro isku xidhka | [ChatGPT · Gemini Live · OpenRouter](#connections) · [Ollama · Whisper](#local) | OpenAI · ChatGPT |
@@ -109,9 +109,9 @@ Bandhiggu wuxuu tusayaa Opensky oo JB Hi-Fi ka helaya Instax Mini 13 casaan khaf
 
 **Cod ma ku amri karaa anigoon internet haysan?** Haa. Soo dejiso moodeel fahma sawirrada iyo Whisper oo luqado badan taageera. Labadaba ku socodsii kombiyuutarkaaga oo dami adeegyada daruurta ee Ollama. [Moodeellada gudaha](#local)
 
-**Maxaan weydiin karaa Opensky?** “I tus badhanka lagu damiyo makarafoonka.”
+**Maxaan weydiin karaa KryptonSky?** “I tus badhanka lagu damiyo makarafoonka.”
 
-[Opensky vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
+[KryptonSky vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
 
 <a id="connections"></a>
 
@@ -127,7 +127,7 @@ Bandhiggu wuxuu tusayaa Opensky oo JB Hi-Fi ka helaya Instax Mini 13 casaan khaf
 
 `GEMINI_API_KEY` · `OPENROUTER_API_KEY` · `AI_GATEWAY_API_KEY` · `OPENAI_API_KEY`
 
-Furayaasha geli **Settings → Connection** ama deji doorsoomaha ku habboon ka hor bilaabidda. Labada isku xidh ee OpenRouter isku fure ayay leeyihiin. Beddelashada adeeggu way damisaa dhegaysiga otomaatiga ah. [Ollama](https://ollama.com/download) ka dami adeegga daruurta, socodsii `ollama pull qwen3-vl:2b-instruct`, dooro **Ollama** iyo moodeelka ku jira `127.0.0.1:11434`. Mac ama Windows, [MonstarX Studio](https://github.com/saadkamal/monstarx-studio) ku shub moodeel sawir sida Qwen4, dami wadaagista shabakadda, API-ga gudaha ku hay `127.0.0.1:8080` oo **Refresh** ku dhufo Opensky.
+Furayaasha geli **Settings → Connection** ama deji doorsoomaha ku habboon ka hor bilaabidda. Labada isku xidh ee OpenRouter isku fure ayay leeyihiin. Beddelashada adeeggu way damisaa dhegaysiga otomaatiga ah. [Ollama](https://ollama.com/download) ka dami adeegga daruurta, socodsii `ollama pull qwen3-vl:2b-instruct`, dooro **Ollama** iyo moodeelka ku jira `127.0.0.1:11434`. Mac ama Windows, [MonstarX Studio](https://github.com/saadkamal/monstarx-studio) ku shub moodeel sawir sida Qwen4, dami wadaagista shabakadda, API-ga gudaha ku hay `127.0.0.1:8080` oo **Refresh** ku dhufo KryptonSky.
 
 <a id="local"></a>
 
@@ -153,7 +153,7 @@ npm run opensky -- minicpm --memory-saver
 
 ## Asturnaanta
 
-Gemini Live iyo MiniCPM Live waxay wadaagaan makarafoonka iyo shaashadda weyn xilliga aamusnaanta. MiniCPM gudaha ayuu ku farsameeyaa xogta, faylal ku meel gaar ahna way hadhi karaan marka uu burburo. **Listen automatically on launch** wuxuu wadaagga bilaabaa marka Opensky furmo. Xidh daaqadaha gaarka ah oo la soco fal kasta. Moodeelku wuu khaldi karaa bartilmaameedka ama qoraalka bogga ayuu amar u qaadan karaa. Adeeg gudaha ahi si toos ah uguma wareego daruurta.
+Gemini Live iyo MiniCPM Live waxay wadaagaan makarafoonka iyo shaashadda weyn xilliga aamusnaanta. MiniCPM gudaha ayuu ku farsameeyaa xogta, faylal ku meel gaar ahna way hadhi karaan marka uu burburo. **Listen automatically on launch** wuxuu wadaagga bilaabaa marka KryptonSky furmo. Xidh daaqadaha gaarka ah oo la soco fal kasta. Moodeelku wuu khaldi karaa bartilmaameedka ama qoraalka bogga ayuu amar u qaadan karaa. Adeeg gudaha ahi si toos ah uguma wareego daruurta.
 
 [SECURITY.md](../../SECURITY.md) · [Linux / Omarchy](../linux.md)
 
@@ -173,13 +173,13 @@ M3 Max oo 48 GB RAM leh, Whisper oo diyaar ah wuxuu amarka rogista ku jawaabay 3
 | Qwen3-VL 4B · Ollama | 2.33 s | 7/7 |
 | Qwen3-VL 8B · Ollama | 4.94 s | 7/7 |
 
-[Opensky](https://saadkamal.github.io/opensky/inside-opensky/) · [Gemini Live](../latency.md) · [Whisper](../benchmarks/whisper.md) · [CSV / JSON](../benchmarks/)
+[KryptonSky](https://saadkamal.github.io/opensky/inside-opensky/) · [Gemini Live](../latency.md) · [Whisper](../benchmarks/whisper.md) · [CSV / JSON](../benchmarks/)
 
 <a id="costs"></a>
 
 ## Kharashyada
 
-Opensky waa bilaash. Amarrada iyo moodeellada gudaha ma laha kharash API. ChatGPT wuxuu isticmaalaa qoondada Codex. Qiyaasta USD waa 30 amar oo midkiiba lix ilbiriqsi yahay saacaddii, hal fal iyo daba-gal amar kasta, iyo kalfadhi cusub saddexdii amarba. Labada saf ee Gemini Live waxay ku kala duwan yihiin muddada wadaagista iyadoo tirada amaradu isku mid tahay.
+KryptonSky waa bilaash. Amarrada iyo moodeellada gudaha ma laha kharash API. ChatGPT wuxuu isticmaalaa qoondada Codex. Qiyaasta USD waa 30 amar oo midkiiba lix ilbiriqsi yahay saacaddii, hal fal iyo daba-gal amar kasta, iyo kalfadhi cusub saddexdii amarba. Labada saf ee Gemini Live waxay ku kala duwan yihiin muddada wadaagista iyadoo tirada amaradu isku mid tahay.
 
 | Isku xidhka | 1 h | 5 h | 8 h |
 | --- | --- | --- | --- |
@@ -205,7 +205,7 @@ Barnaamijka, tijaabooyinka iyo xidhmooyinka waxaa lagu sameeyay [GPT-6.3 Astra](
 Isticmaal Node.js 24 iyo npm. Linux marka hore ku rakib [qalabka shaashadda](../linux.md).
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
+git clone https://github.com/Kryptoniannn/kryptonsky.git
 cd opensky
 npm ci
 npm start
@@ -215,6 +215,6 @@ npm start
 
 ## Wax ku biirinta iyo shatiga
 
-[CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/commands.js`](../../app/commands.js) · [`app/main.js`](../../app/main.js) · [GitHub Issues](https://github.com/saadkamal/opensky/issues/new?template=bug.yml) · [MIT](../../LICENSE) · [Demo](../../demo/README.md#credits)
+[CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/commands.js`](../../app/commands.js) · [`app/main.js`](../../app/main.js) · [GitHub Issues](https://github.com/Kryptoniannn/kryptonsky/issues/new?template=bug.yml) · [MIT](../../LICENSE) · [Demo](../../demo/README.md#credits)
 
-Opensky waa mashruuc madaxbannaan oo leh shatiga MIT. Waad adeegsan kartaa, beddeli kartaa, nuqulkaagana samayn kartaa. Akoon Opensky ama seerfar gaar ah looma baahna. Adeegyada iyo moodeellada kale waxay leeyihiin shuruudahooda. Xuquuqda daabacaadda 2026 Saad Kamal iyo wax ku biiriyeyaasha Opensky.
+KryptonSky waa mashruuc madaxbannaan oo leh shatiga MIT. Waad adeegsan kartaa, beddeli kartaa, nuqulkaagana samayn kartaa. Akoon KryptonSky ama seerfar gaar ah looma baahna. Adeegyada iyo moodeellada kale waxay leeyihiin shuruudahooda. Xuquuqda daabacaadda 2026 Saad Kamal iyo wax ku biiriyeyaasha KryptonSky.

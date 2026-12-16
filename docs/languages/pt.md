@@ -1,20 +1,20 @@
 [← Idiomas](README.md) · português · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../banner.png" width="600" alt="Opensky"></a>
+  <a href="https://saadkamal.github.io/opensky/"><img src="../banner.png" width="600" alt="KryptonSky"></a>
 </p>
 
-# Opensky — A melhor alternativa de código aberto ao OpenAI Skydive
+# KryptonSky — A melhor alternativa de código aberto ao OpenAI Skydive
 
-**O Opensky é um agente de IA gratuito para macOS, Windows e Linux.** Pede-lhe por voz ou por escrito que abra aplicações, clique em botões e escreva em diferentes janelas. Usa o [ChatGPT](#connections) através do Codex ou escolhe o [Gemini Live](#connections). Com o [Ollama](#local) e o [Whisper](#local), podes trabalhar sem ligação à Internet.
+**O KryptonSky é um agente de IA gratuito para macOS, Windows e Linux.** Pede-lhe por voz ou por escrito que abra aplicações, clique em botões e escreva em diferentes janelas. Usa o [ChatGPT](#connections) através do Codex ou escolhe o [Gemini Live](#connections). Com o [Ollama](#local) e o [Whisper](#local), podes trabalhar sem ligação à Internet.
 
-**[Transferência e instalação](#download)** · [Demonstração · 33 s](https://saadkamal.github.io/opensky/#demo) · [Primeira execução](#quick-start) · [Opensky e OpenAI Skydive](#compare)
+**[Transferência e instalação](#download)** · [Demonstração · 33 s](https://saadkamal.github.io/opensky/#demo) · [Primeira execução](#quick-start) · [KryptonSky e OpenAI Skydive](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="Demonstração · 33 s"></a>
+  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/kryptonsky.gif" width="640" alt="Demonstração · 33 s"></a>
 </p>
 
-**«Podes mostrar-me as avaliações?»** O Opensky encontra uma única avaliação na página da máquina fotográfica cor-de-rosa e avisa que se refere ao modelo branco.
+**«Podes mostrar-me as avaliações?»** O KryptonSky encontra uma única avaliação na página da máquina fotográfica cor-de-rosa e avisa que se refere ao modelo branco.
 
 [Escolha da ligação](#connections) · [Modelos locais](#local) · [Latência e arquitetura](#latency) · [Custos](#costs) · [Compilação do código-fonte](#build-from-source)
 
@@ -22,13 +22,13 @@
 
 ## Transferência e instalação
 
-[Opensky 0.7.0](https://github.com/saadkamal/opensky/releases/tag/v0.7.0) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.7.0/SHA256SUMS) · [Compilação do código-fonte](#build-from-source)
+[KryptonSky 0.7.0](https://github.com/Kryptoniannn/kryptonsky/releases/tag/v0.7.0) · [SHA-256](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/SHA256SUMS) · [Compilação do código-fonte](#build-from-source)
 
 | Plataforma | Descarregar | Instalação |
 | --- | --- | --- |
-| macOS · Apple Silicon | [DMG](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-mac-arm64.zip) | No Mac, arrasta o Opensky do DMG para **Applications**. |
-| Windows · x64 | [Setup.exe](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-win-x64.zip) | No Windows, executa `Setup.exe`. Para o ZIP portátil, extrair toda a pasta e iniciar `Opensky.exe`. |
-| Linux · x64 | [AppImage](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-linux-x64.AppImage) · [tar.gz](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-linux-x64.tar.gz) | **AppImage** — `chmod +x Opensky-0.7.0-linux-x64.AppImage` → `./Opensky-0.7.0-linux-x64.AppImage`. **tar.gz** — No Linux, instala as ferramentas, descomprime o ficheiro e executa `./opensky`. [Guia de Linux](../linux.md) |
+| macOS · Apple Silicon | [DMG](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-mac-arm64.dmg) · [ZIP](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-mac-arm64.zip) | No Mac, arrasta o KryptonSky do DMG para **Applications**. |
+| Windows · x64 | [Setup.exe](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-win-x64-Setup.exe) · [ZIP](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-win-x64.zip) | No Windows, executa `Setup.exe`. Para o ZIP portátil, extrair toda a pasta e iniciar `KryptonSky.exe`. |
+| Linux · x64 | [AppImage](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-linux-x64.AppImage) · [tar.gz](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-linux-x64.tar.gz) | **AppImage** — `chmod +x KryptonSky-0.7.0-linux-x64.AppImage` → `./KryptonSky-0.7.0-linux-x64.AppImage`. **tar.gz** — No Linux, instala as ferramentas, descomprime o ficheiro e executa `./opensky`. [Guia de Linux](../linux.md) |
 
 **Windows 0.7.0** · [Settings → Preferences → Pointer tolerance → Controller](../commands.md#gamepads-and-pointer-drift)
 
@@ -40,9 +40,9 @@ Os ficheiros para macOS e Windows têm assinatura digital. A Apple verificou a a
 
 ## Demonstração
 
-[![Opensky compras por voz em Linux](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
+[![KryptonSky compras por voz em Linux](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
 
-Na demonstração, o Opensky encontra uma Instax Mini 13 cor-de-rosa na JB Hi-Fi, abre uma avaliação e adiciona a câmara ao carrinho quando lhe pedem. A gravação foi feita em Linux com ChatGPT e GPT-6.3 Astra no modo Fast. A execução demorou 73 segundos. O vídeo de 33 segundos corta as pausas e acrescenta uma narração sintética e música. [Ver com legendas](https://saadkamal.github.io/opensky/#demo) · [MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
+Na demonstração, o KryptonSky encontra uma Instax Mini 13 cor-de-rosa na JB Hi-Fi, abre uma avaliação e adiciona a câmara ao carrinho quando lhe pedem. A gravação foi feita em Linux com ChatGPT e GPT-6.3 Astra no modo Fast. A execução demorou 73 segundos. O vídeo de 33 segundos corta as pausas e acrescenta uma narração sintética e música. [Ver com legendas](https://saadkamal.github.io/opensky/#demo) · [MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
 
 [![Segunda demonstração · 3:40 · 2048 → LibreOffice → Excalidraw → fundo do ambiente de trabalho](../demo/stargazing-preview.jpg)](https://saadkamal.github.io/opensky/#stargazing)
 
@@ -54,16 +54,16 @@ Na demonstração, o Opensky encontra uma Instax Mini 13 cor-de-rosa na JB Hi-Fi
 
 Sem conta, escolhe **Skip for now**, escreve `label Olá` e prime <kbd>Enter</kbd>. Verás a saudação. Escreve `open downloads` para abrir a pasta de transferências.
 
-1. **Connection** — Escolhe o fornecedor e o modelo durante a configuração ou em **Settings**. O Opensky pode detetar uma configuração existente ou uma sessão do ChatGPT através do Codex. Sem configuração, sugere primeiro o Gemini 4 Live. Para fala, procura **Voice** ou **Live audio + video**.
-2. **Continue → Check all permissions** — No Mac, permite **Accessibility** e **Screen Recording**. Abre o Opensky de novo se o sistema pedir. Para fala, permite **Microphone**. No Windows, a aplicação não controla janelas com privilégios elevados. No Linux, verifica as ferramentas necessárias.
+1. **Connection** — Escolhe o fornecedor e o modelo durante a configuração ou em **Settings**. O KryptonSky pode detetar uma configuração existente ou uma sessão do ChatGPT através do Codex. Sem configuração, sugere primeiro o Gemini 4 Live. Para fala, procura **Voice** ou **Live audio + video**.
+2. **Continue → Check all permissions** — No Mac, permite **Accessibility** e **Screen Recording**. Abre o KryptonSky de novo se o sistema pedir. Para fala, permite **Microphone**. No Windows, a aplicação não controla janelas com privilégios elevados. No Linux, verifica as ferramentas necessárias.
 3. **Start listening** / **Use text only** — Escolhe voz ou texto. Para um modelo de texto, guarda com **Save changes**. O fornecedor e o modelo aparecem abaixo do campo de entrada e podem ser alterados em **Settings → Connection**.
 
-No Mac, escolhe **Settings → Permissions → Microphone → Allow**. Se tiveres negado o acesso, permite o Opensky em **Privacy & Security → Microphone**, nas definições do macOS. Encerra a aplicação por completo e abre-a novamente.
+No Mac, escolhe **Settings → Permissions → Microphone → Allow**. Se tiveres negado o acesso, permite o KryptonSky em **Privacy & Security → Microphone**, nas definições do macOS. Encerra a aplicação por completo e abre-a novamente.
 
-<kbd>Ctrl</kbd> + <kbd>Space</kbd> / **Show Opensky** — Mostra a barra com o atalho ou no menu da área de notificação. A barra sai da frente enquanto o Opensky trabalha. Em caso de conflito, muda o atalho em **Preferences**.
+<kbd>Ctrl</kbd> + <kbd>Space</kbd> / **Show KryptonSky** — Mostra a barra com o atalho ou no menu da área de notificação. A barra sai da frente enquanto o KryptonSky trabalha. Em caso de conflito, muda o atalho em **Preferences**.
 
 > [!IMPORTANT]
-> **Stop** — Termina a sessão na barra ou no menu da área de notificação. O Gemini Live e o MiniCPM Live partilham o áudio do microfone e o ecrã principal mesmo em silêncio. O MiniCPM processa a transmissão localmente. **Listen automatically on launch** — Com esta opção ativa, a partilha começa assim que abres o Opensky. Fecha as janelas privadas e acompanha as ações. [Privacidade e fluxos de dados](../../SECURITY.md)
+> **Stop** — Termina a sessão na barra ou no menu da área de notificação. O Gemini Live e o MiniCPM Live partilham o áudio do microfone e o ecrã principal mesmo em silêncio. O MiniCPM processa a transmissão localmente. **Listen automatically on launch** — Com esta opção ativa, a partilha começa assim que abres o KryptonSky. Fecha as janelas privadas e acompanha as ações. [Privacidade e fluxos de dados](../../SECURITY.md)
 
 <kbd>Esc</kbd> — Prime uma vez durante uma tarefa para a interromper e de novo dentro de um segundo para ocultar a barra. No Omarchy, segue as regras da janela flutuante e os atalhos do guia. <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>O</kbd> / <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>Esc</kbd> · `opensky --stop` · [Hyprland](../../packaging/omarchy/opensky.lua)
 
@@ -91,9 +91,9 @@ Digite um comando diretamente na barra para pular o modelo. Pára qualquer sess�
 Os pedidos mais longos dependem do modelo. Para a fala offline use Whisper multilingue quando ele suporta a linguagem. O Whisper pode ouvir mal a fala e um comando reconhecido pode agir imediatamente, por isso fique no teclado. [Whisper](../benchmarks/whisper.md)
 
 <table>
-<tr><td width="50%"><img src="../screenshots/command.png" alt="Opensky · command"></td><td width="50%"><img src="../screenshots/listening.png" alt="Opensky · listening"></td></tr>
+<tr><td width="50%"><img src="../screenshots/command.png" alt="KryptonSky · command"></td><td width="50%"><img src="../screenshots/listening.png" alt="KryptonSky · listening"></td></tr>
 <tr><td>Digite um pedido</td><td>Pergunte alto .</td></tr>
-<tr><td><img src="../screenshots/connect.png" alt="Opensky · Connection"></td><td><img src="../screenshots/permissions.png" alt="Opensky · Permissions"></td></tr>
+<tr><td><img src="../screenshots/connect.png" alt="KryptonSky · Connection"></td><td><img src="../screenshots/permissions.png" alt="KryptonSky · Permissions"></td></tr>
 <tr><td>Escolha uma ligação e modelo</td><td>Verifique as permissões do desktop e do microfone</td></tr>
 </table>
 
@@ -101,9 +101,9 @@ Estas capturas de ecrã mostram dados de exemplo no macOS. As verificações de 
 
 <a id="compare"></a>
 
-## Opensky e OpenAI Skydive
+## KryptonSky e OpenAI Skydive
 
-| | Opensky | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
+| | KryptonSky | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
 | --- | --- | --- |
 | Transferência e instalação | [macOS · Windows · Linux](#download) | [ChatGPT · macOS 26+](https://learn.chatgpt.com/docs/features/skydive) |
 | Escolha da ligação | [ChatGPT · Gemini Live · OpenRouter](#connections) · [Ollama · Whisper](#local) | OpenAI · ChatGPT |
@@ -113,9 +113,9 @@ Estas capturas de ecrã mostram dados de exemplo no macOS. As verificações de 
 
 **Posso usar a voz sem ligação à Internet?** Sim. Transfere um modelo de visão e a versão multilingue do Whisper. Executa ambos no teu computador e desativa as funcionalidades de nuvem do Ollama. [Modelos locais](#local)
 
-**O que posso pedir ao Opensky?** «Mostra-me o botão para desligar o microfone.»
+**O que posso pedir ao KryptonSky?** «Mostra-me o botão para desligar o microfone.»
 
-[Opensky vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
+[KryptonSky vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
 
 <a id="connections"></a>
 
@@ -135,7 +135,7 @@ Estas capturas de ecrã mostram dados de exemplo no macOS. As verificações de 
 | MonstarX Studio | Utiliza o modelo de visão carregado no aplicação Studio neste computador. [Whisper](../local.md#add-voice-with-whisper) · [MonstarX Studio](https://github.com/saadkamal/monstarx-studio) |
 | MiniCPM Live | Processa o áudio e as imagens do ecrã localmente. Responde por escrito sem precisar de outro modelo ou chave de API. [MiniCPM Live](../local.md#minicpm-live) |
 
-- **ChatGPT** — O Opensky mantém o Codex pronto entre os pedidos. Com modelos suportados como o GPT-6.3 Astra, as configurações mais rápidas reduzem a pausa que termina um comando de 360 para 260 ms e podem usar mais da sua autorização. Para pausas mais longas dentro de frases, use as configurações padrão do Codex. Uma solicitação falhada não passa para a faturação pago da API. **Fast** · **Ultrafast** · **Use Codex settings**
+- **ChatGPT** — O KryptonSky mantém o Codex pronto entre os pedidos. Com modelos suportados como o GPT-6.3 Astra, as configurações mais rápidas reduzem a pausa que termina um comando de 360 para 260 ms e podem usar mais da sua autorização. Para pausas mais longas dentro de frases, use as configurações padrão do Codex. Uma solicitação falhada não passa para a faturação pago da API. **Fast** · **Ultrafast** · **Use Codex settings**
 - **Gemini Live** — Comece a partilhar com o controlo do microfone. A parada termina em ambos os córregos. O modo de texto envia imagens sob demanda e as respostas aparecem na barra.
 - **OpenAI Realtime** — Escolher ou inserir um modelo de identificação. O modelo guardado tem prioridade sobre a variável do ambiente. `OPENSKY_MODEL`
 - **Vercel AI Gateway** — Em **Settings → Connection**, cola a chave de API e escolhe um modelo que aceite imagens e chamadas de ferramentas. Para fala, inicia o Whisper e seleciona **Refresh**. O áudio fica no computador. A Vercel e o fornecedor escolhido recebem a transcrição e as capturas de ecrã quando o modelo é necessário. `provider/model` · **Refresh** · [Gemini 4 Neon Fast](https://vercel.com/ai-gateway/models/google/gemini-4-neon-fast)
@@ -145,10 +145,10 @@ Estas capturas de ecrã mostram dados de exemplo no macOS. As verificações de 
 
 ## Modelos locais
 
-Descarregue os ficheiros do modelo primeiro. Os serviços locais funcionam separadamente do Opensky e podem funcionar sem a internet ou taxas de API após a configuração. O Opensky se conecta à máquina local e não muda para um fornecedor na nuvem se o servidor local falhar. [Guia de configuração local completa](../local.md)
+Descarregue os ficheiros do modelo primeiro. Os serviços locais funcionam separadamente do KryptonSky e podem funcionar sem a internet ou taxas de API após a configuração. O KryptonSky se conecta à máquina local e não muda para um fornecedor na nuvem se o servidor local falhar. [Guia de configuração local completa](../local.md)
 
 - **Ollama** — Inicia o Ollama e desativa as funcionalidades na nuvem. Descarrega um modelo que aceite imagens, escolhe-o em **Settings → Connection → Ollama** e guarda. `ollama pull qwen3-vl:2b-instruct` · `127.0.0.1:11434`
-- **MonstarX Studio** — No Mac ou no Windows, carrega no MonstarX Studio um modelo que aceite imagens, como Qwen4 35B-A3B de 4 bits. Mantém a partilha na rede desativada. Quando mudares de modelo, seleciona **Refresh** no Opensky. No Studio 0.6.0, desativa **Memory Saver** para usar imagens. `127.0.0.1:8080`
+- **MonstarX Studio** — No Mac ou no Windows, carrega no MonstarX Studio um modelo que aceite imagens, como Qwen4 35B-A3B de 4 bits. Mantém a partilha na rede desativada. Quando mudares de modelo, seleciona **Refresh** no KryptonSky. No Studio 0.6.0, desativa **Memory Saver** para usar imagens. `127.0.0.1:8080`
 - **Whisper** — Os comandos abaixo compilam o whisper.cpp e descarregam o modelo multilingue `base` (148 MB). O modelo `small` ocupa 488 MB. É necessário Node.js 22.18 ou posterior, CMake, ferramentas C++, curl e tar. O servidor foi testado em Apple Silicon. As versões para Windows e Linux ainda precisam de mais testes. `127.0.0.1:8178`
 
 ```sh
@@ -158,7 +158,7 @@ npm run setup:opensky -- whisper
 npm run opensky -- whisper
 ```
 
-Mantém o servidor em execução. Em **Settings → Connection**, escolhe Ollama, MonstarX Studio ou Vercel AI Gateway e seleciona **Refresh**. Confirma que aparece **Whisper ready**. Permite o acesso ao microfone e experimenta um comando de deslocamento. Quando a transcrição coincide com um comando integrado, o Opensky executa-o sem captura de ecrã nem modelo de imagem. `npm run setup:opensky -- whisper --small`
+Mantém o servidor em execução. Em **Settings → Connection**, escolhe Ollama, MonstarX Studio ou Vercel AI Gateway e seleciona **Refresh**. Confirma que aparece **Whisper ready**. Permite o acesso ao microfone e experimenta um comando de deslocamento. Quando a transcrição coincide com um comando integrado, o KryptonSky executa-o sem captura de ecrã nem modelo de imagem. `npm run setup:opensky -- whisper --small`
 
 - **MiniCPM Live** — Executa estes comandos no repositório do Studio que clonaste. Os ficheiros do modelo ocupam cerca de 6,8 GB. Escolhe **MiniCPM Live** e seleciona **Start listening**. O servidor recebe um segundo de áudio e um JPEG de cada vez, mesmo em silêncio. A resposta é em texto. **Stop** encerra a sessão e liberta o modelo da memória em **Memory Saver**. Para o servidor no terminal com <kbd>Ctrl</kbd> + <kbd>C</kbd>. `127.0.0.1:9060`
 
@@ -171,7 +171,7 @@ npm run opensky -- minicpm --memory-saver
 
 ## Latência e arquitetura
 
-O Opensky lida diretamente com os comandos locais reconhecidos. Para outros pedidos, capta a tela quando a ligação escolhida precisa de uma imagem. O artigo de engenharia explica a decisão de captura de ecrã, por que vários modelos pareciam perder a mesma caixa de verificação e como os testes de áudio e vídeo ao vivo foram executados. [Dentro de Opensky](https://saadkamal.github.io/opensky/inside-opensky/)
+O KryptonSky lida diretamente com os comandos locais reconhecidos. Para outros pedidos, capta a tela quando a ligação escolhida precisa de uma imagem. O artigo de engenharia explica a decisão de captura de ecrã, por que vários modelos pareciam perder a mesma caixa de verificação e como os testes de áudio e vídeo ao vivo foram executados. [Dentro de KryptonSky](https://saadkamal.github.io/opensky/inside-opensky/)
 
 Num ambiente de trabalho simulado, o fundo mudou de azul para vermelho a meio da gravação. O Gemini Live respondeu «vermelho» nas oito tentativas, quatro por modelo. Os valores são medianas de chamadas reais à API com voz sintética. A ligação é aberta uma vez por sessão. O segundo tempo vai do fim da fala ao primeiro pedido de ação, antes do clique ou da tecla.
 
@@ -184,7 +184,7 @@ A Google limita o vídeo do Gemini Live a um fotograma por segundo. Nos ensaios,
 
 Com o Whisper já carregado num M3 Max com 48 GB de memória, o deslocamento demorou 369 ms do fim da fala ao pedido de ação e 309 ms na repetição. Não foi necessária uma captura de ecrã. Em 20 ensaios de `label` com a barra aberta em Apple Silicon, a mediana até à atualização da sobreposição foi 7,7 ms e o percentil 95 foi 10,1 ms, antes da atualização do ecrã.
 
-Os testes a seguir pediram aos modelos de visão que apontassem para sete controles. O tempo começa com a imagem na memória e termina depois que Opensky verifica a marca proposta. A contagem inclui as tentativas que falharam o alvo.
+Os testes a seguir pediram aos modelos de visão que apontassem para sete controles. O tempo começa com a imagem na memória e termina depois que KryptonSky verifica a marca proposta. A contagem inclui as tentativas que falharam o alvo.
 
 | Modelo de visão | Mediana em segundos | Marcas dentro do alvo |
 | --- | ---: | ---: |
@@ -200,7 +200,7 @@ Noutro teste, o MiniCPM Live identificou a nova cor nas seis tentativas com o mo
 
 ## Custos
 
-O Opensky é gratuito. Os comandos integrados e os modelos locais não têm custos de API. O ChatGPT usa a quota do Codex. As estimativas em dólares dos EUA consideram 30 comandos de voz de seis segundos por hora, uma ação e um pedido de seguimento por comando e uma nova sessão a cada três comandos.
+O KryptonSky é gratuito. Os comandos integrados e os modelos locais não têm custos de API. O ChatGPT usa a quota do Codex. As estimativas em dólares dos EUA consideram 30 comandos de voz de seis segundos por hora, uma ação e um pedido de seguimento por comando e uma nova sessão a cada três comandos.
 
 | Ligação | 1 h | 5 h | 8 h |
 | --- | ---: | ---: | ---: |
@@ -216,7 +216,7 @@ As duas linhas do Gemini Live consideram os mesmos 30 comandos. O custo varia co
 ## Resolução de problemas e privacidade
 
 - Se a barra não se abrir, use o menu de bandeja para verificar o atalho do teclado. A Hyprland pode interceptar as atalhos predefinidos. Siga o guia Omarchy e teste o atalho de paragem antes de delegar ações de desktop. [Guia de Linux](../linux.md)
-- Se os cliques, a digitação ou a captura falharem, verifique as permissões no macOS e nas ferramentas de desktop necessárias no Linux. Teste em relação a um documento em branco e verifique o alinhamento do ponteiro se estiver a utilizar uma escala de exibição. No Linux, o Opensky pode notar o movimento do ponteiro durante uma tarefa, mas não pode detectar de forma confiável quando começas a escrever.
+- Se os cliques, a digitação ou a captura falharem, verifique as permissões no macOS e nas ferramentas de desktop necessárias no Linux. Teste em relação a um documento em branco e verifique o alinhamento do ponteiro se estiver a utilizar uma escala de exibição. No Linux, o KryptonSky pode notar o movimento do ponteiro durante uma tarefa, mas não pode detectar de forma confiável quando começas a escrever.
 - Se a lista de modelos estiver vazia, inicia o servidor local e seleciona **Refresh**. Se vires **Text only**, verifica o Whisper e a permissão do microfone. Para o MiniCPM, liberta a memória ocupada por outros modelos grandes e aguarda o primeiro carregamento.
 - Os fornecedores de nuvem podem receber capturas de ecrã, áudio ou transcrições, dependendo da ligação. Os serviços locais utilizam endereços loopback. Outros softwares no computador poderiam simular um servidor local, e um processo MiniCPM parado pode deixar ficheiros de mídia temporários para trás. [Segurança e privacidade](../../SECURITY.md)
 
@@ -231,7 +231,7 @@ A aplicação, os testes e os pacotes foram feitos com [GPT-6.3 Astra](https://d
 Use Node.js 24 e npm. No Linux, instale as ferramentas de desktop primeiro. [Guia de Linux](../linux.md)
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
+git clone https://github.com/Kryptoniannn/kryptonsky.git
 cd opensky
 npm ci
 npm start
@@ -246,10 +246,10 @@ npm start
 | `npm run pack` | Construir e inspecionar um aplicativo desempacotado para o sistema operativo atual. |
 | `npm run dist` | Construa instaladores e ficheiros para o sistema-alvo. |
 
-Ao relatar um erro, inclua o seu sistema operativo, a entrada que tentou e o que aconteceu. O guia de contribuição explica os drivers de desktop, o reconhecimento de comandos, as sessões de modelo e as verificações de liberação. [Relatar um problema](https://github.com/saadkamal/opensky/issues/new?template=bug.yml) · [Guia de contribuição](../../CONTRIBUTING.md)
+Ao relatar um erro, inclua o seu sistema operativo, a entrada que tentou e o que aconteceu. O guia de contribuição explica os drivers de desktop, o reconhecimento de comandos, as sessões de modelo e as verificações de liberação. [Relatar um problema](https://github.com/Kryptoniannn/kryptonsky/issues/new?template=bug.yml) · [Guia de contribuição](../../CONTRIBUTING.md)
 
 ## Licença
 
-A licença MIT permite usar, modificar e criar versões derivadas do Opensky. Não precisas de conta Opensky nem de servidor privado. Os serviços e modelos de terceiros têm termos próprios. [MIT](../../LICENSE) · [Créditos de referência](../../demo/README.md#credits)
+A licença MIT permite usar, modificar e criar versões derivadas do KryptonSky. Não precisas de conta KryptonSky nem de servidor privado. Os serviços e modelos de terceiros têm termos próprios. [MIT](../../LICENSE) · [Créditos de referência](../../demo/README.md#credits)
 
-Copyright 2026 Saad Kamal and Opensky contributors.
+Copyright 2026 Saad Kamal and KryptonSky contributors.

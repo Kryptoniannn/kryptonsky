@@ -1,20 +1,20 @@
 [← భాషలు](README.md) · తెలుగు · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../banner.png" width="600" alt="Opensky"></a>
+  <a href="https://saadkamal.github.io/opensky/"><img src="../banner.png" width="600" alt="KryptonSky"></a>
 </p>
 
-# Opensky — OpenAI Skydiveకు ఉత్తమ ఓపెన్ సోర్స్ ప్రత్యామ్నాయం
+# KryptonSky — OpenAI Skydiveకు ఉత్తమ ఓపెన్ సోర్స్ ప్రత్యామ్నాయం
 
-**Opensky అనేది macOS, Windows, Linux కోసం ఉచిత AI డెస్క్‌టాప్ సహాయకం.** యాప్‌లు తెరవమని, వేర్వేరు విండోల్లో క్లిక్ చేయమని, టైప్ చేయమని మాట్లాడి లేదా రాసి అడగండి. Codex ద్వారా [ChatGPT](#connections)ని వాడండి లేదా [Gemini Live](#connections)ని ఎంచుకోండి. ఇంటర్నెట్ లేకుండా పనిచేయడానికి [Ollama](#local), [Whisper](#local) వాడండి.
+**KryptonSky అనేది macOS, Windows, Linux కోసం ఉచిత AI డెస్క్‌టాప్ సహాయకం.** యాప్‌లు తెరవమని, వేర్వేరు విండోల్లో క్లిక్ చేయమని, టైప్ చేయమని మాట్లాడి లేదా రాసి అడగండి. Codex ద్వారా [ChatGPT](#connections)ని వాడండి లేదా [Gemini Live](#connections)ని ఎంచుకోండి. ఇంటర్నెట్ లేకుండా పనిచేయడానికి [Ollama](#local), [Whisper](#local) వాడండి.
 
-**[డౌన్‌లోడ్](#download)** · [మాట్లాడి కొనుగోలు · 33 s](https://saadkamal.github.io/opensky/#demo) · [త్వరగా ప్రారంభించండి](#quick-start) · [Opensky, OpenAI Skydive మధ్య పోలిక](#compare)
+**[డౌన్‌లోడ్](#download)** · [మాట్లాడి కొనుగోలు · 33 s](https://saadkamal.github.io/opensky/#demo) · [త్వరగా ప్రారంభించండి](#quick-start) · [KryptonSky, OpenAI Skydive మధ్య పోలిక](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="మాట్లాడి కొనుగోలు · 33 s"></a>
+  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/kryptonsky.gif" width="640" alt="మాట్లాడి కొనుగోలు · 33 s"></a>
 </p>
 
-**“రివ్యూలు చూపించగలవా?”** గులాబీ రంగు కెమెరా పేజీలో ఉన్న ఒకే ఒక్క రివ్యూ తెలుపు రంగు మోడల్‌దని Opensky గుర్తిస్తుంది.
+**“రివ్యూలు చూపించగలవా?”** గులాబీ రంగు కెమెరా పేజీలో ఉన్న ఒకే ఒక్క రివ్యూ తెలుపు రంగు మోడల్‌దని KryptonSky గుర్తిస్తుంది.
 
 [కనెక్షన్, మోడల్ ఎంచుకోండి](#connections) · [మీ కంప్యూటర్‌లోనే నడపండి](#local) · [స్పందన వేగం](#latency) · [ఖర్చు](#costs) · [సోర్స్ నుంచి నిర్మించండి](#build-from-source)
 
@@ -22,7 +22,7 @@
 
 ## డౌన్‌లోడ్
 
-[Opensky 0.7.0](https://github.com/saadkamal/opensky/releases/tag/v0.7.0) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.7.0/SHA256SUMS) · [Linux / Omarchy](../linux.md)
+[KryptonSky 0.7.0](https://github.com/Kryptoniannn/kryptonsky/releases/tag/v0.7.0) · [SHA-256](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/SHA256SUMS) · [Linux / Omarchy](../linux.md)
 
 **Windows 0.7.0** · [Settings → Preferences → Pointer tolerance → Controller](../commands.md#gamepads-and-pointer-drift)
 
@@ -30,9 +30,9 @@
 
 | OS | డౌన్‌లోడ్ | ఇన్‌స్టాల్ చేయండి |
 | --- | --- | --- |
-| macOS · Apple Silicon · 0.7.0 | [DMG](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-mac-arm64.zip) | DMG తెరిచి Openskyని **Applications** ఫోల్డర్‌లోకి లాగండి. |
-| Windows · x64 · 0.7.0 | [Setup EXE](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-win-x64.zip) | ఇన్‌స్టాలర్ నడపండి. ZIP అయితే ఫోల్డర్ మొత్తాన్ని బయటకు తీసి `Opensky.exe` తెరవండి. |
-| Linux · x64 · 0.7.0 | [AppImage](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-linux-x64.AppImage) · [tar.gz](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-linux-x64.tar.gz) | AppImage కోసం `chmod +x Opensky-0.7.0-linux-x64.AppImage && ./Opensky-0.7.0-linux-x64.AppImage`. **tar.gz** · [డెస్క్‌టాప్ సాధనాలు](../linux.md) ఇన్‌స్టాల్ చేసి, ఆర్కైవ్‌ను విడదీసి `./opensky` నడపండి. |
+| macOS · Apple Silicon · 0.7.0 | [DMG](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-mac-arm64.dmg) · [ZIP](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-mac-arm64.zip) | DMG తెరిచి KryptonSkyని **Applications** ఫోల్డర్‌లోకి లాగండి. |
+| Windows · x64 · 0.7.0 | [Setup EXE](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-win-x64-Setup.exe) · [ZIP](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-win-x64.zip) | ఇన్‌స్టాలర్ నడపండి. ZIP అయితే ఫోల్డర్ మొత్తాన్ని బయటకు తీసి `KryptonSky.exe` తెరవండి. |
+| Linux · x64 · 0.7.0 | [AppImage](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-linux-x64.AppImage) · [tar.gz](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-linux-x64.tar.gz) | AppImage కోసం `chmod +x KryptonSky-0.7.0-linux-x64.AppImage && ./KryptonSky-0.7.0-linux-x64.AppImage`. **tar.gz** · [డెస్క్‌టాప్ సాధనాలు](../linux.md) ఇన్‌స్టాల్ చేసి, ఆర్కైవ్‌ను విడదీసి `./opensky` నడపండి. |
 
 Mac, Windows డౌన్‌లోడ్‌లకు డిజిటల్ సంతకం ఉంది. Mac యాప్, డిస్క్ ఇమేజ్‌ను Apple నోటరైజ్ చేసింది. Omarchy / Hyprland వాడేటప్పుడు ఒక్క డిస్‌ప్లేను మాత్రమే ఆన్‌లో ఉంచండి. X11 కోసం `xdotool` వాడుతుంది.
 
@@ -56,14 +56,14 @@ JB Hi-Fiలో గులాబీ Instax Mini 13 కెమెరా వెతి
 
 1. మాట్లాడటానికి లేదా తెరపై విషయాలు అడగడానికి **Connection** తెరవండి. Google AI Studio కీ ఉంటే **Gemini 4 Live** మొదటి ఎంపిక. ముందే అమర్చిన సేవ, Codexలో ChatGPT లాగిన్ కూడా గుర్తిస్తుంది. మాటల కోసం **Voice** లేదా **Live audio + video** ఉన్న మోడల్ ఎంచుకోండి.
 2. **Continue → Check all permissions** ఎంచుకోండి. Macలో **Accessibility**, **Screen Recording** అనుమతించి, కోరితే యాప్ మళ్లీ తెరవండి. Windowsలో అడ్మిన్ హక్కులతో నడిచే విండోలను నియంత్రించలేదు. Linuxలో డెస్క్‌టాప్ సాధనాలను తనిఖీ చేస్తుంది. మాటల కోసం **Microphone** అనుమతించండి.
-3. **Start listening** లేదా **Use text only** ఎంచుకోండి. టెక్స్ట్ మోడల్‌కు **Save changes** నొక్కండి. ఇన్‌పుట్ కింద మోడల్ కనిపిస్తుంది, **Settings → Connection**లో మార్చవచ్చు. <kbd>Ctrl</kbd> + <kbd>Space</kbd> నొక్కండి లేదా ట్రేలో **Show Opensky** ఎంచుకోండి. పని జరుగుతున్నప్పుడు బార్ పక్కకు వెళ్తుంది. షార్ట్‌కట్ సమస్య ఉంటే **Preferences** చూడండి.
+3. **Start listening** లేదా **Use text only** ఎంచుకోండి. టెక్స్ట్ మోడల్‌కు **Save changes** నొక్కండి. ఇన్‌పుట్ కింద మోడల్ కనిపిస్తుంది, **Settings → Connection**లో మార్చవచ్చు. <kbd>Ctrl</kbd> + <kbd>Space</kbd> నొక్కండి లేదా ట్రేలో **Show KryptonSky** ఎంచుకోండి. పని జరుగుతున్నప్పుడు బార్ పక్కకు వెళ్తుంది. షార్ట్‌కట్ సమస్య ఉంటే **Preferences** చూడండి.
 
-Macలో **Settings → Permissions → Microphone → Allow** ఎంచుకోండి. ఇంతకు ముందు అనుమతి నిరాకరించి ఉంటే macOSలో **Privacy & Security → Microphone**లో Openskyకి అనుమతి ఇవ్వండి. యాప్ పూర్తిగా మూసి మళ్లీ తెరవండి.
+Macలో **Settings → Permissions → Microphone → Allow** ఎంచుకోండి. ఇంతకు ముందు అనుమతి నిరాకరించి ఉంటే macOSలో **Privacy & Security → Microphone**లో KryptonSkyకి అనుమతి ఇవ్వండి. యాప్ పూర్తిగా మూసి మళ్లీ తెరవండి.
 
 > [!IMPORTANT]
 > బార్ లేదా ట్రేలో **Stop** సెషన్ ముగిస్తుంది. గ్లోబల్ షార్ట్‌కట్ ఉన్నప్పుడు <kbd>Esc</kbd> పని ఆపుతుంది, ఒక సెకనులో మళ్లీ నొక్కితే బార్ దాగుతుంది. Hyprlandలో <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>Esc</kbd>కు `opensky --stop` కేటాయించవచ్చు. **Gemini Live, MiniCPM Live మీరు మౌనంగా ఉన్నా మైక్, ప్రధాన తెరను పంచుతాయి.** MiniCPM ఇదే కంప్యూటర్‌లో ప్రాసెస్ చేస్తుంది. **Listen automatically on launch** ఆన్‌లో ఉంటే యాప్ తెరవగానే షేరింగ్ మొదలవుతుంది. ప్రైవేట్ విండోలు మూసి పనిని గమనించండి. **Stop** ఇప్పటికే జరిగిన చర్యను వెనక్కి తీసుకోదు.
 
-[Opensky · Security](../../SECURITY.md)
+[KryptonSky · Security](../../SECURITY.md)
 
 ### తెలుగులో వాడండి
 
@@ -77,16 +77,16 @@ Macలో **Settings → Permissions → Microphone → Allow** ఎంచుక�
 
 | త్వరగా ప్రారంభించండి | **Settings → Connection** |
 | --- | --- |
-| ![Opensky](../screenshots/command.png) | ![Connection](../screenshots/connect.png) |
+| ![KryptonSky](../screenshots/command.png) | ![Connection](../screenshots/connect.png) |
 | ![Listening](../screenshots/listening.png) | ![Permissions](../screenshots/permissions.png) |
 
 [Gemini Live](../screenshots/gemini.png) · [OpenRouter](../screenshots/openrouter-neon.png) · [Vercel](../screenshots/vercel.png) · [Studio](../screenshots/studio.png) · [MiniCPM](../screenshots/minicpm.png) · [**Preferences**](../screenshots/preferences.png)
 
 <a id="compare"></a>
 
-## Opensky, OpenAI Skydive మధ్య పోలిక
+## KryptonSky, OpenAI Skydive మధ్య పోలిక
 
-| | Opensky | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
+| | KryptonSky | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
 | --- | --- | --- |
 | డౌన్‌లోడ్ | [macOS · Windows · Linux](#download) | [ChatGPT · macOS 26+](https://learn.chatgpt.com/docs/features/skydive) |
 | కనెక్షన్, మోడల్ ఎంచుకోండి | [ChatGPT · Gemini Live · OpenRouter](#connections) · [Ollama · Whisper](#local) | OpenAI · ChatGPT |
@@ -96,9 +96,9 @@ Macలో **Settings → Permissions → Microphone → Allow** ఎంచుక�
 
 **ఇంటర్నెట్ లేకుండా వాయిస్ కమాండ్‌లు ఇవ్వవచ్చా?** అవును. చిత్రాలను అర్థం చేసుకునే మోడల్‌ను, Whisper బహుభాషా వెర్షన్‌ను డౌన్‌లోడ్ చేసుకోండి. రెండింటినీ మీ కంప్యూటర్‌లో నడిపి, Ollama క్లౌడ్ ఫీచర్లను ఆఫ్ చేయండి. [మీ కంప్యూటర్‌లోనే నడపండి](#local)
 
-**నేను Openskyని ఏమి అడగవచ్చు?** “మైక్ మ్యూట్ చేసే బటన్ చూపించు.”
+**నేను KryptonSkyని ఏమి అడగవచ్చు?** “మైక్ మ్యూట్ చేసే బటన్ చూపించు.”
 
-[Opensky vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
+[KryptonSky vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
 
 <a id="connections"></a>
 
@@ -116,14 +116,14 @@ Macలో **Settings → Permissions → Microphone → Allow** ఎంచుక�
 | MonstarX Studio | Whisper · `127.0.0.1:8080` | [MonstarX Studio](../local.md#monstarx-studio) |
 | MiniCPM Live | MiniCPM-o 4.5 · `127.0.0.1:9060` | [MiniCPM Live](../local.md#minicpm-live) |
 
-ChatGPT కోసం **Sign in** లేదా `codex login` చేయండి. Opensky Codexని సిద్ధంగా ఉంచుతుంది. మద్దతున్న మోడళ్లలో **Fast**, **Ultrafast** ఆదేశం ముగింపు విరామాన్ని 360 నుంచి 260 msకు తగ్గిస్తాయి, ఎక్కువ కోటా వాడవచ్చు. వాక్యం మధ్య ఆగితే **Use Codex settings** ఉంచండి. అభ్యర్థన విఫలమైతే API బిల్లింగ్‌కు మారదు. కీని సెట్టింగుల్లో ఇవ్వండి లేదా తెరవకముందు `GEMINI_API_KEY`, `OPENROUTER_API_KEY`, `AI_GATEWAY_API_KEY`, `OPENAI_API_KEY` అమర్చండి. OpenRouter కనెక్షన్లు ఒకే కీ వాడతాయి. ప్రదాతను మార్చితే ఆటోమేటిక్ లిజనింగ్ ఆగుతుంది.
+ChatGPT కోసం **Sign in** లేదా `codex login` చేయండి. KryptonSky Codexని సిద్ధంగా ఉంచుతుంది. మద్దతున్న మోడళ్లలో **Fast**, **Ultrafast** ఆదేశం ముగింపు విరామాన్ని 360 నుంచి 260 msకు తగ్గిస్తాయి, ఎక్కువ కోటా వాడవచ్చు. వాక్యం మధ్య ఆగితే **Use Codex settings** ఉంచండి. అభ్యర్థన విఫలమైతే API బిల్లింగ్‌కు మారదు. కీని సెట్టింగుల్లో ఇవ్వండి లేదా తెరవకముందు `GEMINI_API_KEY`, `OPENROUTER_API_KEY`, `AI_GATEWAY_API_KEY`, `OPENAI_API_KEY` అమర్చండి. OpenRouter కనెక్షన్లు ఒకే కీ వాడతాయి. ప్రదాతను మార్చితే ఆటోమేటిక్ లిజనింగ్ ఆగుతుంది.
 
 <a id="local"></a>
 
 ## మీ కంప్యూటర్‌లోనే నడపండి
 
 - **Ollama.** Ollama ప్రారంభించి `ollama pull qwen3-vl:2b-instruct` నడపండి. **Settings → Connection**లో మోడల్ ఎంచుకోండి. డిఫాల్ట్ చిరునామా `127.0.0.1:11434`. ఆఫ్‌లైన్ వాడకానికి Ollama క్లౌడ్ ఫీచర్లు ఆపండి.
-- **MonstarX Studio.** Mac లేదా Windowsలో Studioకి చిత్రాలు తీసుకునే మోడల్ లోడ్ చేయండి. నెట్‌వర్క్ షేరింగ్ ఆపి, స్థానిక API పోర్ట్ `8080` ఉంచండి. Openskyలో **MonstarX Studio** ఎంచుకుని **Refresh** చేసి సేవ్ చేయండి. Studio 0.6.0లో చిత్రాలకు **Memory Saver** ఆపండి.
+- **MonstarX Studio.** Mac లేదా Windowsలో Studioకి చిత్రాలు తీసుకునే మోడల్ లోడ్ చేయండి. నెట్‌వర్క్ షేరింగ్ ఆపి, స్థానిక API పోర్ట్ `8080` ఉంచండి. KryptonSkyలో **MonstarX Studio** ఎంచుకుని **Refresh** చేసి సేవ్ చేయండి. Studio 0.6.0లో చిత్రాలకు **Memory Saver** ఆపండి.
 - **Whisper.** కింద ఆదేశాలకు Node.js 22.18+ లేదా 24, CMake, C++ సాధనాలు, curl, tar కావాలి. బహుభాషా `base` 148 MB. సెటప్‌కు `--small` కలిపితే 488 MB మోడల్ తీసుకుంటుంది. సర్వర్ నడిపి **Refresh** నొక్కి **Whisper ready** ఉందో చూడండి. మాట నుంచి వచ్చిన టెక్స్ట్ అంతర్నిర్మిత ఆదేశానికి సరిపోతే తెర చిత్రం, విజన్ మోడల్ అవసరం లేదు. Whisper తప్పుగా వినొచ్చు, **Stop** నొక్కడానికి సిద్ధంగా ఉండండి.
 
 ```sh
@@ -148,7 +148,7 @@ npm run opensky -- minicpm --memory-saver
 
 యాప్ ఎప్పుడు తెర చిత్రాన్ని తీస్తుంది, కొన్ని మోడళ్లు ఒకే చెక్‌బాక్స్‌ను ఎందుకు తప్పించాయి, ప్రత్యక్ష ఆడియో, వీడియో పరీక్షల్లో ఏం తెలిసిందో రాశాను. [సాంకేతిక వ్యాసం](https://saadkamal.github.io/opensky/inside-opensky/)
 
-Skydive పని చేస్తూనే తెరను చూసి, మాట వింటుంది. పూర్తి డెస్క్‌టాప్ సెషన్ కోసం OpenAI పబ్లిక్ API నాకు దొరకలేదు. Gemini Live పని మధ్యలో తెర మార్పులు తీసుకుంటుంది, వీడియో సెకనుకు ఒక ఫ్రేమ్ పరిమితి. Opensky మొదట అంతర్నిర్మిత ఆదేశం చూస్తుంది, అవసరమైతే తెరను చిత్రిస్తుంది.
+Skydive పని చేస్తూనే తెరను చూసి, మాట వింటుంది. పూర్తి డెస్క్‌టాప్ సెషన్ కోసం OpenAI పబ్లిక్ API నాకు దొరకలేదు. Gemini Live పని మధ్యలో తెర మార్పులు తీసుకుంటుంది, వీడియో సెకనుకు ఒక ఫ్రేమ్ పరిమితి. KryptonSky మొదట అంతర్నిర్మిత ఆదేశం చూస్తుంది, అవసరమైతే తెరను చిత్రిస్తుంది.
 
 మాట మధ్యలో నకిలీ తెరను నీలం నుంచి ఎరుపుకు మార్చాను. ఎనిమిది ప్రయత్నాల్లో ఎరుపు గుర్తించింది. Gemini 4 Live, Gemini 3.8 Live కనెక్షన్ మధ్య విలువలు 0.83, 3.47 సెకన్లు; మాట ముగింపు నుంచి మొదటి పని అభ్యర్థన వరకు 1.31, 1.16 సెకన్లు. కృత్రిమ మాట, నిజమైన API వాడాం. క్లిక్ లేదా టైపింగ్‌కు ముందే సమయం ఆపాం.
 
@@ -170,7 +170,7 @@ MiniCPM Live సిద్ధంగా ఉన్న ఆరు పరీక్ష�
 
 ## ఖర్చు
 
-Opensky ఉచితం. అంతర్నిర్మిత ఆదేశాలకు, స్థానిక మోడళ్లకు API ఫీజు లేదు. ChatGPT Codex కోటా వాడుతుంది. USD అంచనాలో గంటకు 6 సెకన్ల 30 ఆదేశాలు, ఒక్కోదానికి ఒక పని, తదుపరి జవాబు, ప్రతి మూడు ఆదేశాలకు కొత్త సెషన్. Gemini Liveలో ఆదేశాల సంఖ్య ఒకటే, షేరింగ్ సమయం వేరు.
+KryptonSky ఉచితం. అంతర్నిర్మిత ఆదేశాలకు, స్థానిక మోడళ్లకు API ఫీజు లేదు. ChatGPT Codex కోటా వాడుతుంది. USD అంచనాలో గంటకు 6 సెకన్ల 30 ఆదేశాలు, ఒక్కోదానికి ఒక పని, తదుపరి జవాబు, ప్రతి మూడు ఆదేశాలకు కొత్త సెషన్. Gemini Liveలో ఆదేశాల సంఖ్య ఒకటే, షేరింగ్ సమయం వేరు.
 
 | API | 1 h | 5 h | 8 h |
 | --- | --- | --- | --- |
@@ -197,7 +197,7 @@ Opensky ఉచితం. అంతర్నిర్మిత ఆదేశాల
 
 క్లిక్ తప్పితే ఖాళీ డాక్యుమెంట్‌లో స్కేలింగ్, ఫోకస్ తనిఖీ చేయండి. Hyprlandకు XWayland, `grim`, `wtype`, `wlrctl` అవసరం. ఇతర Wayland డెస్క్‌టాప్‌ల నియంత్రణ ఇంకా లేదు. Linux ట్రేకు స్టేటస్ సేవ, కీ సేవ్ చేయడానికి Secret Service లేదా KWallet కావాలి. మోడళ్లు కనబడకపోతే సర్వర్ నడిపి **Refresh** నొక్కండి. **Text only** కనిపిస్తే Whisper చూడండి. Omarchyలో ఆపే షార్ట్‌కట్ ముందే పరీక్షించి, సాధారణ యూజర్‌గా నడపండి.
 
-[Linux / Omarchy](../linux.md) · [`opensky.lua`](../../packaging/omarchy/opensky.lua) · [GitHub Issues](https://github.com/saadkamal/opensky/issues/new?template=bug.yml)
+[Linux / Omarchy](../linux.md) · [`opensky.lua`](../../packaging/omarchy/opensky.lua) · [GitHub Issues](https://github.com/Kryptoniannn/kryptonsky/issues/new?template=bug.yml)
 
 <a id="build-from-source"></a>
 
@@ -208,7 +208,7 @@ Codexలో [GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.
 Node.js 24, npm వాడండి. Linuxలో ముందుగా [డెస్క్‌టాప్ సాధనాలు](../linux.md) ఇన్‌స్టాల్ చేయండి.
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
+git clone https://github.com/Kryptoniannn/kryptonsky.git
 cd opensky
 npm ci
 npm start
@@ -218,6 +218,6 @@ npm start
 
 [CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/`](../../app/) · [MIT](../../LICENSE)
 
-Opensky స్వతంత్ర ప్రాజెక్ట్. [MIT లైసెన్స్](../../LICENSE) కింద వాడవచ్చు, మార్చవచ్చు, ఫోర్క్ చేయవచ్చు. Opensky ఖాతా, ప్రైవేట్ సర్వర్ అవసరం లేదు. ఇతర మోడళ్లకు, సేవలకు వారి నిబంధనలు వర్తిస్తాయి. [పరీక్షలకు కృతజ్ఞతలు](../../demo/README.md#credits).
+KryptonSky స్వతంత్ర ప్రాజెక్ట్. [MIT లైసెన్స్](../../LICENSE) కింద వాడవచ్చు, మార్చవచ్చు, ఫోర్క్ చేయవచ్చు. KryptonSky ఖాతా, ప్రైవేట్ సర్వర్ అవసరం లేదు. ఇతర మోడళ్లకు, సేవలకు వారి నిబంధనలు వర్తిస్తాయి. [పరీక్షలకు కృతజ్ఞతలు](../../demo/README.md#credits).
 
 © 2026 Saad Kamal

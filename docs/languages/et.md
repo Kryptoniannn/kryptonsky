@@ -1,48 +1,48 @@
 [← Keeled](README.md) · Eesti · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../banner.png" width="600" alt="Opensky"></a>
+  <a href="https://saadkamal.github.io/opensky/"><img src="../banner.png" width="600" alt="KryptonSky"></a>
 </p>
 
-# Opensky — Parim avatud lähtekoodiga alternatiiv OpenAI Skydive’ile
+# KryptonSky — Parim avatud lähtekoodiga alternatiiv OpenAI Skydive’ile
 
-**Opensky on tasuta tehisintellekti abil töötav töölauaabiline macOS-i, Windowsi ja Linuxi jaoks.** Ütle või kirjuta, milliseid rakendusi avada, kuhu klõpsata ja mida eri akendesse sisestada. Kasuta [ChatGPT](#models)-d Codexi kaudu või vali [Gemini Live](#models). Võrguühenduseta saad töötada [Ollama](#local) ja [Whisper](#local)iga.
+**KryptonSky on tasuta tehisintellekti abil töötav töölauaabiline macOS-i, Windowsi ja Linuxi jaoks.** Ütle või kirjuta, milliseid rakendusi avada, kuhu klõpsata ja mida eri akendesse sisestada. Kasuta [ChatGPT](#models)-d Codexi kaudu või vali [Gemini Live](#models). Võrguühenduseta saad töötada [Ollama](#local) ja [Whisper](#local)iga.
 
-**[Allalaadimine](#install)** · [Ostlemine häälkäskudega · 33 s](https://saadkamal.github.io/opensky/#demo) · [Alustamine](#start) · [Opensky ja OpenAI Skydive’i võrdlus](#compare)
+**[Allalaadimine](#install)** · [Ostlemine häälkäskudega · 33 s](https://saadkamal.github.io/opensky/#demo) · [Alustamine](#start) · [KryptonSky ja OpenAI Skydive’i võrdlus](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="Ostlemine häälkäskudega · 33 s"></a>
+  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/kryptonsky.gif" width="640" alt="Ostlemine häälkäskudega · 33 s"></a>
 </p>
 
-**„Kas saad arvustusi näidata?“** Opensky leiab roosa kaamera lehelt ühe arvustuse ja märkab, et see käib valge mudeli kohta.
+**„Kas saad arvustusi näidata?“** KryptonSky leiab roosa kaamera lehelt ühe arvustuse ja märkab, et see käib valge mudeli kohta.
 
-[Kohalikud käsud](#commands) · [Ühendused ja mudelid](#models) · [Kasutamine võrguühenduseta](#local) · [Kui kiiresti Opensky reageerib?](#latency) · [Kulud](#cost) · [Käivitamine lähtekoodist](#build-from-source)
+[Kohalikud käsud](#commands) · [Ühendused ja mudelid](#models) · [Kasutamine võrguühenduseta](#local) · [Kui kiiresti KryptonSky reageerib?](#latency) · [Kulud](#cost) · [Käivitamine lähtekoodist](#build-from-source)
 
 <a id="install"></a>
 
 ## Allalaadimine
 
-[Opensky 0.7.0](https://github.com/saadkamal/opensky/releases/tag/v0.7.0) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.7.0/SHA256SUMS) · [Linux / Omarchy](../linux.md)
+[KryptonSky 0.7.0](https://github.com/Kryptoniannn/kryptonsky/releases/tag/v0.7.0) · [SHA-256](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/SHA256SUMS) · [Linux / Omarchy](../linux.md)
 
 | Süsteem | Allalaadimine | Paigaldamine |
 | --- | --- | --- |
-| macOS · Apple Silicon | [**DMG**](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-mac-arm64.zip) | Macis ava DMG-fail ja lohista Opensky kausta **Applications**. |
-| Windows · x64 | [**Setup.exe**](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-win-x64.zip) | Windowsis käivita `Setup.exe`. ZIP-faili puhul paki kogu kaust lahti ja ava `Opensky.exe`. |
-| Linux · x64 | [AppImage](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-linux-x64.AppImage) · [**tar.gz**](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-linux-x64.tar.gz) | **AppImage** · `chmod +x Opensky-0.7.0-linux-x64.AppImage` → `./Opensky-0.7.0-linux-x64.AppImage` · **tar.gz** · Linuxis paigalda vajalikud tööriistad, paki arhiiv lahti ja käivita `./opensky`. |
+| macOS · Apple Silicon | [**DMG**](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-mac-arm64.dmg) · [ZIP](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-mac-arm64.zip) | Macis ava DMG-fail ja lohista KryptonSky kausta **Applications**. |
+| Windows · x64 | [**Setup.exe**](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-win-x64-Setup.exe) · [ZIP](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-win-x64.zip) | Windowsis käivita `Setup.exe`. ZIP-faili puhul paki kogu kaust lahti ja ava `KryptonSky.exe`. |
+| Linux · x64 | [AppImage](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-linux-x64.AppImage) · [**tar.gz**](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-linux-x64.tar.gz) | **AppImage** · `chmod +x KryptonSky-0.7.0-linux-x64.AppImage` → `./KryptonSky-0.7.0-linux-x64.AppImage` · **tar.gz** · Linuxis paigalda vajalikud tööriistad, paki arhiiv lahti ja käivita `./opensky`. |
 
 Maci ja Windowsi failid on digiallkirjastatud. Apple on Maci rakenduse ja kettatõmmise kontrollinud ja kinnitanud. X11 vajab tööriista `xdotool`. Hyprlandis kasuta korraga ainult üht aktiivset ekraani. [Omarchy / Hyprland](../linux.md)
 
 [GNOME / Wayland · Käivitamine lähtekoodist](../linux.md#gnome-on-wayland)
 
-Windowsis, Macis ja Linuxi AppImage’is vali süsteemisalvest või menüüst **Settings → Preferences** valik **Check for Updates**. Soovi korral kontrollib Opensky GitHubi iga päev. Arhiivi tar.gz uuenda käsitsi.
+Windowsis, Macis ja Linuxi AppImage’is vali süsteemisalvest või menüüst **Settings → Preferences** valik **Check for Updates**. Soovi korral kontrollib KryptonSky GitHubi iga päev. Arhiivi tar.gz uuenda käsitsi.
 
 **Windows 0.7.0** · [Settings → Preferences → Pointer tolerance → Controller](../commands.md#gamepads-and-pointer-drift)
 
-Macis vali **Settings → Permissions → Microphone → Allow**. Kui oled loa juba keelanud, luba Opensky menüüs **Privacy & Security → Microphone**, sulge rakendus ja ava see uuesti.
+Macis vali **Settings → Permissions → Microphone → Allow**. Kui oled loa juba keelanud, luba KryptonSky menüüs **Privacy & Security → Microphone**, sulge rakendus ja ava see uuesti.
 
 ## Ostlemine häälkäskudega
 
-Demos leiab Opensky JB Hi-Fi poest roosa Instax Mini 13 kaamera, avab arvustuse ja lisab kaamera soovi korral ostukorvi. Salvestus tehti Linuxis ChatGPT ja GPT-6.3 Astra režiimiga Fast. Tegelik katse kestis 73 sekundit. 33-sekundilisest klipist lõigati pausid välja ning lisati sünteetiline jutustus ja muusika.
+Demos leiab KryptonSky JB Hi-Fi poest roosa Instax Mini 13 kaamera, avab arvustuse ja lisab kaamera soovi korral ostukorvi. Salvestus tehti Linuxis ChatGPT ja GPT-6.3 Astra režiimiga Fast. Tegelik katse kestis 73 sekundit. 33-sekundilisest klipist lõigati pausid välja ning lisati sünteetiline jutustus ja muusika.
 
 [![Vaata subtiitritega](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
 
@@ -58,18 +58,18 @@ Demos leiab Opensky JB Hi-Fi poest roosa Instax Mini 13 kaamera, avab arvustuse 
 
 Kontota proovimiseks vali **Skip for now**, kirjuta `label Tere` ja vajuta klahvi <kbd>Enter</kbd>. Ekraanile ilmub korraks tervitus. Allalaadimiste kausta avamiseks kirjuta `open downloads`.
 
-1. **Settings → Connection**. Google AI Studio võtmega on esimene valik Gemini 4 Live. Opensky tunneb ära ka Codexi kaudu loodud ChatGPT seansi. Hääle jaoks otsi märget **Voice** või **Live audio + video**.
+1. **Settings → Connection**. Google AI Studio võtmega on esimene valik Gemini 4 Live. KryptonSky tunneb ära ka Codexi kaudu loodud ChatGPT seansi. Hääle jaoks otsi märget **Voice** või **Live audio + video**.
 2. **Continue → Check all permissions**. Kontrolli jaotises **Permissions** õigusi **Desktop control** (Macis **Accessibility**) ja **Screen capture**. Valikut **Microphone** vajad ainult hääljuhtimiseks. Pilveteenused võivad saada ekraanipilte ja mikrofonist heli. Macis ava rakendus vajaduse korral uuesti. Windowsis ei saa juhtida administraatori õigustega aknaid. Linuxis kontrollib rakendus vajalikke tööriistu.
 3. **Start listening** / **Use text only**. Vali hääl või tekst. Tekstimudeli puhul vajuta **Save changes**. Teenusepakkuja ja mudel kuvatakse sisestusvälja all.
 
-<kbd>Ctrl</kbd> + <kbd>Space</kbd> · **Show Opensky** · **Preferences**. Ava käsuriba kiirklahviga või süsteemisalvest. Toimingu ajaks liigub riba eest ära. Kiirklahvi näed eelistustes.
+<kbd>Ctrl</kbd> + <kbd>Space</kbd> · **Show KryptonSky** · **Preferences**. Ava käsuriba kiirklahviga või süsteemisalvest. Toimingu ajaks liigub riba eest ära. Kiirklahvi näed eelistustes.
 
 > [!IMPORTANT]
 > Nupp **Stop** lõpetab seansi. Kui süsteemiülesed kiirklahvid toimivad, peidab kaks vajutust klahvile <kbd>Esc</kbd> ühe sekundi jooksul ka käsuriba.
 >
 > Gemini Live ja MiniCPM Live saavad heli ja põhiekraani pilti ka siis, kui sa ei räägi. MiniCPM töötleb neid kohapeal. Valikuga **Listen automatically on launch** algab jagamine käivitamisel. Sulge privaatsed aknad. [SECURITY.md](../../SECURITY.md)
 
-### Opensky eesti keeles
+### KryptonSky eesti keeles
 
 Vali menüüs **Settings → Connection → Language** eesti keel ja proovi käsku `Keri alla`. Häälkäskude keeletugi sõltub mudelist. Keele vahetamiseks kasuta valikut **Automatic**. Võrguühenduseta kõnetuvastuseks paigalda mitmekeelne Whisper. [Whisper](../benchmarks/whisper.md)
 
@@ -103,9 +103,9 @@ Saad proovida ka neid ingliskeelseid käske. [`open downloads` · `next tab` · 
 
 <a id="compare"></a>
 
-## Opensky ja OpenAI Skydive’i võrdlus
+## KryptonSky ja OpenAI Skydive’i võrdlus
 
-| | Opensky | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
+| | KryptonSky | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
 | --- | --- | --- |
 | Allalaadimine | [macOS · Windows · Linux](#install) | [ChatGPT · macOS 26+](https://learn.chatgpt.com/docs/features/skydive) |
 | Ühendused ja mudelid | [ChatGPT · Gemini Live · OpenRouter](#models) · [Ollama · Whisper](#local) | OpenAI · ChatGPT |
@@ -115,9 +115,9 @@ Saad proovida ka neid ingliskeelseid käske. [`open downloads` · `next tab` · 
 
 **Kas hääljuhtimine töötab ka võrguühenduseta?** Jah. Laadi alla pildituvastusmudel ja Whisperi mitmekeelne versioon. Käivita mõlemad oma arvutis ja lülita Ollama pilvefunktsioonid välja. [Kasutamine võrguühenduseta](#local)
 
-**Mida saan Openskylt paluda?** „Näita mulle mikrofoni vaigistamise nuppu.“
+**Mida saan KryptonSkylt paluda?** „Näita mulle mikrofoni vaigistamise nuppu.“
 
-[Opensky vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
+[KryptonSky vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
 
 <a id="models"></a>
 
@@ -149,7 +149,7 @@ Sisesta võti menüüs **Settings** või määra enne käivitamist keskkonnamuut
 ollama pull qwen3-vl:2b-instruct
 ```
 
-**MonstarX Studio**. Laadi Macis või Windowsis nägemismudel, keela võrgus jagamine ja vajuta Openskys **Refresh**. Studio 0.6.0 puhul lülita piltide jaoks **Memory Saver** välja. Uues lähtekoodis toetab 10 GB profiil sobivate Qwen4 kaaludega pilte. 5 GB profiil sobib tekstile.
+**MonstarX Studio**. Laadi Macis või Windowsis nägemismudel, keela võrgus jagamine ja vajuta KryptonSkys **Refresh**. Studio 0.6.0 puhul lülita piltide jaoks **Memory Saver** välja. Uues lähtekoodis toetab 10 GB profiil sobivate Qwen4 kaaludega pilte. 5 GB profiil sobib tekstile.
 
 **Whisper**. Mitmekeelne `base` (148 MB) vajab tööriistu Node.js 24, CMake, C++, curl ja tar. Katsetasin Studio skripte Apple Siliconil. Windowsi ja Linuxi jaoks mõeldud abiservereid tuleb veel testida.
 
@@ -173,7 +173,7 @@ npm run opensky -- minicpm --memory-saver
 
 <a id="latency"></a>
 
-## Kui kiiresti Opensky reageerib?
+## Kui kiiresti KryptonSky reageerib?
 
 Vahetasin sünteetilise häälkäsu ajal sinise tausta punaseks. Kõik kaheksa API-katset, neli mudeli kohta, tuvastasid punase. Teine aeg on mediaan kõne lõpust esimese toimingutaotluseni enne klõpsu.
 
@@ -217,7 +217,7 @@ Gemini Live’i kahe rea vahel erineb vaid ekraani ja mikrofoni jagamise aeg. [H
 
 ## Probleemide lahendamine
 
-- Kui riba ei ilmu, vali **Show Opensky** ja kontrolli kiirklahvi. Hyprlandis seadista ka `opensky --stop`.
+- Kui riba ei ilmu, vali **Show KryptonSky** ja kontrolli kiirklahvi. Hyprlandis seadista ka `opensky --stop`.
 - Kui klõpsud ei tööta, proovi tavalist akent ja kontrolli jaotist **Permissions**. Macis ava rakendus pärast loa andmist uuesti.
 - Kui nimekiri on tühi, käivita server, laadi nägemismudel ja vajuta **Refresh**.
 - Kui töötab ainult tekst, kontrolli mudeli keeletuge ja valikut **Microphone**. Eesti keele jaoks kasuta Whisperi mudelit `base`, mitte `base.en`.
@@ -231,7 +231,7 @@ Rakendus, testid ja paketid valmisid [GPT-6.3 Astra](https://developers.openai.c
 Kasuta Node.js 24 ja npm-i. Linuxis paigalda esmalt töölaua tööriistad.
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
+git clone https://github.com/Kryptoniannn/kryptonsky.git
 cd opensky
 npm ci
 npm start
@@ -247,6 +247,6 @@ npm start
 
 ## Kaastöö ja litsents
 
-Vea korral lisa operatsioonisüsteem, käsk ja tulemus. Eemalda võtmed ja isikuandmed. [Teata veast](https://github.com/saadkamal/opensky/issues/new?template=bug.yml) · [CONTRIBUTING.md](../../CONTRIBUTING.md)
+Vea korral lisa operatsioonisüsteem, käsk ja tulemus. Eemalda võtmed ja isikuandmed. [Teata veast](https://github.com/Kryptoniannn/kryptonsky/issues/new?template=bug.yml) · [CONTRIBUTING.md](../../CONTRIBUTING.md)
 
-MIT-litsents lubab rakendust kasutada, muuta ja oma versiooni levitada. Opensky kontot pole vaja. Välistel teenustel ja mudelitel on oma tingimused. [MIT](../../LICENSE) · [Autorid](../../demo/README.md#credits)
+MIT-litsents lubab rakendust kasutada, muuta ja oma versiooni levitada. KryptonSky kontot pole vaja. Välistel teenustel ja mudelitel on oma tingimused. [MIT](../../LICENSE) · [Autorid](../../demo/README.md#credits)

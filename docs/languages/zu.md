@@ -1,20 +1,20 @@
 [← Izilimi](README.md) · isiZulu · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../banner.png" width="600" alt="Opensky"></a>
+  <a href="https://saadkamal.github.io/opensky/"><img src="../banner.png" width="600" alt="KryptonSky"></a>
 </p>
 
-# Opensky — Uhlelo olungcono kakhulu olunekhodi evulekile olungathatha indawo ye-OpenAI Skydive
+# KryptonSky — Uhlelo olungcono kakhulu olunekhodi evulekile olungathatha indawo ye-OpenAI Skydive
 
-**I-Opensky ingumsizi we-AI wamahhala we-macOS, Windows ne-Linux.** Yicele ngezwi noma ngokubhala ukuthi ivule izinhlelo, ichofoze izinkinobho futhi ithayiphe emafasiteleni ahlukene. Sebenzisa i-[ChatGPT](#connections) nge-Codex noma ukhethe i-[Gemini Live](#connections). Uma ungenayo i-inthanethi, sebenzisa i-[Ollama](#local) ne-[Whisper](#local).
+**I-KryptonSky ingumsizi we-AI wamahhala we-macOS, Windows ne-Linux.** Yicele ngezwi noma ngokubhala ukuthi ivule izinhlelo, ichofoze izinkinobho futhi ithayiphe emafasiteleni ahlukene. Sebenzisa i-[ChatGPT](#connections) nge-Codex noma ukhethe i-[Gemini Live](#connections). Uma ungenayo i-inthanethi, sebenzisa i-[Ollama](#local) ne-[Whisper](#local).
 
-**[Ukulanda](#download)** · [Ukuthenga ngezwi · 33 s](https://saadkamal.github.io/opensky/#demo) · [Ukuqalisa](#quick-start) · [Ukuqhathanisa i-Opensky ne-OpenAI Skydive](#compare)
+**[Ukulanda](#download)** · [Ukuthenga ngezwi · 33 s](https://saadkamal.github.io/opensky/#demo) · [Ukuqalisa](#quick-start) · [Ukuqhathanisa i-KryptonSky ne-OpenAI Skydive](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="Ukuthenga ngezwi · 33 s"></a>
+  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/kryptonsky.gif" width="640" alt="Ukuthenga ngezwi · 33 s"></a>
 </p>
 
-**“Ungangibonisa imibono yabathengi?”** I-Opensky ibona ukuthi ukuphela kombono osekhasini lekhamera ephinki ukhuluma ngemodeli emhlophe.
+**“Ungangibonisa imibono yabathengi?”** I-KryptonSky ibona ukuthi ukuphela kombono osekhasini lekhamera ephinki ukhuluma ngemodeli emhlophe.
 
 [Imiyalo yasendaweni](#commands) · [Khetha uxhumano](#connections) · [Amamodeli asekhompyutheni](#local) · [Ijubane lokuphendula](#latency) · [Izindleko](#costs) · [Yakha ngekhodi yomthombo](#build-from-source)
 
@@ -22,13 +22,13 @@
 
 ## Ukulanda
 
-[Opensky 0.7.0](https://github.com/saadkamal/opensky/releases/tag/v0.7.0) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.7.0/SHA256SUMS) · [Linux / Omarchy](../linux.md)
+[KryptonSky 0.7.0](https://github.com/Kryptoniannn/kryptonsky/releases/tag/v0.7.0) · [SHA-256](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/SHA256SUMS) · [Linux / Omarchy](../linux.md)
 
 | Uhlelo | Ukulanda | Ukufaka |
 | --- | --- | --- |
-| macOS · Apple Silicon · 0.7.0 | [**DMG**](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-mac-arm64.zip) | Vula i-DMG bese uhudulela i-Opensky ku-**Applications**. |
-| Windows · x64 · 0.7.0 | [**EXE**](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-win-x64.zip) | Qalisa i-`Setup.exe`. Nge-ZIP, khipha yonke ifolda bese uvula i-`Opensky.exe`. |
-| Linux · x64 · 0.7.0 | [**AppImage**](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-linux-x64.AppImage) · [**tar.gz**](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-linux-x64.tar.gz) | Faka [amathuluzi edeskithophu](../linux.md), khipha amafayela bese usebenzisa `./opensky`. Ukuqalisa i-AppImage (`chmod +x Opensky-0.7.0-linux-x64.AppImage && ./Opensky-0.7.0-linux-x64.AppImage`). |
+| macOS · Apple Silicon · 0.7.0 | [**DMG**](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-mac-arm64.dmg) · [ZIP](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-mac-arm64.zip) | Vula i-DMG bese uhudulela i-KryptonSky ku-**Applications**. |
+| Windows · x64 · 0.7.0 | [**EXE**](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-win-x64-Setup.exe) · [ZIP](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-win-x64.zip) | Qalisa i-`Setup.exe`. Nge-ZIP, khipha yonke ifolda bese uvula i-`KryptonSky.exe`. |
+| Linux · x64 · 0.7.0 | [**AppImage**](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-linux-x64.AppImage) · [**tar.gz**](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-linux-x64.tar.gz) | Faka [amathuluzi edeskithophu](../linux.md), khipha amafayela bese usebenzisa `./opensky`. Ukuqalisa i-AppImage (`chmod +x KryptonSky-0.7.0-linux-x64.AppImage && ./KryptonSky-0.7.0-linux-x64.AppImage`). |
 
 Amaphakheji e-Mac ne-Windows asayiniwe. I-Apple iqinisekise uhlelo lwe-Mac nesithombe sediski. I-X11 isebenzisa `xdotool`. Ku-Omarchy, landela umhlahlandlela we-Hyprland ukuze ibha intante futhi usethe izinqamuleli. I-Hyprland idinga isikrini esisodwa esisebenzayo.
 
@@ -44,9 +44,9 @@ Hlola izibuyekezo ku-**Settings → Preferences → Check for Updates** noma kut
 
 1. Ukuze uzame ngaphandle kwe-akhawunti, khetha u-**Skip for now**. Thayipha `label Sawubona` bese ucindezela u-<kbd>Enter</kbd>. Kuzovela igama elithi “Sawubona” esikrinini. Thayipha `open downloads` ukuze uvule ifolda ye-Downloads.
 2. Ngezwi noma ngemibuzo ngesikrini, vula **Settings → Connection**. Khetha **Voice** noma **Live audio + video**. I-Gemini 4 Live iyimodeli yokuqala ngokhiye we-Google AI Studio. Uhlelo lungathola uxhumano olukhona noma ukungena kwe-ChatGPT nge-Codex. Khetha **Continue → Check all permissions**. Ku-Mac vumela **Accessibility** ne-**Screen Recording**, uvule futhi uma ucelwa. Vumela **Microphone** ngezwi. I-Windows ayilawuli amawindi anemvume yomphathi. Ku-Linux kuhlolwa amathuluzi edeskithophu.
-3. Khetha **Start listening** noma **Use text only**. Kumodeli yombhalo cindezela **Save changes**. Umhlinzeki nemodeli kubonakala ngezansi kokufakwayo. Vula ibha ngo-<kbd>Ctrl</kbd> + <kbd>Space</kbd> noma **Show Opensky** kuthreyi. Ibha iyazifihla uma isebenza. Hlola **Preferences** uma isinqamuleli singasebenzi.
+3. Khetha **Start listening** noma **Use text only**. Kumodeli yombhalo cindezela **Save changes**. Umhlinzeki nemodeli kubonakala ngezansi kokufakwayo. Vula ibha ngo-<kbd>Ctrl</kbd> + <kbd>Space</kbd> noma **Show KryptonSky** kuthreyi. Ibha iyazifihla uma isebenza. Hlola **Preferences** uma isinqamuleli singasebenzi.
 
-Ku-Mac khetha **Settings → Permissions → Microphone → Allow**. Uma imvume yenqatshiwe, vumela i-Opensky ku-**Privacy & Security → Microphone** ku-macOS, uphume ngokuphelele ohlelweni bese uluvula futhi.
+Ku-Mac khetha **Settings → Permissions → Microphone → Allow**. Uma imvume yenqatshiwe, vumela i-KryptonSky ku-**Privacy & Security → Microphone** ku-macOS, uphume ngokuphelele ohlelweni bese uluvula futhi.
 
 ### Sebenzisa ulimi lwakho
 
@@ -75,7 +75,7 @@ Cindezela **Stop** kubha noma kuthreyi ukuze uqede ukusakaza ngaphambi kokuthayi
 
 ## Ukuthenga ngezwi
 
-Embukisweni i-Opensky ithole ikhamera ephinki i-Instax Mini 13 e-JB Hi-Fi, yavula izibuyekezo, yayifaka kubhasikidi lapho icelwa. Umsebenzi we-Linux nge-GPT-6.3 Astra nange-**Fast** uthathe imizuzwana engu-73. Izikhawu zisikiwe, kwafakwa ukulandisa nomculo.
+Embukisweni i-KryptonSky ithole ikhamera ephinki i-Instax Mini 13 e-JB Hi-Fi, yavula izibuyekezo, yayifaka kubhasikidi lapho icelwa. Umsebenzi we-Linux nge-GPT-6.3 Astra nange-**Fast** uthathe imizuzwana engu-73. Izikhawu zisikiwe, kwafakwa ukulandisa nomculo.
 
 [![Ukuthenga ngezwi · 33 s](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
 
@@ -85,7 +85,7 @@ Embukisweni i-Opensky ithole ikhamera ephinki i-Instax Mini 13 e-JB Hi-Fi, yavul
 
 [**3:40 · 2048 → LibreOffice → Excalidraw → isithombe sangemuva esisha**](https://saadkamal.github.io/opensky/#stargazing)
 
-### Amawindi e-Opensky
+### Amawindi e-KryptonSky
 
 | Umyalo | Voice |
 | --- | --- |
@@ -97,9 +97,9 @@ Embukisweni i-Opensky ithole ikhamera ephinki i-Instax Mini 13 e-JB Hi-Fi, yavul
 
 <a id="compare"></a>
 
-## Ukuqhathanisa i-Opensky ne-OpenAI Skydive
+## Ukuqhathanisa i-KryptonSky ne-OpenAI Skydive
 
-| | Opensky | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
+| | KryptonSky | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
 | --- | --- | --- |
 | Ukulanda | [macOS · Windows · Linux](#download) | [ChatGPT · macOS 26+](https://learn.chatgpt.com/docs/features/skydive) |
 | Khetha uxhumano | [ChatGPT · Gemini Live · OpenRouter](#connections) · [Ollama · Whisper](#local) | OpenAI · ChatGPT |
@@ -109,9 +109,9 @@ Embukisweni i-Opensky ithole ikhamera ephinki i-Instax Mini 13 e-JB Hi-Fi, yavul
 
 **Ngingayinika yini imiyalo ngezwi ngaphandle kwe-inthanethi?** Yebo. Landa imodeli eqonda izithombe ne-Whisper esekela izilimi eziningi. Kusebenzise kokubili kukhompyutha yakho bese uvala izici zamafu ze-Ollama. [Amamodeli asekhompyutheni](#local)
 
-**Yini engingacela i-Opensky ukuthi iyenze?** “Ngibonise inkinobho yokuthulisa imakrofoni.”
+**Yini engingacela i-KryptonSky ukuthi iyenze?** “Ngibonise inkinobho yokuthulisa imakrofoni.”
 
-[Opensky vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
+[KryptonSky vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
 
 <a id="connections"></a>
 
@@ -173,13 +173,13 @@ Ku-M3 Max eno-48 GB, i-Whisper elungele ukusebenza icele ukuskrola ngemva kuka-3
 | Qwen3-VL 4B · Ollama | 2.33 s | 7/7 |
 | Qwen3-VL 8B · Ollama | 4.94 s | 7/7 |
 
-[Opensky](https://saadkamal.github.io/opensky/inside-opensky/) · [Gemini Live](../latency.md) · [Whisper](../benchmarks/whisper.md) · [CSV / JSON](../benchmarks/)
+[KryptonSky](https://saadkamal.github.io/opensky/inside-opensky/) · [Gemini Live](../latency.md) · [Whisper](../benchmarks/whisper.md) · [CSV / JSON](../benchmarks/)
 
 <a id="costs"></a>
 
 ## Izindleko
 
-I-Opensky imahhala. Imiyalo namamodeli asendaweni awakhokhisi i-API. I-ChatGPT isebenzisa isabelo se-Codex. Isilinganiso se-USD sisebenzisa imiyalo engama-30 yemizuzwana eyisithupha ngehora, isinyathelo nokulandela ngomyalelo kanye neseshini entsha ngemiyalo emithathu. Imigqa emibili ye-Gemini Live yehluka ngesikhathi sokwabelana.
+I-KryptonSky imahhala. Imiyalo namamodeli asendaweni awakhokhisi i-API. I-ChatGPT isebenzisa isabelo se-Codex. Isilinganiso se-USD sisebenzisa imiyalo engama-30 yemizuzwana eyisithupha ngehora, isinyathelo nokulandela ngomyalelo kanye neseshini entsha ngemiyalo emithathu. Imigqa emibili ye-Gemini Live yehluka ngesikhathi sokwabelana.
 
 | Uxhumano | 1 h | 5 h | 8 h |
 | --- | --- | --- | --- |
@@ -205,7 +205,7 @@ Uhlelo, izivivinyo namaphakheji kwakhiwe nge-[GPT-6.3 Astra](https://developers.
 Sebenzisa i-Node.js 24 ne-npm. Ku-Linux faka [amathuluzi edeskithophu](../linux.md) kuqala.
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
+git clone https://github.com/Kryptoniannn/kryptonsky.git
 cd opensky
 npm ci
 npm start
@@ -215,6 +215,6 @@ Sebenzisa `npm run check` ukuhlola ukufometha nokusebenza ngaphandle kwe-inthane
 
 ## Umnikelo nelayisensi
 
-[CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/commands.js`](../../app/commands.js) · [`app/main.js`](../../app/main.js) · [GitHub Issues](https://github.com/saadkamal/opensky/issues/new?template=bug.yml) · [MIT](../../LICENSE) · [Demo](../../demo/README.md#credits)
+[CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/commands.js`](../../app/commands.js) · [`app/main.js`](../../app/main.js) · [GitHub Issues](https://github.com/Kryptoniannn/kryptonsky/issues/new?template=bug.yml) · [MIT](../../LICENSE) · [Demo](../../demo/README.md#credits)
 
-I-Opensky yiphrojekthi ezimele enelayisensi ye-MIT. Ungayisebenzisa, uyiguqule noma wenze ikhophi yakho. Ayidingi i-akhawunti ye-Opensky noma iseva yangasese. Amamodeli namasevisi ezinkampani zangaphandle anemibandela yawo. Ilungelo lokushicilela 2026 Saad Kamal nabanikeli be-Opensky.
+I-KryptonSky yiphrojekthi ezimele enelayisensi ye-MIT. Ungayisebenzisa, uyiguqule noma wenze ikhophi yakho. Ayidingi i-akhawunti ye-KryptonSky noma iseva yangasese. Amamodeli namasevisi ezinkampani zangaphandle anemibandela yawo. Ilungelo lokushicilela 2026 Saad Kamal nabanikeli be-KryptonSky.

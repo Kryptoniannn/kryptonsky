@@ -1,34 +1,34 @@
 [← Valodas](README.md) · Latviešu · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../banner.png" width="600" alt="Opensky"></a>
+  <a href="https://saadkamal.github.io/opensky/"><img src="../banner.png" width="600" alt="KryptonSky"></a>
 </p>
 
-# Opensky — Labākā atvērtā pirmkoda alternatīva OpenAI Skydive
+# KryptonSky — Labākā atvērtā pirmkoda alternatīva OpenAI Skydive
 
-**Opensky ir bezmaksas mākslīgā intelekta palīgs macOS, Windows un Linux datoriem.** Ar balsi vai tekstu lūdziet atvērt lietotnes, noklikšķināt uz pogām vai ievadīt tekstu dažādos logos. Izmantojiet [ChatGPT](#models) ar Codex starpniecību vai izvēlieties [Gemini Live](#models). Bezsaistē izmantojiet [Ollama](#local) un [Whisper](#local).
+**KryptonSky ir bezmaksas mākslīgā intelekta palīgs macOS, Windows un Linux datoriem.** Ar balsi vai tekstu lūdziet atvērt lietotnes, noklikšķināt uz pogām vai ievadīt tekstu dažādos logos. Izmantojiet [ChatGPT](#models) ar Codex starpniecību vai izvēlieties [Gemini Live](#models). Bezsaistē izmantojiet [Ollama](#local) un [Whisper](#local).
 
-**[Lejupielāde](#install)** · [Iepirkšanās ar balss komandām · 33 s](https://saadkamal.github.io/opensky/#demo) · [Pirmie soļi](#start) · [Opensky un OpenAI Skydive salīdzinājums](#compare)
+**[Lejupielāde](#install)** · [Iepirkšanās ar balss komandām · 33 s](https://saadkamal.github.io/opensky/#demo) · [Pirmie soļi](#start) · [KryptonSky un OpenAI Skydive salīdzinājums](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="Iepirkšanās ar balss komandām · 33 s"></a>
+  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/kryptonsky.gif" width="640" alt="Iepirkšanās ar balss komandām · 33 s"></a>
 </p>
 
-**“Vai vari parādīt atsauksmes?”** Opensky pamana, ka vienīgā atsauksme rozā fotoaparāta lapā ir par balto modeli.
+**“Vai vari parādīt atsauksmes?”** KryptonSky pamana, ka vienīgā atsauksme rozā fotoaparāta lapā ir par balto modeli.
 
-[Vietējās komandas](#commands) · [Savienojumi un modeļi](#models) · [Darbs bezsaistē](#local) · [Cik ātri reaģē Opensky?](#latency) · [Izmaksas](#cost) · [Palaišana no pirmkoda](#build-from-source)
+[Vietējās komandas](#commands) · [Savienojumi un modeļi](#models) · [Darbs bezsaistē](#local) · [Cik ātri reaģē KryptonSky?](#latency) · [Izmaksas](#cost) · [Palaišana no pirmkoda](#build-from-source)
 
 <a id="install"></a>
 
 ## Lejupielāde
 
-[Opensky 0.7.0](https://github.com/saadkamal/opensky/releases/tag/v0.7.0) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.7.0/SHA256SUMS) · [Linux / Omarchy](../linux.md)
+[KryptonSky 0.7.0](https://github.com/Kryptoniannn/kryptonsky/releases/tag/v0.7.0) · [SHA-256](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/SHA256SUMS) · [Linux / Omarchy](../linux.md)
 
 | Sistēma | Lejupielāde | Instalēšana |
 | --- | --- | --- |
-| macOS · Apple Silicon | [**DMG**](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-mac-arm64.zip) | Mac datorā atveriet DMG failu un ievelciet Opensky mapē **Applications**. |
-| Windows · x64 | [**Setup.exe**](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-win-x64.zip) | Windows vidē palaidiet `Setup.exe`. Ja izmantojat ZIP, izpakojiet visu mapi un palaidiet `Opensky.exe`. |
-| Linux · x64 | [AppImage](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-linux-x64.AppImage) · [**tar.gz**](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-linux-x64.tar.gz) | **AppImage** · `chmod +x Opensky-0.7.0-linux-x64.AppImage` → `./Opensky-0.7.0-linux-x64.AppImage` · **tar.gz** · Linux vidē instalējiet nepieciešamos rīkus, izpakojiet arhīvu un palaidiet `./opensky`. |
+| macOS · Apple Silicon | [**DMG**](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-mac-arm64.dmg) · [ZIP](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-mac-arm64.zip) | Mac datorā atveriet DMG failu un ievelciet KryptonSky mapē **Applications**. |
+| Windows · x64 | [**Setup.exe**](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-win-x64-Setup.exe) · [ZIP](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-win-x64.zip) | Windows vidē palaidiet `Setup.exe`. Ja izmantojat ZIP, izpakojiet visu mapi un palaidiet `KryptonSky.exe`. |
+| Linux · x64 | [AppImage](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-linux-x64.AppImage) · [**tar.gz**](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-linux-x64.tar.gz) | **AppImage** · `chmod +x KryptonSky-0.7.0-linux-x64.AppImage` → `./KryptonSky-0.7.0-linux-x64.AppImage` · **tar.gz** · Linux vidē instalējiet nepieciešamos rīkus, izpakojiet arhīvu un palaidiet `./opensky`. |
 
 Mac un Windows lejupielādes ir digitāli parakstītas. Apple ir pārbaudījis un apstiprinājis Mac lietotni un diska attēlu. X11 vidē instalējiet `xdotool`. Lietojot Hyprland, atstāj aktīvu tikai vienu ekrānu. [Omarchy / Hyprland](../linux.md)
 
@@ -38,11 +38,11 @@ Windows, Mac un Linux AppImage versijā izvēlieties **Check for Updates** sist�
 
 **Windows 0.7.0** · [Settings → Preferences → Pointer tolerance → Controller](../commands.md#gamepads-and-pointer-drift)
 
-Mac datorā izvēlieties **Settings → Permissions → Microphone → Allow**. Ja iepriekš atteicāt piekļuvi, ieslēdziet Opensky sadaļā **Privacy & Security → Microphone**, aizveriet un atkal atveriet lietotni.
+Mac datorā izvēlieties **Settings → Permissions → Microphone → Allow**. Ja iepriekš atteicāt piekļuvi, ieslēdziet KryptonSky sadaļā **Privacy & Security → Microphone**, aizveriet un atkal atveriet lietotni.
 
 ## Iepirkšanās ar balss komandām
 
-Demonstrācijā Opensky atrod rozā Instax Mini 13 veikalā JB Hi-Fi, atver atsauksmi un pēc lūguma ieliek kameru grozā. Ieraksts veikts Linux vidē, izmantojot ChatGPT un GPT-6.3 Astra režīmā Fast. Darbības aizņēma 73 sekundes. 33 sekunžu klipā izgrieztas pauzes un pievienots sintezēts balss komentārs un mūzika.
+Demonstrācijā KryptonSky atrod rozā Instax Mini 13 veikalā JB Hi-Fi, atver atsauksmi un pēc lūguma ieliek kameru grozā. Ieraksts veikts Linux vidē, izmantojot ChatGPT un GPT-6.3 Astra režīmā Fast. Darbības aizņēma 73 sekundes. 33 sekunžu klipā izgrieztas pauzes un pievienots sintezēts balss komentārs un mūzika.
 
 [![Skatīties ar subtitriem](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
 
@@ -58,18 +58,18 @@ Demonstrācijā Opensky atrod rozā Instax Mini 13 veikalā JB Hi-Fi, atver atsa
 
 Lai izmēģinātu bez konta, izvēlieties **Skip for now**, ierakstiet `label Sveiki` un nospiediet <kbd>Enter</kbd>. Ekrānā īslaicīgi parādīsies sveiciens. Lai atvērtu lejupielāžu mapi, ierakstiet `open downloads`.
 
-1. **Settings → Connection**. Ja ir Google AI Studio atslēga, pirmā izvēle ir Gemini 4 Live. Opensky atpazīst arī ChatGPT sesiju programmā Codex. Balss vadībai meklējiet **Voice** vai **Live audio + video**.
-2. **Continue → Check all permissions**. Sadaļā **Permissions** pārbaudiet atļaujas **Desktop control** (Mac datorā **Accessibility**) un **Screen capture**. Atļauja **Microphone** vajadzīga tikai balss komandām. Mākoņpakalpojumu sniedzēji var saņemt ekrānuzņēmumus un mikrofona skaņu. Mac datorā pēc pieprasījuma palaidiet lietotni atkārtoti. Windows vidē nevar vadīt logus ar administratora tiesībām. Linux vidē Opensky pārbauda nepieciešamos rīkus.
+1. **Settings → Connection**. Ja ir Google AI Studio atslēga, pirmā izvēle ir Gemini 4 Live. KryptonSky atpazīst arī ChatGPT sesiju programmā Codex. Balss vadībai meklējiet **Voice** vai **Live audio + video**.
+2. **Continue → Check all permissions**. Sadaļā **Permissions** pārbaudiet atļaujas **Desktop control** (Mac datorā **Accessibility**) un **Screen capture**. Atļauja **Microphone** vajadzīga tikai balss komandām. Mākoņpakalpojumu sniedzēji var saņemt ekrānuzņēmumus un mikrofona skaņu. Mac datorā pēc pieprasījuma palaidiet lietotni atkārtoti. Windows vidē nevar vadīt logus ar administratora tiesībām. Linux vidē KryptonSky pārbauda nepieciešamos rīkus.
 3. **Start listening** / **Use text only**. Izvēlieties balsi vai tekstu. Teksta modelim nospiediet **Save changes**. Pakalpojuma sniedzējs un modelis redzami zem ievades lauka.
 
-<kbd>Ctrl</kbd> + <kbd>Space</kbd> · **Show Opensky** · **Preferences**. Atveriet joslu ar īsinājumtaustiņiem vai sistēmas teknē. Darbības laikā josla paiet malā. Pārbaudiet īsinājumtaustiņus iestatījumos.
+<kbd>Ctrl</kbd> + <kbd>Space</kbd> · **Show KryptonSky** · **Preferences**. Atveriet joslu ar īsinājumtaustiņiem vai sistēmas teknē. Darbības laikā josla paiet malā. Pārbaudiet īsinājumtaustiņus iestatījumos.
 
 > [!IMPORTANT]
 > Poga **Stop** beidz sesiju. Ja darbojas globālie īsinājumtaustiņi, divreiz nospiežot <kbd>Esc</kbd> vienas sekundes laikā, paslēpsiet arī joslu.
 >
 > Gemini Live un MiniCPM Live saņem mikrofona skaņu un galvenā ekrāna attēlu arī klusumā. MiniCPM tos apstrādā lokāli. Ar **Listen automatically on launch** kopīgošana sākas, atverot lietotni. Aizveriet privātos logus. [SECURITY.md](../../SECURITY.md)
 
-### Opensky latviešu valodā
+### KryptonSky latviešu valodā
 
 Sadaļā **Settings → Connection → Language** izvēlieties latviešu valodu un izmēģiniet komandu `Ritini uz leju`. Runas atpazīšana ir atkarīga no modeļa. Valodu maiņai lietojiet **Automatic**. Runas atpazīšanai bezsaistē instalējiet Whisper daudzvalodu versiju. [Whisper](../benchmarks/whisper.md)
 
@@ -103,9 +103,9 @@ Izmēģiniet arī šīs komandas angļu valodā. [`open downloads` · `next tab`
 
 <a id="compare"></a>
 
-## Opensky un OpenAI Skydive salīdzinājums
+## KryptonSky un OpenAI Skydive salīdzinājums
 
-| | Opensky | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
+| | KryptonSky | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
 | --- | --- | --- |
 | Lejupielāde | [macOS · Windows · Linux](#install) | [ChatGPT · macOS 26+](https://learn.chatgpt.com/docs/features/skydive) |
 | Savienojumi un modeļi | [ChatGPT · Gemini Live · OpenRouter](#models) · [Ollama · Whisper](#local) | OpenAI · ChatGPT |
@@ -115,9 +115,9 @@ Izmēģiniet arī šīs komandas angļu valodā. [`open downloads` · `next tab`
 
 **Vai balss vadība darbojas bez interneta?** Jā. Lejupielādē modeli, kas saprot attēlus, un Whisper daudzvalodu versiju. Palaid abus savā datorā un izslēdz Ollama mākoņa funkcijas. [Darbs bezsaistē](#local)
 
-**Ko varu lūgt Opensky?** “Parādi mikrofona izslēgšanas pogu.”
+**Ko varu lūgt KryptonSky?** “Parādi mikrofona izslēgšanas pogu.”
 
-[Opensky vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
+[KryptonSky vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
 
 <a id="models"></a>
 
@@ -149,7 +149,7 @@ Ievadiet atslēgu sadaļā **Settings** vai pirms palaišanas iestatiet vides ma
 ollama pull qwen3-vl:2b-instruct
 ```
 
-**MonstarX Studio**. Mac vai Windows vidē ielādējiet attēlu modeli, izslēdziet kopīgošanu tīklā un Opensky nospiediet **Refresh**. Studio 0.6.0 attēliem izslēdziet **Memory Saver**. Jaunākā pirmkoda 10 GB profils atbalsta attēlus ar saderīgiem Qwen4 svariem. 5 GB profils ir tikai tekstam.
+**MonstarX Studio**. Mac vai Windows vidē ielādējiet attēlu modeli, izslēdziet kopīgošanu tīklā un KryptonSky nospiediet **Refresh**. Studio 0.6.0 attēliem izslēdziet **Memory Saver**. Jaunākā pirmkoda 10 GB profils atbalsta attēlus ar saderīgiem Qwen4 svariem. 5 GB profils ir tikai tekstam.
 
 **Whisper**. Daudzvalodu modelim `base` (148 MB) vajag Node.js 24, CMake, C++ rīkus, curl un tar. Studio skriptus pārbaudīju Apple Silicon datorā. Palīgserveri vēl jāpārbauda operētājsistēmās Windows un Linux.
 
@@ -173,7 +173,7 @@ npm run opensky -- minicpm --memory-saver
 
 <a id="latency"></a>
 
-## Cik ātri reaģē Opensky?
+## Cik ātri reaģē KryptonSky?
 
 Sintētiskas balss komandas laikā nomainīju zilo fonu pret sarkanu. Visos astoņos API izmēģinājumos, pa četriem katram modelim, tika atpazīta sarkanā krāsa. Otrais laiks ir mediāna no runas beigām līdz pirmajam darbības pieprasījumam pirms klikšķa.
 
@@ -217,7 +217,7 @@ Abās Gemini Live rindās atšķiras tikai ekrāna un mikrofona kopīgošanas il
 
 ## Problēmu novēršana
 
-- Ja josla nav redzama, izvēlieties **Show Opensky** un pārbaudiet saīsni. Hyprland vidē iestatiet arī `opensky --stop`.
+- Ja josla nav redzama, izvēlieties **Show KryptonSky** un pārbaudiet saīsni. Hyprland vidē iestatiet arī `opensky --stop`.
 - Ja klikšķi nedarbojas, izmēģiniet parastu logu un pārbaudiet **Permissions**. Mac datorā pēc atļaujas piešķiršanas palaidiet lietotni no jauna.
 - Ja saraksts ir tukšs, palaidiet serveri, ielādējiet attēlu modeli un nospiediet **Refresh**.
 - Ja darbojas tikai teksts, pārbaudiet modeļa valodu atbalstu un **Microphone**. Latviešu valodai izmantojiet Whisper modeli `base`, nevis `base.en`.
@@ -231,7 +231,7 @@ Lietotne, testi un pakotnes veidotas programmā Codex ar [GPT-6.3 Astra](https:/
 Izmantojiet Node.js 24 un npm. Linux vidē vispirms instalējiet darbvirsmas rīkus.
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
+git clone https://github.com/Kryptoniannn/kryptonsky.git
 cd opensky
 npm ci
 npm start
@@ -247,6 +247,6 @@ npm start
 
 ## Ieguldījums un licence
 
-Ziņojot par kļūdu, norādiet operētājsistēmu, komandu un rezultātu. Izdzēsiet atslēgas un personas datus. [Ziņot par kļūdu](https://github.com/saadkamal/opensky/issues/new?template=bug.yml) · [CONTRIBUTING.md](../../CONTRIBUTING.md)
+Ziņojot par kļūdu, norādiet operētājsistēmu, komandu un rezultātu. Izdzēsiet atslēgas un personas datus. [Ziņot par kļūdu](https://github.com/Kryptoniannn/kryptonsky/issues/new?template=bug.yml) · [CONTRIBUTING.md](../../CONTRIBUTING.md)
 
-MIT licence ļauj lietot, mainīt un izplatīt savu Opensky versiju. Opensky konts nav nepieciešams. Ārējiem pakalpojumiem un modeļiem ir savi noteikumi. [MIT](../../LICENSE) · [Autori](../../demo/README.md#credits)
+MIT licence ļauj lietot, mainīt un izplatīt savu KryptonSky versiju. KryptonSky konts nav nepieciešams. Ārējiem pakalpojumiem un modeļiem ir savi noteikumi. [MIT](../../LICENSE) · [Autori](../../demo/README.md#credits)

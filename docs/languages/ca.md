@@ -1,20 +1,20 @@
 [← Idiomes](README.md) · català · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../banner.png" width="600" alt="Opensky"></a>
+  <a href="https://saadkamal.github.io/opensky/"><img src="../banner.png" width="600" alt="KryptonSky"></a>
 </p>
 
-# Opensky — La millor alternativa de codi obert a OpenAI Skydive
+# KryptonSky — La millor alternativa de codi obert a OpenAI Skydive
 
-**Opensky és un agent d’IA gratuït per a macOS, Windows i Linux.** Demana-li per veu o per escrit que obri aplicacions, faci clic o escrigui en finestres diferents. Tria [ChatGPT](#connections) a través de Codex o [Gemini Live](#connections), o treballa sense connexió amb [Ollama](#local) i [Whisper](#local).
+**KryptonSky és un agent d’IA gratuït per a macOS, Windows i Linux.** Demana-li per veu o per escrit que obri aplicacions, faci clic o escrigui en finestres diferents. Tria [ChatGPT](#connections) a través de Codex o [Gemini Live](#connections), o treballa sense connexió amb [Ollama](#local) i [Whisper](#local).
 
-**[Baixada i instal·lació](#download)** · [Demostració · 33 s](https://saadkamal.github.io/opensky/#demo) · [Primera execució](#quick-start) · [Comparativa entre Opensky i OpenAI Skydive](#compare)
+**[Baixada i instal·lació](#download)** · [Demostració · 33 s](https://saadkamal.github.io/opensky/#demo) · [Primera execució](#quick-start) · [Comparativa entre KryptonSky i OpenAI Skydive](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="Demostració · 33 s"></a>
+  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/kryptonsky.gif" width="640" alt="Demostració · 33 s"></a>
 </p>
 
-**“Em pots ensenyar les ressenyes?”** Opensky troba una sola ressenya a la pàgina de la càmera rosa i t’avisa que és del model blanc.
+**“Em pots ensenyar les ressenyes?”** KryptonSky troba una sola ressenya a la pàgina de la càmera rosa i t’avisa que és del model blanc.
 
 [Tria de la connexió](#connections) · [Models locals](#local) · [Latència i arquitectura](#latency) · [Costos](#costs) · [Compilació des del codi font](#build-from-source)
 
@@ -22,13 +22,13 @@
 
 ## Baixada i instal·lació
 
-[Opensky 0.7.0](https://github.com/saadkamal/opensky/releases/tag/v0.7.0) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.7.0/SHA256SUMS) · [Compilació des del codi font](#build-from-source)
+[KryptonSky 0.7.0](https://github.com/Kryptoniannn/kryptonsky/releases/tag/v0.7.0) · [SHA-256](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/SHA256SUMS) · [Compilació des del codi font](#build-from-source)
 
 | Plataforma | Descargar | Installació |
 | --- | --- | --- |
-| macOS · Apple Silicon | [DMG](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-mac-arm64.zip) | Al Mac, arrossega l’Opensky del DMG a **Applications**. |
-| Windows · x64 | [Setup.exe](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-win-x64.zip) | Al Windows, executa `Setup.exe`. Per a la ZIP portàtil, extraure tota la carpeta i iniciar `Opensky.exe`. |
-| Linux · x64 | [AppImage](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-linux-x64.AppImage) · [tar.gz](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-linux-x64.tar.gz) | **AppImage** — `chmod +x Opensky-0.7.0-linux-x64.AppImage` → `./Opensky-0.7.0-linux-x64.AppImage`. **tar.gz** — Al Linux, instal·la les eines, descomprimeix l’arxiu i executa `./opensky`. [Guia Linux](../linux.md) |
+| macOS · Apple Silicon | [DMG](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-mac-arm64.dmg) · [ZIP](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-mac-arm64.zip) | Al Mac, arrossega l’KryptonSky del DMG a **Applications**. |
+| Windows · x64 | [Setup.exe](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-win-x64-Setup.exe) · [ZIP](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-win-x64.zip) | Al Windows, executa `Setup.exe`. Per a la ZIP portàtil, extraure tota la carpeta i iniciar `KryptonSky.exe`. |
+| Linux · x64 | [AppImage](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-linux-x64.AppImage) · [tar.gz](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-linux-x64.tar.gz) | **AppImage** — `chmod +x KryptonSky-0.7.0-linux-x64.AppImage` → `./KryptonSky-0.7.0-linux-x64.AppImage`. **tar.gz** — Al Linux, instal·la les eines, descomprimeix l’arxiu i executa `./opensky`. [Guia Linux](../linux.md) |
 
 **Windows 0.7.0** · [Settings → Preferences → Pointer tolerance → Controller](../commands.md#gamepads-and-pointer-drift)
 
@@ -40,9 +40,9 @@ Els fitxers per a macOS i Windows estan signats. Apple ha validat l’aplicació
 
 ## Demostració
 
-[![Opensky compra per veu en Linux](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
+[![KryptonSky compra per veu en Linux](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
 
-A la demostració, l’Opensky troba una Instax Mini 13 rosa a JB Hi-Fi, obre una ressenya i afegeix la càmera al carretó quan li ho demanen. La gravació es va fer a Linux amb ChatGPT i GPT-6.3 Astra en mode Fast. L’execució va durar 73 segons. El vídeo de 33 segons retalla les pauses i hi afegeix veu generada i música. [Mira el vídeo amb subtítols](https://saadkamal.github.io/opensky/#demo) · [MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
+A la demostració, l’KryptonSky troba una Instax Mini 13 rosa a JB Hi-Fi, obre una ressenya i afegeix la càmera al carretó quan li ho demanen. La gravació es va fer a Linux amb ChatGPT i GPT-6.3 Astra en mode Fast. L’execució va durar 73 segons. El vídeo de 33 segons retalla les pauses i hi afegeix veu generada i música. [Mira el vídeo amb subtítols](https://saadkamal.github.io/opensky/#demo) · [MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
 
 [![Segona demostració · 3:40 · 2048 → LibreOffice → Excalidraw → fons d’escriptori](../demo/stargazing-preview.jpg)](https://saadkamal.github.io/opensky/#stargazing)
 
@@ -54,16 +54,16 @@ A la demostració, l’Opensky troba una Instax Mini 13 rosa a JB Hi-Fi, obre un
 
 Sense compte, tria **Skip for now**, escriu `label Hola` i prem <kbd>Enter</kbd>. Veuràs la salutació. Escriu `open downloads` per obrir la carpeta de baixades.
 
-1. **Connection** — Tria un proveïdor i un model durant la configuració o a **Settings**. L’Opensky pot detectar un proveïdor configurat o una sessió de ChatGPT a través del Codex. Si no hi ha cap configuració, proposa primer Gemini 4 Live. Per parlar, cerca **Voice** o **Live audio + video**.
-2. **Continue → Check all permissions** — Al Mac, permet **Accessibility** i **Screen Recording**. Torna a obrir l’Opensky si el sistema t’ho demana. Per parlar, permet **Microphone**. Al Windows, l’Opensky no pot controlar finestres amb privilegis elevats. Al Linux, comprova les eines del sistema.
+1. **Connection** — Tria un proveïdor i un model durant la configuració o a **Settings**. L’KryptonSky pot detectar un proveïdor configurat o una sessió de ChatGPT a través del Codex. Si no hi ha cap configuració, proposa primer Gemini 4 Live. Per parlar, cerca **Voice** o **Live audio + video**.
+2. **Continue → Check all permissions** — Al Mac, permet **Accessibility** i **Screen Recording**. Torna a obrir l’KryptonSky si el sistema t’ho demana. Per parlar, permet **Microphone**. Al Windows, l’KryptonSky no pot controlar finestres amb privilegis elevats. Al Linux, comprova les eines del sistema.
 3. **Start listening** / **Use text only** — Tria entre veu i text. Per a un model de text, desa la configuració amb **Save changes**. El proveïdor i el model apareixen sota el camp d’entrada i es poden canviar a **Settings → Connection**.
 
-Al Mac, ves a **Settings → Permissions → Microphone → Allow**. Si has denegat l’accés, autoritza l’Opensky a **Privacy & Security → Microphone** a la configuració del macOS. Tanca l’aplicació del tot i torna-la a obrir.
+Al Mac, ves a **Settings → Permissions → Microphone → Allow**. Si has denegat l’accés, autoritza l’KryptonSky a **Privacy & Security → Microphone** a la configuració del macOS. Tanca l’aplicació del tot i torna-la a obrir.
 
-<kbd>Ctrl</kbd> + <kbd>Space</kbd> / **Show Opensky** — Mostra la barra amb la drecera o des de la safata del sistema. La barra s’aparta mentre l’Opensky treballa. Si hi ha conflictes, canvia la drecera a **Preferences**.
+<kbd>Ctrl</kbd> + <kbd>Space</kbd> / **Show KryptonSky** — Mostra la barra amb la drecera o des de la safata del sistema. La barra s’aparta mentre l’KryptonSky treballa. Si hi ha conflictes, canvia la drecera a **Preferences**.
 
 > [!IMPORTANT]
-> **Stop** — Acaba la sessió des de la barra o la safata del sistema. Gemini Live i MiniCPM Live comparteixen l’àudio del micròfon i la pantalla principal fins i tot quan calles. MiniCPM processa el flux localment. **Listen automatically on launch** — Si actives aquesta opció, la compartició comença tan bon punt obres l’Opensky. Tanca les finestres privades i vigila les accions. [Privacitat i fluxos de dades](../../SECURITY.md)
+> **Stop** — Acaba la sessió des de la barra o la safata del sistema. Gemini Live i MiniCPM Live comparteixen l’àudio del micròfon i la pantalla principal fins i tot quan calles. MiniCPM processa el flux localment. **Listen automatically on launch** — Si actives aquesta opció, la compartició comença tan bon punt obres l’KryptonSky. Tanca les finestres privades i vigila les accions. [Privacitat i fluxos de dades](../../SECURITY.md)
 
 <kbd>Esc</kbd> — Durant una tasca, prem una vegada per aturar-la i torna a prémer abans que passi un segon per amagar la barra. A Omarchy, afegeix les regles i dreceres flotants de la guia. <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>O</kbd> / <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>Esc</kbd> · `opensky --stop` · [Hyprland](../../packaging/omarchy/opensky.lua)
 
@@ -91,9 +91,9 @@ Escriure un comandament directament a la barra per saltar el model. Determina qu
 Les sol·licituds més llargues depenen del model. Per al discurs offline utilitzeu Whisper multilingüe quan supporta el llenguatge. El murmur pot entendre mal el discurs i un comandament reconegut pot actuar immediatament, així que mantingueu-vos al teclat. [Whisper](../benchmarks/whisper.md)
 
 <table>
-<tr><td width="50%"><img src="../screenshots/command.png" alt="Opensky · command"></td><td width="50%"><img src="../screenshots/listening.png" alt="Opensky · listening"></td></tr>
+<tr><td width="50%"><img src="../screenshots/command.png" alt="KryptonSky · command"></td><td width="50%"><img src="../screenshots/listening.png" alt="KryptonSky · listening"></td></tr>
 <tr><td>Escriure una petició</td><td>Pregunteu en veu alta</td></tr>
-<tr><td><img src="../screenshots/connect.png" alt="Opensky · Connection"></td><td><img src="../screenshots/permissions.png" alt="Opensky · Permissions"></td></tr>
+<tr><td><img src="../screenshots/connect.png" alt="KryptonSky · Connection"></td><td><img src="../screenshots/permissions.png" alt="KryptonSky · Permissions"></td></tr>
 <tr><td>Escollir una connexió i model</td><td>Vegeu els permisos de desktop i micròfon</td></tr>
 </table>
 
@@ -101,9 +101,9 @@ Aquestes captures de pantalla mostren dades d'exemples en macOS. Els controls d'
 
 <a id="compare"></a>
 
-## Comparativa entre Opensky i OpenAI Skydive
+## Comparativa entre KryptonSky i OpenAI Skydive
 
-| | Opensky | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
+| | KryptonSky | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
 | --- | --- | --- |
 | Baixada i instal·lació | [macOS · Windows · Linux](#download) | [ChatGPT · macOS 26+](https://learn.chatgpt.com/docs/features/skydive) |
 | Tria de la connexió | [ChatGPT · Gemini Live · OpenRouter](#connections) · [Ollama · Whisper](#local) | OpenAI · ChatGPT |
@@ -115,7 +115,7 @@ Aquestes captures de pantalla mostren dades d'exemples en macOS. Els controls d'
 
 **Què li puc demanar?** “Assenyala’m el botó per silenciar el micròfon.”
 
-[Opensky vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
+[KryptonSky vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
 
 <a id="connections"></a>
 
@@ -135,20 +135,20 @@ Aquestes captures de pantalla mostren dades d'exemples en macOS. Els controls d'
 | MonstarX Studio | Utilitza el model de visió carregat en l'aplicació Studio en aquest ordinador. [Whisper](../local.md#add-voice-with-whisper) · [MonstarX Studio](https://github.com/saadkamal/monstarx-studio) |
 | MiniCPM Live | Processa el so i les imatges de la pantalla en local. Respon per escrit sense cap altre model ni clau d’API. [MiniCPM Live](../local.md#minicpm-live) |
 
-- **ChatGPT** — Opensky manté el Codex preparat entre les peticions. Amb els models suportats com GPT-6.3 Astra, les configuracions més ràpides acorten la pausa que acaba un comandament de 360 a 260 ms i poden utilitzar més de la seva permís. Per a pausas més llargues dins de frases, utilitzeu la configuració predefinida del Codex. Una sol·licitud fallida no passa a facturació de l'API pagada. **Fast** · **Ultrafast** · **Use Codex settings**
+- **ChatGPT** — KryptonSky manté el Codex preparat entre les peticions. Amb els models suportats com GPT-6.3 Astra, les configuracions més ràpides acorten la pausa que acaba un comandament de 360 a 260 ms i poden utilitzar més de la seva permís. Per a pausas més llargues dins de frases, utilitzeu la configuració predefinida del Codex. Una sol·licitud fallida no passa a facturació de l'API pagada. **Fast** · **Ultrafast** · **Use Codex settings**
 - **Gemini Live** — Comença a compartir amb el control del micròfon. La parada acaba ambdues corrents. El mode text envia imatges a la demanda i les respostes apareixen a la barra.
 - **OpenAI Realtime** — Seleccionar o introduir una identificació de model. El model guardat té prioritat sobre la variable de l'entorn. `OPENSKY_MODEL`
 - **Vercel AI Gateway** — A **Settings → Connection**, enganxa la clau d’API i tria un model que accepti imatges i crides a eines. Per parlar, inicia Whisper i prem **Refresh**. L’àudio es queda a l’ordinador. Si cal fer servir el model, el Vercel i el proveïdor reben la transcripció i les captures. `provider/model` · **Refresh** · [Gemini 4 Neon Fast](https://vercel.com/ai-gateway/models/google/gemini-4-neon-fast)
-- Enganxa la clau a **Settings** o defineix la variable d’entorn abans d’engegar l’Opensky. Les dues opcions d’OpenRouter comparteixen clau. Quan canvies de proveïdor, s’atura l’escolta automàtica. `GEMINI_API_KEY` · `OPENROUTER_API_KEY` · `AI_GATEWAY_API_KEY` · `OPENAI_API_KEY`
+- Enganxa la clau a **Settings** o defineix la variable d’entorn abans d’engegar l’KryptonSky. Les dues opcions d’OpenRouter comparteixen clau. Quan canvies de proveïdor, s’atura l’escolta automàtica. `GEMINI_API_KEY` · `OPENROUTER_API_KEY` · `AI_GATEWAY_API_KEY` · `OPENAI_API_KEY`
 
 <a id="local"></a>
 
 ## Models locals
 
-Descarrega els arxius del model primer. Els serveis locals funcionen separatment d'Opensky i poden funcionar sense internet o taxes d'API després de la configuració. Opensky es connecta a la màquina local i no passa a un proveïdor de nube si el servidor local falla. [Guia de configuració local completa](../local.md)
+Descarrega els arxius del model primer. Els serveis locals funcionen separatment d'KryptonSky i poden funcionar sense internet o taxes d'API després de la configuració. KryptonSky es connecta a la màquina local i no passa a un proveïdor de nube si el servidor local falla. [Guia de configuració local completa](../local.md)
 
 - **Ollama** — Inicia Ollama i desactiva les funcions al núvol. Baixa un model que accepti imatges, tria’l a **Settings → Connection → Ollama** i desa els canvis. `ollama pull qwen3-vl:2b-instruct` · `127.0.0.1:11434`
-- **MonstarX Studio** — Al Mac o al Windows, carrega a MonstarX Studio un model que accepti imatges, com Qwen4 35B-A3B de 4 bits. Deixa desactivada la compartició per xarxa. Prem **Refresh** a l’Opensky quan canviïs de model. A Studio 0.6.0, desactiva **Memory Saver** per enviar-hi imatges. `127.0.0.1:8080`
+- **MonstarX Studio** — Al Mac o al Windows, carrega a MonstarX Studio un model que accepti imatges, com Qwen4 35B-A3B de 4 bits. Deixa desactivada la compartició per xarxa. Prem **Refresh** a l’KryptonSky quan canviïs de model. A Studio 0.6.0, desactiva **Memory Saver** per enviar-hi imatges. `127.0.0.1:8080`
 - **Whisper** — Les ordres següents compilen whisper.cpp i baixen el model multilingüe `base` (148 MB). El model `small` ocupa 488 MB. Cal Node.js 22.18 o posterior, CMake, eines de C++, curl i tar. El servidor s’ha provat amb Apple Silicon. Les versions per a Windows i Linux encara necessiten més proves. `127.0.0.1:8178`
 
 ```sh
@@ -158,7 +158,7 @@ npm run setup:opensky -- whisper
 npm run opensky -- whisper
 ```
 
-Deixa el servidor engegat. A **Settings → Connection**, tria Ollama, MonstarX Studio o Vercel AI Gateway i prem **Refresh**. Busca **Whisper ready**. Dona permís per al micròfon i prova una ordre de desplaçament. Si la transcripció coincideix amb una ordre integrada, l’Opensky l’executa sense captura ni model d’imatge. `npm run setup:opensky -- whisper --small`
+Deixa el servidor engegat. A **Settings → Connection**, tria Ollama, MonstarX Studio o Vercel AI Gateway i prem **Refresh**. Busca **Whisper ready**. Dona permís per al micròfon i prova una ordre de desplaçament. Si la transcripció coincideix amb una ordre integrada, l’KryptonSky l’executa sense captura ni model d’imatge. `npm run setup:opensky -- whisper --small`
 
 - **MiniCPM Live** — Executa aquestes ordres des del repositori de Studio que has clonat. Els fitxers del model ocupen uns 6,8 GB. Tria **MiniCPM Live** i prem **Start listening**. El servidor rep un segon d’àudio i un JPEG cada vegada, també quan calles. Respon per escrit. **Stop** tanca la sessió i, amb **Memory Saver**, allibera el model de la memòria. Atura el servidor al terminal amb <kbd>Ctrl</kbd> + <kbd>C</kbd>. `127.0.0.1:9060`
 
@@ -171,7 +171,7 @@ npm run opensky -- minicpm --memory-saver
 
 ## Latència i arquitectura
 
-Opensky gestiona els comandos locals reconeguts directament. Per a altres sol·licituds captura l'ecran quan la connexió escollida necessita una imatge. L'article d'enginyeria explica la decisió de captura de pantalla, per què diversos models semblen no tenir la mateixa caixa de verificació i com es van executar les proves d'àudio i vídeo en directe. [Dins d'Opensky](https://saadkamal.github.io/opensky/inside-opensky/)
+KryptonSky gestiona els comandos locals reconeguts directament. Per a altres sol·licituds captura l'ecran quan la connexió escollida necessita una imatge. L'article d'enginyeria explica la decisió de captura de pantalla, per què diversos models semblen no tenir la mateixa caixa de verificació i com es van executar les proves d'àudio i vídeo en directe. [Dins d'KryptonSky](https://saadkamal.github.io/opensky/inside-opensky/)
 
 En un escriptori simulat, el fons va passar de blau a vermell a mitja gravació de veu. Gemini Live va respondre «vermell» en els vuit intents, quatre per model. La taula mostra les medianes de crides reals a l’API amb veu sintètica. La connexió s’estableix una vegada per sessió. El segon temps va del final de la veu fins a la primera petició d’acció, abans del clic o de la pulsació.
 
@@ -184,7 +184,7 @@ Google limita el vídeo de Gemini Live a un fotograma per segon. En aquestes pro
 
 Amb Whisper ja carregat en un M3 Max amb 48 GB de memòria, una ordre de desplaçament va trigar 369 ms des del final de la veu fins a la petició d’acció, i 309 ms en repetir-la. Cap dels dos intents va necessitar una captura. A Apple Silicon, amb la barra oberta, 20 execucions de `label` van donar una mediana de 7,7 ms i un percentil 95 de 10,1 ms fins a actualitzar la superposició, abans que es refresqués la pantalla.
 
-Les proves següents van demanar que els models de visió apunten a set controls. El timing comença amb l'imatge en memòria i acaba després que Opensky verifiqui la marca proposada. El recompte també inclou els intents fallits.
+Les proves següents van demanar que els models de visió apunten a set controls. El timing comença amb l'imatge en memòria i acaba després que KryptonSky verifiqui la marca proposada. El recompte també inclou els intents fallits.
 
 | Modèl de visió | Mediana en segons | Marques dins de l'objectiu |
 | --- | ---: | ---: |
@@ -200,7 +200,7 @@ En una altra prova, MiniCPM Live va identificar el color nou en sis intents amb 
 
 ## Costos
 
-L’Opensky és gratuït. Les ordres integrades i els models locals no tenen tarifes d’API. El ChatGPT consumeix la quota del Codex. Les estimacions en dòlars dels EUA parteixen de 30 ordres de veu de sis segons cada hora, una acció i una petició de seguiment per ordre, i una sessió nova cada tres ordres.
+L’KryptonSky és gratuït. Les ordres integrades i els models locals no tenen tarifes d’API. El ChatGPT consumeix la quota del Codex. Les estimacions en dòlars dels EUA parteixen de 30 ordres de veu de sis segons cada hora, una acció i una petició de seguiment per ordre, i una sessió nova cada tres ordres.
 
 | Conexió | 1 h | 5 h | 8 h |
 | --- | ---: | ---: | ---: |
@@ -216,7 +216,7 @@ Les dues files de Gemini Live compten les mateixes 30 ordres. El cost depèn del
 ## Resolució de problemes i privadesa
 
 - Si la barra no s'obre, utilitzeu el menú de la bandeja per comprovar el curtmetratge del teclat. Hyprland pot interceptar les claus predeterminades. Seguir la guia Omarchy i provar el atalcament d'arribada abans de delegar les accions de l'ordinador. [Guia Linux](../linux.md)
-- Si els clics, la mecanografia o la captura fallen, verifiqui els permisos en macOS i les eines de escritori necessàries en Linux. Testeu contra un document en blanc i comproveu l'allineament del puntador si utilitzeu l'escalada de la pantalla. En Linux, Opensky pot notar el moviment del puntador durant una tasca, però no pot detectar de forma fiable quan comença a escriure.
+- Si els clics, la mecanografia o la captura fallen, verifiqui els permisos en macOS i les eines de escritori necessàries en Linux. Testeu contra un document en blanc i comproveu l'allineament del puntador si utilitzeu l'escalada de la pantalla. En Linux, KryptonSky pot notar el moviment del puntador durant una tasca, però no pot detectar de forma fiable quan comença a escriure.
 - Si no hi ha models a la llista, inicia el servidor local i prem **Refresh**. Si veus **Text only**, comprova el Whisper i el permís del micròfon. Amb MiniCPM, allibera la memòria ocupada per altres models grans i dona temps a la càrrega inicial.
 - Els proveïdors de nube poden rebre captures d'ecran, audio o transcripcions, depenent de la connexió. Els serveis locals utilitzen adreces loopback. Un altre programari de l'ordinador podria imitar un servidor local, i un procés de MiniCPM aturat pot deixar dossiers mediàtics temporals. [Seguretat i privacitat](../../SECURITY.md)
 
@@ -231,7 +231,7 @@ L’aplicació, les proves i els paquets es van fer amb [GPT-6.3 Astra](https://
 Utilitza Node.js 24 i npm. En Linux, instal·lar les eines de escritori primer. [Guia Linux](../linux.md)
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
+git clone https://github.com/Kryptoniannn/kryptonsky.git
 cd opensky
 npm ci
 npm start
@@ -246,10 +246,10 @@ npm start
 | `npm run pack` | Construir i inspeccionar una aplicació desempaquetada per al sistema operatiu actual. |
 | `npm run dist` | Construir instal·ladores i arxius per al sistema objectiu. |
 
-Quan informeu un error, inclure el vostre sistema operatiu, la entrada que heu intentat i el que va passar. La guia de contribució explica els controladors de taula, el reconeixement de comandos, les sessions de model i els controls de sortida. [Informar un problema](https://github.com/saadkamal/opensky/issues/new?template=bug.yml) · [Guia de contribució](../../CONTRIBUTING.md)
+Quan informeu un error, inclure el vostre sistema operatiu, la entrada que heu intentat i el que va passar. La guia de contribució explica els controladors de taula, el reconeixement de comandos, les sessions de model i els controls de sortida. [Informar un problema](https://github.com/Kryptoniannn/kryptonsky/issues/new?template=bug.yml) · [Guia de contribució](../../CONTRIBUTING.md)
 
 ## Llicència
 
-La llicència MIT et permet utilitzar l’Opensky, modificar-lo i crear-ne variants. L’aplicació funciona sense un compte d’Opensky ni un servidor privat. Els serveis i models de tercers tenen condicions pròpies. [MIT](../../LICENSE) · [Crédits de referència](../../demo/README.md#credits)
+La llicència MIT et permet utilitzar l’KryptonSky, modificar-lo i crear-ne variants. L’aplicació funciona sense un compte d’KryptonSky ni un servidor privat. Els serveis i models de tercers tenen condicions pròpies. [MIT](../../LICENSE) · [Crédits de referència](../../demo/README.md#credits)
 
-Copyright 2026 Saad Kamal and Opensky contributors.
+Copyright 2026 Saad Kamal and KryptonSky contributors.

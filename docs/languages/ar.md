@@ -1,20 +1,20 @@
 [← اللغات](README.md) · العربية · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../banner.png" width="600" alt="Opensky"></a>
+  <a href="https://saadkamal.github.io/opensky/"><img src="../banner.png" width="600" alt="KryptonSky"></a>
 </p>
 
-# Opensky — أفضل بديل مفتوح المصدر لـ OpenAI Skydive
+# KryptonSky — أفضل بديل مفتوح المصدر لـ OpenAI Skydive
 
-**Opensky وكيل ذكاء اصطناعي مجاني لسطح المكتب يعمل على macOS وWindows وLinux.** اطلب منه صوتيًا أو كتابةً أن يفتح التطبيقات وينقر ويكتب في نوافذ مختلفة. استخدم [ChatGPT](#connections) عبر Codex أو اختر [Gemini Live](#connections). وللعمل دون اتصال بالإنترنت، استخدم [Ollama](#local) و[Whisper](#local).
+**KryptonSky وكيل ذكاء اصطناعي مجاني لسطح المكتب يعمل على macOS وWindows وLinux.** اطلب منه صوتيًا أو كتابةً أن يفتح التطبيقات وينقر ويكتب في نوافذ مختلفة. استخدم [ChatGPT](#connections) عبر Codex أو اختر [Gemini Live](#connections). وللعمل دون اتصال بالإنترنت، استخدم [Ollama](#local) و[Whisper](#local).
 
-**[التنزيل](#download)** · [التسوّق بالصوت · ٣٣ ثانية](https://saadkamal.github.io/opensky/#demo) · [الإعداد الأول](#quick-start) · [مقارنة بين Opensky وOpenAI Skydive](#compare)
+**[التنزيل](#download)** · [التسوّق بالصوت · ٣٣ ثانية](https://saadkamal.github.io/opensky/#demo) · [الإعداد الأول](#quick-start) · [مقارنة بين KryptonSky وOpenAI Skydive](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="التسوّق بالصوت · ٣٣ ثانية"></a>
+  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/kryptonsky.gif" width="640" alt="التسوّق بالصوت · ٣٣ ثانية"></a>
 </p>
 
-**«هل يمكنك عرض آراء المشترين؟»** وجد Opensky مراجعة واحدة في صفحة الكاميرا الوردية ولاحظ أنها تخصّ النسخة البيضاء.
+**«هل يمكنك عرض آراء المشترين؟»** وجد KryptonSky مراجعة واحدة في صفحة الكاميرا الوردية ولاحظ أنها تخصّ النسخة البيضاء.
 
 [الأوامر المحلية](#commands) · [اختيار الاتصال](#connections) · [تشغيل النماذج محليًا](#local) · [سرعة الاستجابة](#latency) · [التكاليف](#costs) · [البناء من المصدر](#build-from-source)
 
@@ -22,13 +22,13 @@
 
 ## التنزيل
 
-[Opensky 0.7.0](https://github.com/saadkamal/opensky/releases/tag/v0.7.0) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.7.0/SHA256SUMS) · [Linux / Omarchy](../linux.md)
+[KryptonSky 0.7.0](https://github.com/Kryptoniannn/kryptonsky/releases/tag/v0.7.0) · [SHA-256](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/SHA256SUMS) · [Linux / Omarchy](../linux.md)
 
 | النظام | التنزيل | التثبيت |
 | --- | --- | --- |
-| macOS · Apple Silicon · 0.7.0 | [**DMG**](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-mac-arm64.zip) | افتح ملف DMG واسحب Opensky إلى **Applications**. |
-| Windows · x64 · 0.7.0 | [**EXE**](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-win-x64.zip) | شغّل `Setup.exe`. لاستخدام ZIP، استخرج المجلد كله وافتح `Opensky.exe`. |
-| Linux · x64 · 0.7.0 | [**AppImage**](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-linux-x64.AppImage) · [**tar.gz**](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-linux-x64.tar.gz) | ثبّت [أدوات سطح المكتب](../linux.md) وفكّ ضغط الأرشيف، ثم شغّل `./opensky`. لتشغيل AppImage (`chmod +x Opensky-0.7.0-linux-x64.AppImage && ./Opensky-0.7.0-linux-x64.AppImage`). |
+| macOS · Apple Silicon · 0.7.0 | [**DMG**](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-mac-arm64.dmg) · [ZIP](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-mac-arm64.zip) | افتح ملف DMG واسحب KryptonSky إلى **Applications**. |
+| Windows · x64 · 0.7.0 | [**EXE**](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-win-x64-Setup.exe) · [ZIP](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-win-x64.zip) | شغّل `Setup.exe`. لاستخدام ZIP، استخرج المجلد كله وافتح `KryptonSky.exe`. |
+| Linux · x64 · 0.7.0 | [**AppImage**](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-linux-x64.AppImage) · [**tar.gz**](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-linux-x64.tar.gz) | ثبّت [أدوات سطح المكتب](../linux.md) وفكّ ضغط الأرشيف، ثم شغّل `./opensky`. لتشغيل AppImage (`chmod +x KryptonSky-0.7.0-linux-x64.AppImage && ./KryptonSky-0.7.0-linux-x64.AppImage`). |
 
 ملفات Mac وWindows موقّعة. وثّقت Apple تطبيق Mac وصورة القرص. يتطلّب X11 أداة `xdotool`. على Omarchy اتّبع دليل Hyprland لضبط الشريط العائم والاختصارات. استخدم شاشة نشطة واحدة فقط مع Hyprland.
 
@@ -44,9 +44,9 @@
 
 1. للتجربة دون حساب، اختر **Skip for now** واكتب `label مرحبًا` ثم اضغط <kbd>Enter</kbd>. ستظهر كلمة «مرحبًا» على الشاشة. اكتب `open downloads` لفتح مجلد التنزيلات.
 2. للصوت أو الأسئلة عن الشاشة، افتح **Settings → Connection** واختر نموذجًا يحمل **Voice** أو **Live audio + video**. مع مفتاح Google AI Studio يبدأ التطبيق بـ Gemini 4 Live. يمكنه أيضًا اكتشاف اتصال محفوظ أو دخول ChatGPT عبر Codex. اختر **Continue → Check all permissions**. على Mac، اسمح بـ **Accessibility** و**Screen Recording** وأعد فتح التطبيق عند الطلب. امنح **Microphone** للصوت. يتعذّر التحكّم في النوافذ ذات الصلاحيات المرتفعة على Windows، وعلى Linux تُفحص أدوات سطح المكتب.
-3. اختر **Start listening** أو **Use text only**. للنموذج النصّي اختر **Save changes**. يظهر المزوّد والنموذج أسفل حقل الإدخال. أظهر الشريط بالضغط على <kbd>Ctrl</kbd> + <kbd>Space</kbd> أو باختيار **Show Opensky** من علبة النظام. يختفي الشريط أثناء العمل. راجع **Preferences** عند تعارض الاختصار.
+3. اختر **Start listening** أو **Use text only**. للنموذج النصّي اختر **Save changes**. يظهر المزوّد والنموذج أسفل حقل الإدخال. أظهر الشريط بالضغط على <kbd>Ctrl</kbd> + <kbd>Space</kbd> أو باختيار **Show KryptonSky** من علبة النظام. يختفي الشريط أثناء العمل. راجع **Preferences** عند تعارض الاختصار.
 
-على Mac، اختر **Settings → Permissions → Microphone → Allow**. إذا رُفض الإذن، اسمح لـ Opensky من **Privacy & Security → Microphone** في macOS، ثم اخرج من التطبيق بالكامل وأعد تشغيله.
+على Mac، اختر **Settings → Permissions → Microphone → Allow**. إذا رُفض الإذن، اسمح لـ KryptonSky من **Privacy & Security → Microphone** في macOS، ثم اخرج من التطبيق بالكامل وأعد تشغيله.
 
 ### استخدام لغتك
 
@@ -75,7 +75,7 @@
 
 ## التسوّق بالصوت
 
-في العرض، وجد Opensky كاميرا Instax Mini 13 وردية في متجر JB Hi-Fi وفتح المراجعات وأضافها إلى السلة عند الطلب. استغرقت التجربة في Linux مع GPT-6.3 Astra ووضع **Fast** نحو 73 ثانية. اختُصرت فترات الانتظار وأُضيف تعليق صوتي وموسيقى.
+في العرض، وجد KryptonSky كاميرا Instax Mini 13 وردية في متجر JB Hi-Fi وفتح المراجعات وأضافها إلى السلة عند الطلب. استغرقت التجربة في Linux مع GPT-6.3 Astra ووضع **Fast** نحو 73 ثانية. اختُصرت فترات الانتظار وأُضيف تعليق صوتي وموسيقى.
 
 [![التسوّق بالصوت · 33 s](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
 
@@ -85,7 +85,7 @@
 
 [**3:40 · 2048 → LibreOffice → Excalidraw → خلفية جديدة لسطح المكتب**](https://saadkamal.github.io/opensky/#stargazing)
 
-### واجهات Opensky
+### واجهات KryptonSky
 
 | الأمر | Voice |
 | --- | --- |
@@ -97,9 +97,9 @@
 
 <a id="compare"></a>
 
-## مقارنة بين Opensky وOpenAI Skydive
+## مقارنة بين KryptonSky وOpenAI Skydive
 
-| | Opensky | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
+| | KryptonSky | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
 | --- | --- | --- |
 | التنزيل | [macOS · Windows · Linux](#download) | [ChatGPT · macOS 26+](https://learn.chatgpt.com/docs/features/skydive) |
 | اختيار الاتصال | [ChatGPT · Gemini Live · OpenRouter](#connections) · [Ollama · Whisper](#local) | OpenAI · ChatGPT |
@@ -109,9 +109,9 @@
 
 **هل يمكنني استخدام الصوت دون إنترنت؟** نعم. نزّل نموذجًا يفهم الصور ونسخة Whisper متعددة اللغات. شغّلهما على جهازك وعطّل ميزات السحابة في Ollama. [تشغيل النماذج محليًا](#local)
 
-**ماذا يمكنني أن أطلب من Opensky؟** «أشر إلى زر كتم الصوت.»
+**ماذا يمكنني أن أطلب من KryptonSky؟** «أشر إلى زر كتم الصوت.»
 
-[Opensky vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
+[KryptonSky vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
 
 <a id="connections"></a>
 
@@ -127,7 +127,7 @@
 
 `GEMINI_API_KEY` · `OPENROUTER_API_KEY` · `AI_GATEWAY_API_KEY` · `OPENAI_API_KEY`
 
-أدخل المفاتيح في **Settings → Connection** أو اضبط متغيّرات البيئة قبل التشغيل. يستخدم اتصالا OpenRouter المفتاح نفسه. تغيير المزوّد يوقف الاستماع التلقائي. مع [Ollama](https://ollama.com/download)، عطّل خدمات السحابة وشغّل `ollama pull qwen3-vl:2b-instruct`، ثم اختر **Ollama** والنموذج على `127.0.0.1:11434`. مع [MonstarX Studio](https://github.com/saadkamal/monstarx-studio) على Mac أو Windows، حمّل نموذج صور مثل Qwen4 وعطّل مشاركة الشبكة واترك API المحلي على `127.0.0.1:8080` واضغط **Refresh** في Opensky.
+أدخل المفاتيح في **Settings → Connection** أو اضبط متغيّرات البيئة قبل التشغيل. يستخدم اتصالا OpenRouter المفتاح نفسه. تغيير المزوّد يوقف الاستماع التلقائي. مع [Ollama](https://ollama.com/download)، عطّل خدمات السحابة وشغّل `ollama pull qwen3-vl:2b-instruct`، ثم اختر **Ollama** والنموذج على `127.0.0.1:11434`. مع [MonstarX Studio](https://github.com/saadkamal/monstarx-studio) على Mac أو Windows، حمّل نموذج صور مثل Qwen4 وعطّل مشاركة الشبكة واترك API المحلي على `127.0.0.1:8080` واضغط **Refresh** في KryptonSky.
 
 <a id="local"></a>
 
@@ -173,13 +173,13 @@ npm run opensky -- minicpm --memory-saver
 | Qwen3-VL 4B · Ollama | 2.33 s | 7/7 |
 | Qwen3-VL 8B · Ollama | 4.94 s | 7/7 |
 
-[Opensky](https://saadkamal.github.io/opensky/inside-opensky/) · [Gemini Live](../latency.md) · [Whisper](../benchmarks/whisper.md) · [CSV / JSON](../benchmarks/)
+[KryptonSky](https://saadkamal.github.io/opensky/inside-opensky/) · [Gemini Live](../latency.md) · [Whisper](../benchmarks/whisper.md) · [CSV / JSON](../benchmarks/)
 
 <a id="costs"></a>
 
 ## التكاليف
 
-Opensky مجاني. لا رسوم API للأوامر والنماذج المحلية. يستخدم ChatGPT حصّة Codex. التقديرات بالدولار الأمريكي لـ 30 أمرًا من ست ثوانٍ في الساعة، مع إجراء ومتابعة لكل أمر وجلسة جديدة كل ثلاثة أوامر. صفّا Gemini Live يحسبان العدد نفسه من الأوامر مع مدّتي مشاركة مختلفتين.
+KryptonSky مجاني. لا رسوم API للأوامر والنماذج المحلية. يستخدم ChatGPT حصّة Codex. التقديرات بالدولار الأمريكي لـ 30 أمرًا من ست ثوانٍ في الساعة، مع إجراء ومتابعة لكل أمر وجلسة جديدة كل ثلاثة أوامر. صفّا Gemini Live يحسبان العدد نفسه من الأوامر مع مدّتي مشاركة مختلفتين.
 
 | الاتصال | 1 h | 5 h | 8 h |
 | --- | --- | --- | --- |
@@ -205,7 +205,7 @@ Opensky مجاني. لا رسوم API للأوامر والنماذج المحل
 استخدم Node.js 24 وnpm. على Linux ثبّت [أدوات سطح المكتب](../linux.md) أولًا.
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
+git clone https://github.com/Kryptoniannn/kryptonsky.git
 cd opensky
 npm ci
 npm start
@@ -215,6 +215,6 @@ npm start
 
 ## المساهمة والترخيص
 
-[CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/commands.js`](../../app/commands.js) · [`app/main.js`](../../app/main.js) · [GitHub Issues](https://github.com/saadkamal/opensky/issues/new?template=bug.yml) · [MIT](../../LICENSE) · [Demo](../../demo/README.md#credits)
+[CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/commands.js`](../../app/commands.js) · [`app/main.js`](../../app/main.js) · [GitHub Issues](https://github.com/Kryptoniannn/kryptonsky/issues/new?template=bug.yml) · [MIT](../../LICENSE) · [Demo](../../demo/README.md#credits)
 
-Opensky مشروع مستقل بترخيص MIT. يمكنك استخدامه وتعديله وإنشاء نسخة متفرعة منه. لا يتطلّب حساب Opensky أو خادمًا خاصًا. للنماذج والخدمات الخارجية شروطها. حقوق النشر 2026 لسعد كمال والمساهمين في Opensky.
+KryptonSky مشروع مستقل بترخيص MIT. يمكنك استخدامه وتعديله وإنشاء نسخة متفرعة منه. لا يتطلّب حساب KryptonSky أو خادمًا خاصًا. للنماذج والخدمات الخارجية شروطها. حقوق النشر 2026 لسعد كمال والمساهمين في KryptonSky.

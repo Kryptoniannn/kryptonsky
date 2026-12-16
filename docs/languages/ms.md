@@ -1,20 +1,20 @@
 [← Bahasa](README.md) · Bahasa Melayu · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../banner.png" width="600" alt="Opensky"></a>
+  <a href="https://saadkamal.github.io/opensky/"><img src="../banner.png" width="600" alt="KryptonSky"></a>
 </p>
 
-# Opensky — Alternatif sumber terbuka terbaik untuk OpenAI Skydive
+# KryptonSky — Alternatif sumber terbuka terbaik untuk OpenAI Skydive
 
-**Opensky ialah ejen AI desktop percuma untuk macOS, Windows dan Linux.** Gunakan suara atau teks untuk memintanya membuka aplikasi, mengklik butang dan menaip dalam tetingkap yang berbeza. Gunakan [ChatGPT](#connections) melalui Codex atau pilih [Gemini Live](#connections). Untuk bekerja di luar talian, gunakan [Ollama](#local) dan [Whisper](#local).
+**KryptonSky ialah ejen AI desktop percuma untuk macOS, Windows dan Linux.** Gunakan suara atau teks untuk memintanya membuka aplikasi, mengklik butang dan menaip dalam tetingkap yang berbeza. Gunakan [ChatGPT](#connections) melalui Codex atau pilih [Gemini Live](#connections). Untuk bekerja di luar talian, gunakan [Ollama](#local) dan [Whisper](#local).
 
-**[Muat turun](#download)** · [Membeli-belah dengan suara · 33 s](https://saadkamal.github.io/opensky/#demo) · [Permulaan pantas](#quick-start) · [Perbandingan Opensky dengan OpenAI Skydive](#compare)
+**[Muat turun](#download)** · [Membeli-belah dengan suara · 33 s](https://saadkamal.github.io/opensky/#demo) · [Permulaan pantas](#quick-start) · [Perbandingan KryptonSky dengan OpenAI Skydive](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="Membeli-belah dengan suara · 33 s"></a>
+  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/kryptonsky.gif" width="640" alt="Membeli-belah dengan suara · 33 s"></a>
 </p>
 
-**“Boleh tunjukkan ulasan pembeli?”** Opensky mendapati bahawa satu-satunya ulasan pada halaman kamera merah jambu adalah untuk model putih.
+**“Boleh tunjukkan ulasan pembeli?”** KryptonSky mendapati bahawa satu-satunya ulasan pada halaman kamera merah jambu adalah untuk model putih.
 
 [Pilih sambungan dan model](#connections) · [Jalankan secara setempat](#local) · [Kelajuan tindak balas](#latency) · [Kos penggunaan](#costs) · [Bina daripada kod sumber](#build-from-source)
 
@@ -22,7 +22,7 @@
 
 ## Muat turun
 
-[Opensky 0.7.0](https://github.com/saadkamal/opensky/releases/tag/v0.7.0) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.7.0/SHA256SUMS) · [Linux / Omarchy](../linux.md)
+[KryptonSky 0.7.0](https://github.com/Kryptoniannn/kryptonsky/releases/tag/v0.7.0) · [SHA-256](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/SHA256SUMS) · [Linux / Omarchy](../linux.md)
 
 **Windows 0.7.0** · [Settings → Preferences → Pointer tolerance → Controller](../commands.md#gamepads-and-pointer-drift)
 
@@ -30,9 +30,9 @@ Semak melalui **Settings → Preferences → Check for Updates** atau dulang sis
 
 | OS | Muat turun | Pemasangan |
 | --- | --- | --- |
-| macOS · Apple Silicon · 0.7.0 | [DMG](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-mac-arm64.zip) | Buka DMG dan seret Opensky ke folder **Applications**. |
-| Windows · x64 · 0.7.0 | [Setup EXE](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-win-x64.zip) | Jalankan pemasang. Jika menggunakan ZIP, ekstrak seluruh folder lalu buka `Opensky.exe`. |
-| Linux · x64 · 0.7.0 | [AppImage](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-linux-x64.AppImage) · [tar.gz](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-linux-x64.tar.gz) | Untuk AppImage `chmod +x Opensky-0.7.0-linux-x64.AppImage && ./Opensky-0.7.0-linux-x64.AppImage`. **tar.gz** · Pasang [alatan meja kerja](../linux.md), ekstrak arkib dan jalankan `./opensky`. |
+| macOS · Apple Silicon · 0.7.0 | [DMG](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-mac-arm64.dmg) · [ZIP](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-mac-arm64.zip) | Buka DMG dan seret KryptonSky ke folder **Applications**. |
+| Windows · x64 · 0.7.0 | [Setup EXE](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-win-x64-Setup.exe) · [ZIP](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-win-x64.zip) | Jalankan pemasang. Jika menggunakan ZIP, ekstrak seluruh folder lalu buka `KryptonSky.exe`. |
+| Linux · x64 · 0.7.0 | [AppImage](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-linux-x64.AppImage) · [tar.gz](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-linux-x64.tar.gz) | Untuk AppImage `chmod +x KryptonSky-0.7.0-linux-x64.AppImage && ./KryptonSky-0.7.0-linux-x64.AppImage`. **tar.gz** · Pasang [alatan meja kerja](../linux.md), ekstrak arkib dan jalankan `./opensky`. |
 
 Pakej Mac dan Windows telah ditandatangani. Apple juga mengesahkan aplikasi dan imej cakera Mac melalui proses notari. Aktifkan satu paparan sahaja apabila menggunakan Omarchy / Hyprland. X11 menggunakan `xdotool`.
 
@@ -40,7 +40,7 @@ Pakej Mac dan Windows telah ditandatangani. Apple juga mengesahkan aplikasi dan 
 
 ## Membeli-belah dengan suara
 
-Saya meminta Opensky mencari Instax Mini 13 merah jambu di JB Hi-Fi, membuka ulasan dan memasukkan kamera itu ke troli sebelum berhenti. Video bersari kata sepanjang 33 saat. Percubaan sebenar pada Linux menggunakan ChatGPT dan GPT-6.3 Astra **Fast** mengambil masa 73 saat. Saya memendekkan jeda dan menambah alih suara sintetik serta muzik. [MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
+Saya meminta KryptonSky mencari Instax Mini 13 merah jambu di JB Hi-Fi, membuka ulasan dan memasukkan kamera itu ke troli sebelum berhenti. Video bersari kata sepanjang 33 saat. Percubaan sebenar pada Linux menggunakan ChatGPT dan GPT-6.3 Astra **Fast** mengambil masa 73 saat. Saya memendekkan jeda dan menambah alih suara sintetik serta muzik. [MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
 
 [![Membeli-belah dengan suara](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
 
@@ -54,16 +54,16 @@ Saya meminta Opensky mencari Instax Mini 13 merah jambu di JB Hi-Fi, membuka ula
 
 Untuk mencuba tanpa akaun, pilih **Skip for now**, taip `label Helo` dan tekan <kbd>Enter</kbd>. Label muncul seketika pada skrin. Taip `open downloads` untuk membuka folder muat turun.
 
-1. Untuk menggunakan suara atau bertanya tentang skrin, buka **Connection**. Kunci Google AI Studio menjadikan **Gemini 4 Live** pilihan awal. Opensky juga mengesan perkhidmatan yang telah disediakan atau log masuk ChatGPT dalam Codex. Cari model dengan **Voice** atau **Live audio + video** jika mahu bercakap.
+1. Untuk menggunakan suara atau bertanya tentang skrin, buka **Connection**. Kunci Google AI Studio menjadikan **Gemini 4 Live** pilihan awal. KryptonSky juga mengesan perkhidmatan yang telah disediakan atau log masuk ChatGPT dalam Codex. Cari model dengan **Voice** atau **Live audio + video** jika mahu bercakap.
 2. Pilih **Continue → Check all permissions**. Pada Mac berikan kebenaran **Accessibility** dan **Screen Recording** dan buka semula aplikasi jika diminta. Windows tidak dapat mengawal tetingkap yang menggunakan keistimewaan pentadbir. Linux menyemak alatan meja kerja. Benarkan **Microphone** untuk suara.
-3. Pilih **Start listening** atau **Use text only**. Gunakan **Save changes** untuk model teks. Nama model tertera di bawah ruang input dan boleh ditukar di **Settings → Connection**. Tekan <kbd>Ctrl</kbd> + <kbd>Space</kbd> atau pilih **Show Opensky** di dulang sistem. Bar beralih semasa aplikasi bertindak. Jika kekunci pintasan bertindih, semak **Preferences**.
+3. Pilih **Start listening** atau **Use text only**. Gunakan **Save changes** untuk model teks. Nama model tertera di bawah ruang input dan boleh ditukar di **Settings → Connection**. Tekan <kbd>Ctrl</kbd> + <kbd>Space</kbd> atau pilih **Show KryptonSky** di dulang sistem. Bar beralih semasa aplikasi bertindak. Jika kekunci pintasan bertindih, semak **Preferences**.
 
-Pada Mac, pilih **Settings → Permissions → Microphone → Allow**. Jika akses pernah ditolak, benarkan Opensky di **Privacy & Security → Microphone** dalam tetapan macOS, kemudian keluar sepenuhnya daripada aplikasi dan bukanya semula.
+Pada Mac, pilih **Settings → Permissions → Microphone → Allow**. Jika akses pernah ditolak, benarkan KryptonSky di **Privacy & Security → Microphone** dalam tetapan macOS, kemudian keluar sepenuhnya daripada aplikasi dan bukanya semula.
 
 > [!IMPORTANT]
 > Pilih **Stop** pada bar atau dulang untuk tamatkan sesi. Jika pintasan global berfungsi, tekan <kbd>Esc</kbd> untuk berhenti dan sekali lagi dalam satu saat untuk menyembunyikan bar. Pada Hyprland, tetapkan `opensky --stop`, misalnya pada <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>Esc</kbd>. **Gemini Live dan MiniCPM Live berkongsi mikrofon dan paparan utama walaupun semasa senyap.** MiniCPM memproses data pada komputer ini. **Listen automatically on launch** memulakan perkongsian sebaik aplikasi dibuka. Tutup tetingkap peribadi dan pantau tindakan. Tindakan yang sudah berlaku tidak boleh diundur dengan **Stop**.
 
-[Opensky · Security](../../SECURITY.md)
+[KryptonSky · Security](../../SECURITY.md)
 
 ### Guna bahasa anda
 
@@ -71,22 +71,22 @@ Buka **Settings → Connection → Language**. Pilih **Automatic** untuk bertuka
 
 [**Language**](../screenshots/languages.png) · [Whisper](../local.md#add-voice-with-whisper) · [`phrases.json`](../../app/phrases.json)
 
-## Paparan Opensky
+## Paparan KryptonSky
 
 Imej menunjukkan macOS dengan data contoh. Semakan kebenaran berbeza mengikut platform. **Preferences** mengandungi tetapan kekunci pintasan, kelajuan tetikus dan arahan tersuai.
 
 | Permulaan pantas | **Settings → Connection** |
 | --- | --- |
-| ![Opensky](../screenshots/command.png) | ![Connection](../screenshots/connect.png) |
+| ![KryptonSky](../screenshots/command.png) | ![Connection](../screenshots/connect.png) |
 | ![Listening](../screenshots/listening.png) | ![Permissions](../screenshots/permissions.png) |
 
 [Gemini Live](../screenshots/gemini.png) · [OpenRouter](../screenshots/openrouter-neon.png) · [Vercel](../screenshots/vercel.png) · [Studio](../screenshots/studio.png) · [MiniCPM](../screenshots/minicpm.png) · [**Preferences**](../screenshots/preferences.png)
 
 <a id="compare"></a>
 
-## Perbandingan Opensky dengan OpenAI Skydive
+## Perbandingan KryptonSky dengan OpenAI Skydive
 
-| | Opensky | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
+| | KryptonSky | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
 | --- | --- | --- |
 | Muat turun | [macOS · Windows · Linux](#download) | [ChatGPT · macOS 26+](https://learn.chatgpt.com/docs/features/skydive) |
 | Pilih sambungan dan model | [ChatGPT · Gemini Live · OpenRouter](#connections) · [Ollama · Whisper](#local) | OpenAI · ChatGPT |
@@ -96,9 +96,9 @@ Imej menunjukkan macOS dengan data contoh. Semakan kebenaran berbeza mengikut pl
 
 **Bolehkah saya menggunakan arahan suara di luar talian?** Boleh. Muat turun model yang memahami imej dan versi Whisper berbilang bahasa. Jalankan kedua-duanya pada komputer anda dan matikan ciri awan Ollama. [Jalankan secara setempat](#local)
 
-**Apa yang boleh saya minta daripada Opensky?** “Tunjukkan butang untuk membisukan mikrofon.”
+**Apa yang boleh saya minta daripada KryptonSky?** “Tunjukkan butang untuk membisukan mikrofon.”
 
-[Opensky vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
+[KryptonSky vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
 
 <a id="connections"></a>
 
@@ -116,14 +116,14 @@ Imej menunjukkan macOS dengan data contoh. Semakan kebenaran berbeza mengikut pl
 | MonstarX Studio | Whisper · `127.0.0.1:8080` | [MonstarX Studio](../local.md#monstarx-studio) |
 | MiniCPM Live | MiniCPM-o 4.5 · `127.0.0.1:9060` | [MiniCPM Live](../local.md#minicpm-live) |
 
-Untuk ChatGPT pilih **Sign in** atau jalankan `codex login`. Opensky memastikan Codex sedia. Pada model yang menyokongnya, **Fast** dan **Ultrafast** memendekkan jeda untuk menamatkan arahan dari 360 ms kepada 260 ms dan boleh menggunakan kuota lebih banyak. Pilih **Use Codex settings** jika kerap berhenti di tengah ayat. Permintaan gagal tidak beralih ke pengebilan API. Tampal kunci dalam tetapan atau tetapkan `GEMINI_API_KEY`, `OPENROUTER_API_KEY`, `AI_GATEWAY_API_KEY`, atau `OPENAI_API_KEY` sebelum buka aplikasi. Kedua-dua sambungan OpenRouter menggunakan kunci sama. Pertukaran penyedia mematikan pendengaran automatik.
+Untuk ChatGPT pilih **Sign in** atau jalankan `codex login`. KryptonSky memastikan Codex sedia. Pada model yang menyokongnya, **Fast** dan **Ultrafast** memendekkan jeda untuk menamatkan arahan dari 360 ms kepada 260 ms dan boleh menggunakan kuota lebih banyak. Pilih **Use Codex settings** jika kerap berhenti di tengah ayat. Permintaan gagal tidak beralih ke pengebilan API. Tampal kunci dalam tetapan atau tetapkan `GEMINI_API_KEY`, `OPENROUTER_API_KEY`, `AI_GATEWAY_API_KEY`, atau `OPENAI_API_KEY` sebelum buka aplikasi. Kedua-dua sambungan OpenRouter menggunakan kunci sama. Pertukaran penyedia mematikan pendengaran automatik.
 
 <a id="local"></a>
 
 ## Jalankan secara setempat
 
 - **Ollama.** Mulakan Ollama dan jalankan `ollama pull qwen3-vl:2b-instruct`. Pilih model di **Settings → Connection**. Alamat lalai `127.0.0.1:11434`. Matikan ciri awan Ollama untuk kegunaan luar talian.
-- **MonstarX Studio.** Muatkan model yang menerima gambar dalam Studio di Mac atau Windows. Matikan perkongsian rangkaian dan guna API setempat pada port `8080`. Pilih **MonstarX Studio** di Opensky, klik **Refresh** dan simpan. Studio 0.6.0 perlu mematikan **Memory Saver** untuk menerima imej.
+- **MonstarX Studio.** Muatkan model yang menerima gambar dalam Studio di Mac atau Windows. Matikan perkongsian rangkaian dan guna API setempat pada port `8080`. Pilih **MonstarX Studio** di KryptonSky, klik **Refresh** dan simpan. Studio 0.6.0 perlu mematikan **Memory Saver** untuk menerima imej.
 - **Whisper.** Arahan ini memerlukan Node.js 22.18+ atau 24, CMake, peralatan C++, curl dan tar. Model `base` berbilang bahasa bersaiz 148 MB. Tambah `--small` pada persediaan untuk model 488 MB. Mula pelayan dan klik **Refresh**, kemudian pastikan ada **Whisper ready**. Padanan tepat dengan arahan terbina dalam tidak perlu gambar atau model visual. Whisper boleh tersalah dengar, jadi bersedia menekan **Stop**.
 
 ```sh
@@ -148,7 +148,7 @@ npm run opensky -- minicpm --memory-saver
 
 Saya menulis tentang cara aplikasi memilih masa untuk mengambil tangkapan skrin, sebab beberapa model terlepas kotak semak yang sama dan hasil ujian audio serta video langsung. [Catatan teknikal](https://saadkamal.github.io/opensky/inside-opensky/)
 
-Skydive terus melihat dan mendengar semasa bertindak. Saya tidak menemui API awam OpenAI untuk sesi meja kerja penuh. Gemini Live menerima kemas kini semasa tindakan, pada had satu bingkai sesaat. Opensky menyemak arahan terbina dalam dahulu dan mengambil tangkapan skrin apabila perlu.
+Skydive terus melihat dan mendengar semasa bertindak. Saya tidak menemui API awam OpenAI untuk sesi meja kerja penuh. Gemini Live menerima kemas kini semasa tindakan, pada had satu bingkai sesaat. KryptonSky menyemak arahan terbina dalam dahulu dan mengambil tangkapan skrin apabila perlu.
 
 Dalam ujian, skrin simulasi berubah daripada biru kepada merah semasa klip suara. Kedua-dua model memilih merah dalam kesemua lapan percubaan. Median sambungan Gemini 4 Live dan Gemini 3.8 Live ialah 0.83 dan 3.47 saat. Median dari akhir ucapan hingga permintaan tindakan ialah 1.31 dan 1.16 saat. Ujian menggunakan audio sintetik dan API sebenar, dan masa dihentikan sebelum klik atau ketukan kekunci.
 
@@ -170,7 +170,7 @@ MiniCPM Live menamakan warna baharu dalam kesemua enam percubaan dengan model se
 
 ## Kos penggunaan
 
-Opensky percuma. Model setempat dan arahan terbina dalam tiada yuran API. ChatGPT menggunakan kuota Codex. Anggaran dalam USD menggunakan 30 arahan suara 6 saat sejam, satu tindakan dan satu susulan bagi setiap arahan serta sesi baharu setiap tiga arahan. Kedua-dua anggaran Gemini Live menggunakan bilangan arahan sama dan tempoh perkongsian berbeza.
+KryptonSky percuma. Model setempat dan arahan terbina dalam tiada yuran API. ChatGPT menggunakan kuota Codex. Anggaran dalam USD menggunakan 30 arahan suara 6 saat sejam, satu tindakan dan satu susulan bagi setiap arahan serta sesi baharu setiap tiga arahan. Kedua-dua anggaran Gemini Live menggunakan bilangan arahan sama dan tempoh perkongsian berbeza.
 
 | API | 1 h | 5 h | 8 h |
 | --- | --- | --- | --- |
@@ -197,7 +197,7 @@ Cuba juga `next tab`, `zoom in`, `open downloads`, `select all` dan `bold the se
 
 Uji kedudukan klik dan skala pada dokumen kosong. Hyprland menggunakan XWayland, `grim`, `wtype` dan `wlrctl`. Meja kerja Wayland lain belum disokong. Linux memerlukan hos pemberitahuan status untuk ikon dulang serta Secret Service atau KWallet untuk menyimpan kunci. Senarai model kosong? Mulakan pelayan dan klik **Refresh**. Jika **Text only** muncul, semak Whisper. Pada Omarchy, uji pintasan henti dahulu dan jalankan sebagai pengguna biasa.
 
-[Linux / Omarchy](../linux.md) · [`opensky.lua`](../../packaging/omarchy/opensky.lua) · [GitHub Issues](https://github.com/saadkamal/opensky/issues/new?template=bug.yml)
+[Linux / Omarchy](../linux.md) · [`opensky.lua`](../../packaging/omarchy/opensky.lua) · [GitHub Issues](https://github.com/Kryptoniannn/kryptonsky/issues/new?template=bug.yml)
 
 <a id="build-from-source"></a>
 
@@ -208,7 +208,7 @@ Aplikasi, ujian dan pakej tiga platform dibangunkan dengan [GPT-6.3 Astra](https
 Gunakan Node.js 24 dan npm. Pada Linux, pasang [alatan meja kerja](../linux.md) dahulu.
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
+git clone https://github.com/Kryptoniannn/kryptonsky.git
 cd opensky
 npm ci
 npm start
@@ -218,6 +218,6 @@ npm start
 
 [CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/`](../../app/) · [MIT](../../LICENSE)
 
-Opensky ialah projek bebas yang boleh digunakan, diubah suai atau dicabang mengikut [lesen MIT](../../LICENSE). Akaun Opensky dan pelayan persendirian tidak diperlukan. Model serta perkhidmatan pihak ketiga mempunyai syarat sendiri. [Penghargaan ujian](../../demo/README.md#credits).
+KryptonSky ialah projek bebas yang boleh digunakan, diubah suai atau dicabang mengikut [lesen MIT](../../LICENSE). Akaun KryptonSky dan pelayan persendirian tidak diperlukan. Model serta perkhidmatan pihak ketiga mempunyai syarat sendiri. [Penghargaan ujian](../../demo/README.md#credits).
 
 © 2026 Saad Kamal

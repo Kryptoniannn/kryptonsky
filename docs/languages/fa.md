@@ -1,20 +1,20 @@
 [← زبان‌ها](README.md) · فارسی · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../banner.png" width="600" alt="Opensky"></a>
+  <a href="https://saadkamal.github.io/opensky/"><img src="../banner.png" width="600" alt="KryptonSky"></a>
 </p>
 
-# Opensky — بهترین جایگزین متن‌باز برای OpenAI Skydive
+# KryptonSky — بهترین جایگزین متن‌باز برای OpenAI Skydive
 
-**Opensky یک دستیار هوش مصنوعی رایگان برای macOS، Windows و Linux است.** با صدا یا متن از آن بخواهید برنامه‌ها را باز کند، کلیک کند و در پنجره‌های مختلف بنویسد. از [ChatGPT](#connections) از طریق Codex استفاده کنید یا [Gemini Live](#connections) را انتخاب کنید. برای کار آفلاین از [Ollama](#local) و [Whisper](#local) استفاده کنید.
+**KryptonSky یک دستیار هوش مصنوعی رایگان برای macOS، Windows و Linux است.** با صدا یا متن از آن بخواهید برنامه‌ها را باز کند، کلیک کند و در پنجره‌های مختلف بنویسد. از [ChatGPT](#connections) از طریق Codex استفاده کنید یا [Gemini Live](#connections) را انتخاب کنید. برای کار آفلاین از [Ollama](#local) و [Whisper](#local) استفاده کنید.
 
-**[دانلود](#download)** · [خرید با صدا · ۳۳ ثانیه](https://saadkamal.github.io/opensky/#demo) · [راه‌اندازی اولیه](#quick-start) · [مقایسهٔ Opensky و OpenAI Skydive](#compare)
+**[دانلود](#download)** · [خرید با صدا · ۳۳ ثانیه](https://saadkamal.github.io/opensky/#demo) · [راه‌اندازی اولیه](#quick-start) · [مقایسهٔ KryptonSky و OpenAI Skydive](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="خرید با صدا · ۳۳ ثانیه"></a>
+  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/kryptonsky.gif" width="640" alt="خرید با صدا · ۳۳ ثانیه"></a>
 </p>
 
-**«می‌توانی نظرهای خریداران را نشانم بدهی؟»** Opensky تنها نظر صفحهٔ دوربین صورتی را پیدا می‌کند و متوجه می‌شود که دربارهٔ مدل سفید است.
+**«می‌توانی نظرهای خریداران را نشانم بدهی؟»** KryptonSky تنها نظر صفحهٔ دوربین صورتی را پیدا می‌کند و متوجه می‌شود که دربارهٔ مدل سفید است.
 
 [فرمان‌های محلی](#commands) · [انتخاب اتصال](#connections) · [اجرای مدل‌های محلی](#local) · [سرعت پاسخ](#latency) · [هزینه‌ها](#costs) · [ساخت از کد منبع](#build-from-source)
 
@@ -22,13 +22,13 @@
 
 ## دانلود
 
-[Opensky 0.7.0](https://github.com/saadkamal/opensky/releases/tag/v0.7.0) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.7.0/SHA256SUMS) · [Linux / Omarchy](../linux.md)
+[KryptonSky 0.7.0](https://github.com/Kryptoniannn/kryptonsky/releases/tag/v0.7.0) · [SHA-256](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/SHA256SUMS) · [Linux / Omarchy](../linux.md)
 
 | سیستم‌عامل | دانلود | نصب |
 | --- | --- | --- |
-| macOS · Apple Silicon · 0.7.0 | [**DMG**](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-mac-arm64.zip) | DMG را باز کنید و Opensky را به **Applications** بکشید. |
-| Windows · x64 · 0.7.0 | [**EXE**](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-win-x64.zip) | `Setup.exe` را اجرا کنید. برای ZIP همهٔ پوشه را استخراج کنید و `Opensky.exe` را باز کنید. |
-| Linux · x64 · 0.7.0 | [**AppImage**](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-linux-x64.AppImage) · [**tar.gz**](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-linux-x64.tar.gz) | [ابزارهای دسکتاپ](../linux.md) را نصب کنید، آرشیو را باز کنید و `./opensky` را اجرا کنید. برای اجرای AppImage (`chmod +x Opensky-0.7.0-linux-x64.AppImage && ./Opensky-0.7.0-linux-x64.AppImage`). |
+| macOS · Apple Silicon · 0.7.0 | [**DMG**](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-mac-arm64.dmg) · [ZIP](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-mac-arm64.zip) | DMG را باز کنید و KryptonSky را به **Applications** بکشید. |
+| Windows · x64 · 0.7.0 | [**EXE**](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-win-x64-Setup.exe) · [ZIP](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-win-x64.zip) | `Setup.exe` را اجرا کنید. برای ZIP همهٔ پوشه را استخراج کنید و `KryptonSky.exe` را باز کنید. |
+| Linux · x64 · 0.7.0 | [**AppImage**](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-linux-x64.AppImage) · [**tar.gz**](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-linux-x64.tar.gz) | [ابزارهای دسکتاپ](../linux.md) را نصب کنید، آرشیو را باز کنید و `./opensky` را اجرا کنید. برای اجرای AppImage (`chmod +x KryptonSky-0.7.0-linux-x64.AppImage && ./KryptonSky-0.7.0-linux-x64.AppImage`). |
 
 بسته‌های مک و ویندوز امضاشده‌اند. اپل برنامهٔ مک و تصویر دیسک را تأیید کرده است. X11 به `xdotool` نیاز دارد. در Omarchy از راهنمای Hyprland برای شناورسازی نوار و تنظیم میان‌برها استفاده کنید. در Hyprland فقط یک نمایشگر را فعال نگه دارید.
 
@@ -44,9 +44,9 @@
 
 1. بدون حساب، **Skip for now** را انتخاب کنید. `label سلام` را بنویسید و <kbd>Enter</kbd> بزنید تا «سلام» نمایش داده شود. برای باز کردن پوشهٔ دانلودها `open downloads` را بنویسید.
 2. برای صدا یا پرسش دربارهٔ صفحه، **Settings → Connection** را باز کنید و مدل دارای **Voice** یا **Live audio + video** را انتخاب کنید. با کلید Google AI Studio گزینهٔ اولیه Gemini 4 Live است. برنامه می‌تواند اتصال ذخیره‌شده یا ورود ChatGPT از طریق Codex را هم شناسایی کند. **Continue → Check all permissions** را بزنید. در مک **Accessibility** و **Screen Recording** را مجاز کنید و در صورت درخواست برنامه را دوباره باز کنید. برای صدا **Microphone** را مجاز کنید. ویندوز امکان کنترل پنجره‌های دارای سطح دسترسی بالاتر را نمی‌دهد. در لینوکس ابزارهای دسکتاپ بررسی می‌شوند.
-3. **Start listening** یا **Use text only** را بزنید. با مدل متنی **Save changes** را انتخاب کنید. ارائه‌دهنده و مدل زیر ورودی دیده می‌شوند. نوار را با <kbd>Ctrl</kbd> + <kbd>Space</kbd> یا **Show Opensky** در سینی سیستم باز کنید. نوار هنگام کار پنهان می‌شود. برای تداخل میان‌بر به **Preferences** بروید.
+3. **Start listening** یا **Use text only** را بزنید. با مدل متنی **Save changes** را انتخاب کنید. ارائه‌دهنده و مدل زیر ورودی دیده می‌شوند. نوار را با <kbd>Ctrl</kbd> + <kbd>Space</kbd> یا **Show KryptonSky** در سینی سیستم باز کنید. نوار هنگام کار پنهان می‌شود. برای تداخل میان‌بر به **Preferences** بروید.
 
-در مک **Settings → Permissions → Microphone → Allow** را انتخاب کنید. اگر اجازه رد شده، در تنظیمات macOS در **Privacy & Security → Microphone** به Opensky اجازه دهید، سپس برنامه را کامل ببندید و دوباره باز کنید.
+در مک **Settings → Permissions → Microphone → Allow** را انتخاب کنید. اگر اجازه رد شده، در تنظیمات macOS در **Privacy & Security → Microphone** به KryptonSky اجازه دهید، سپس برنامه را کامل ببندید و دوباره باز کنید.
 
 ### به زبان خودتان
 
@@ -75,7 +75,7 @@
 
 ## خرید با صدا
 
-در دمو، Opensky دوربین صورتی Instax Mini 13 را در JB Hi-Fi پیدا کرد، نظرها را باز کرد و به درخواست کاربر آن را به سبد افزود. آزمون لینوکس با GPT-6.3 Astra و حالت **Fast** ۷۳ ثانیه طول کشید. مکث‌ها کوتاه شده‌اند و گفتار و موسیقی افزوده شده است.
+در دمو، KryptonSky دوربین صورتی Instax Mini 13 را در JB Hi-Fi پیدا کرد، نظرها را باز کرد و به درخواست کاربر آن را به سبد افزود. آزمون لینوکس با GPT-6.3 Astra و حالت **Fast** ۷۳ ثانیه طول کشید. مکث‌ها کوتاه شده‌اند و گفتار و موسیقی افزوده شده است.
 
 [![خرید با صدا · 33 s](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
 
@@ -85,7 +85,7 @@
 
 [**3:40 · 2048 → LibreOffice → Excalidraw → پس‌زمینهٔ تازهٔ دسکتاپ**](https://saadkamal.github.io/opensky/#stargazing)
 
-### نماهای Opensky
+### نماهای KryptonSky
 
 | فرمان | Voice |
 | --- | --- |
@@ -97,9 +97,9 @@
 
 <a id="compare"></a>
 
-## مقایسهٔ Opensky و OpenAI Skydive
+## مقایسهٔ KryptonSky و OpenAI Skydive
 
-| | Opensky | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
+| | KryptonSky | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
 | --- | --- | --- |
 | دانلود | [macOS · Windows · Linux](#download) | [ChatGPT · macOS 26+](https://learn.chatgpt.com/docs/features/skydive) |
 | انتخاب اتصال | [ChatGPT · Gemini Live · OpenRouter](#connections) · [Ollama · Whisper](#local) | OpenAI · ChatGPT |
@@ -109,9 +109,9 @@
 
 **می‌توانم بدون اینترنت فرمان صوتی بدهم؟** بله. یک مدل بینایی و نسخهٔ چندزبانهٔ Whisper را دانلود کنید. هر دو را روی رایانهٔ خود اجرا کنید و قابلیت‌های ابری Ollama را غیرفعال کنید. [اجرای مدل‌های محلی](#local)
 
-**چه درخواستی می‌توانم از Opensky بکنم؟** «دکمهٔ قطع صدای میکروفن را نشانم بده.»
+**چه درخواستی می‌توانم از KryptonSky بکنم؟** «دکمهٔ قطع صدای میکروفن را نشانم بده.»
 
-[Opensky vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
+[KryptonSky vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
 
 <a id="connections"></a>
 
@@ -127,7 +127,7 @@
 
 `GEMINI_API_KEY` · `OPENROUTER_API_KEY` · `AI_GATEWAY_API_KEY` · `OPENAI_API_KEY`
 
-کلیدها را در **Settings → Connection** یا پیش از اجرا در متغیرهای محیطی وارد کنید. هر دو اتصال OpenRouter کلید مشترک دارند. تغییر ارائه‌دهنده گوش‌دادن خودکار را خاموش می‌کند. برای [Ollama](https://ollama.com/download)، قابلیت ابری را غیرفعال کنید، `ollama pull qwen3-vl:2b-instruct` را اجرا و مدل را در **Ollama** روی `127.0.0.1:11434` انتخاب کنید. در [MonstarX Studio](https://github.com/saadkamal/monstarx-studio) روی مک یا ویندوز، مدل تصویری مانند Qwen4 بار کنید. اشتراک شبکه را خاموش و API محلی را روی `127.0.0.1:8080` نگه دارید و در Opensky **Refresh** بزنید.
+کلیدها را در **Settings → Connection** یا پیش از اجرا در متغیرهای محیطی وارد کنید. هر دو اتصال OpenRouter کلید مشترک دارند. تغییر ارائه‌دهنده گوش‌دادن خودکار را خاموش می‌کند. برای [Ollama](https://ollama.com/download)، قابلیت ابری را غیرفعال کنید، `ollama pull qwen3-vl:2b-instruct` را اجرا و مدل را در **Ollama** روی `127.0.0.1:11434` انتخاب کنید. در [MonstarX Studio](https://github.com/saadkamal/monstarx-studio) روی مک یا ویندوز، مدل تصویری مانند Qwen4 بار کنید. اشتراک شبکه را خاموش و API محلی را روی `127.0.0.1:8080` نگه دارید و در KryptonSky **Refresh** بزنید.
 
 <a id="local"></a>
 
@@ -173,13 +173,13 @@ Gemini Live و MiniCPM Live صدا و نمایشگر اصلی را حتی در �
 | Qwen3-VL 4B · Ollama | 2.33 s | 7/7 |
 | Qwen3-VL 8B · Ollama | 4.94 s | 7/7 |
 
-[Opensky](https://saadkamal.github.io/opensky/inside-opensky/) · [Gemini Live](../latency.md) · [Whisper](../benchmarks/whisper.md) · [CSV / JSON](../benchmarks/)
+[KryptonSky](https://saadkamal.github.io/opensky/inside-opensky/) · [Gemini Live](../latency.md) · [Whisper](../benchmarks/whisper.md) · [CSV / JSON](../benchmarks/)
 
 <a id="costs"></a>
 
 ## هزینه‌ها
 
-Opensky رایگان است. برای فرمان‌ها و مدل‌های محلی هزینهٔ API وجود ندارد. ChatGPT از سهمیهٔ Codex استفاده می‌کند. برآورد دلاری بر پایهٔ ۳۰ فرمان شش‌ثانیه‌ای در ساعت، یک اقدام و یک پیگیری برای هر فرمان و یک جلسه در هر سه فرمان است. دو ردیف Gemini Live شمار فرمان برابر و زمان اشتراک متفاوت دارند.
+KryptonSky رایگان است. برای فرمان‌ها و مدل‌های محلی هزینهٔ API وجود ندارد. ChatGPT از سهمیهٔ Codex استفاده می‌کند. برآورد دلاری بر پایهٔ ۳۰ فرمان شش‌ثانیه‌ای در ساعت، یک اقدام و یک پیگیری برای هر فرمان و یک جلسه در هر سه فرمان است. دو ردیف Gemini Live شمار فرمان برابر و زمان اشتراک متفاوت دارند.
 
 | اتصال | 1 h | 5 h | 8 h |
 | --- | --- | --- | --- |
@@ -205,7 +205,7 @@ Opensky رایگان است. برای فرمان‌ها و مدل‌های مح�
 Node.js 24 و npm لازم است. در لینوکس نخست [ابزارهای دسکتاپ](../linux.md) را نصب کنید.
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
+git clone https://github.com/Kryptoniannn/kryptonsky.git
 cd opensky
 npm ci
 npm start
@@ -215,6 +215,6 @@ npm start
 
 ## مشارکت و مجوز
 
-[CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/commands.js`](../../app/commands.js) · [`app/main.js`](../../app/main.js) · [GitHub Issues](https://github.com/saadkamal/opensky/issues/new?template=bug.yml) · [MIT](../../LICENSE) · [Demo](../../demo/README.md#credits)
+[CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/commands.js`](../../app/commands.js) · [`app/main.js`](../../app/main.js) · [GitHub Issues](https://github.com/Kryptoniannn/kryptonsky/issues/new?template=bug.yml) · [MIT](../../LICENSE) · [Demo](../../demo/README.md#credits)
 
-Opensky پروژه‌ای مستقل با مجوز MIT است. می‌توانید آن را به کار ببرید، تغییر دهید و فورک کنید. حساب Opensky یا سرور خصوصی لازم نیست. مدل‌ها و خدمات دیگر شرایط خودشان را دارند. حق نشر ۲۰۲۶ سعد کمال و مشارکت‌کنندگان Opensky.
+KryptonSky پروژه‌ای مستقل با مجوز MIT است. می‌توانید آن را به کار ببرید، تغییر دهید و فورک کنید. حساب KryptonSky یا سرور خصوصی لازم نیست. مدل‌ها و خدمات دیگر شرایط خودشان را دارند. حق نشر ۲۰۲۶ سعد کمال و مشارکت‌کنندگان KryptonSky.

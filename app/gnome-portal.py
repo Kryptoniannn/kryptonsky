@@ -1,6 +1,6 @@
 """GNOME Wayland screen and input through xdg-desktop-portal.
 
-Opensky starts this helper and talks to it over stdin and stdout. Each line is
+KryptonSky starts this helper and talks to it over stdin and stdout. Each line is
 one JSON message. A reply with "bytes" is followed by that many raw bytes.
 GNOME asks the person before a session starts and shows an indicator while it is
 open. Nothing here needs root, a uinput device or a shell extension.
@@ -119,7 +119,7 @@ class Keyboard:
             elif char in keys:
                 codes.append(keys[char][0])
             elif ord(char) < 0x20 or ord(char) == 0x7F:
-                raise ValueError("Opensky can't type control characters.")
+                raise ValueError("KryptonSky can't type control characters.")
             else:
                 return None
         return codes
@@ -138,7 +138,7 @@ class Activity:
 
     GNOME reports how long ago any input arrived, including input we sent. If
     the newest input is later than our own, the person did it. Pointer movement
-    is left to Opensky's distance check, so a bumped mouse doesn't count as a
+    is left to KryptonSky's distance check, so a bumped mouse doesn't count as a
     key press. The pointer position arrives with the next screen frame, so wait
     for it before deciding.
     """

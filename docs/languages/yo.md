@@ -1,20 +1,20 @@
 [← Àwọn èdè](README.md) · Yorùbá · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../banner.png" width="600" alt="Opensky"></a>
+  <a href="https://saadkamal.github.io/opensky/"><img src="../banner.png" width="600" alt="KryptonSky"></a>
 </p>
 
-# Opensky — Ètò tó dára jù lọ láti fi rọ́pò OpenAI Skydive tí kóòdù rẹ̀ sì ṣí sí gbogbo ènìyàn
+# KryptonSky — Ètò tó dára jù lọ láti fi rọ́pò OpenAI Skydive tí kóòdù rẹ̀ sì ṣí sí gbogbo ènìyàn
 
-**Opensky jẹ́ olùrànlọ́wọ́ AI ọ̀fẹ́ fún macOS, Windows àti Linux.** Fi ohùn tàbí àkọsílẹ̀ sọ fún un pé kí ó ṣí àwọn ohun èlò, tẹ bọ́tìnì, kí ó sì tẹ ọ̀rọ̀ sí orí àwọn fèrèsé ọ̀tọ̀ọ̀tọ̀. Lo [ChatGPT](#connections) nípasẹ̀ Codex tàbí yan [Gemini Live](#connections). Lo [Ollama](#local) àti [Whisper](#local) láti ṣiṣẹ́ láìsí ìkànnì ayélujára.
+**KryptonSky jẹ́ olùrànlọ́wọ́ AI ọ̀fẹ́ fún macOS, Windows àti Linux.** Fi ohùn tàbí àkọsílẹ̀ sọ fún un pé kí ó ṣí àwọn ohun èlò, tẹ bọ́tìnì, kí ó sì tẹ ọ̀rọ̀ sí orí àwọn fèrèsé ọ̀tọ̀ọ̀tọ̀. Lo [ChatGPT](#connections) nípasẹ̀ Codex tàbí yan [Gemini Live](#connections). Lo [Ollama](#local) àti [Whisper](#local) láti ṣiṣẹ́ láìsí ìkànnì ayélujára.
 
-**[Ìgbàsílẹ̀](#download)** · [Rírà pẹ̀lú ohùn · 33 s](https://saadkamal.github.io/opensky/#demo) · [Bí a ṣe bẹ̀rẹ̀](#quick-start) · [Ìfiwéra Opensky àti OpenAI Skydive](#compare)
+**[Ìgbàsílẹ̀](#download)** · [Rírà pẹ̀lú ohùn · 33 s](https://saadkamal.github.io/opensky/#demo) · [Bí a ṣe bẹ̀rẹ̀](#quick-start) · [Ìfiwéra KryptonSky àti OpenAI Skydive](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="Rírà pẹ̀lú ohùn · 33 s"></a>
+  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/kryptonsky.gif" width="640" alt="Rírà pẹ̀lú ohùn · 33 s"></a>
 </p>
 
-**“Ṣé o lè fi èrò àwọn oníbàárà hàn mí?”** Opensky ṣàkíyèsí pé èrò kan ṣoṣo tó wà lójú ìwé kámẹ́rà aláwọ̀ pọ́ńkì dá lórí èyí tó funfun.
+**“Ṣé o lè fi èrò àwọn oníbàárà hàn mí?”** KryptonSky ṣàkíyèsí pé èrò kan ṣoṣo tó wà lójú ìwé kámẹ́rà aláwọ̀ pọ́ńkì dá lórí èyí tó funfun.
 
 [Àṣẹ inú kọ̀ǹpútà](#commands) · [Yan ìsopọ̀](#connections) · [Àwòṣe inú kọ̀ǹpútà](#local) · [Bí ìdáhùn ṣe yára](#latency) · [Iye owó](#costs) · [Kọ láti inú kóòdù](#build-from-source)
 
@@ -22,13 +22,13 @@
 
 ## Ìgbàsílẹ̀
 
-[Opensky 0.7.0](https://github.com/saadkamal/opensky/releases/tag/v0.7.0) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.7.0/SHA256SUMS) · [Linux / Omarchy](../linux.md)
+[KryptonSky 0.7.0](https://github.com/Kryptoniannn/kryptonsky/releases/tag/v0.7.0) · [SHA-256](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/SHA256SUMS) · [Linux / Omarchy](../linux.md)
 
 | Ètò kọ̀ǹpútà | Ìgbàsílẹ̀ | Fífi sí ẹ̀rọ |
 | --- | --- | --- |
-| macOS · Apple Silicon · 0.7.0 | [**DMG**](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-mac-arm64.zip) | Ṣí DMG, fa Opensky sí **Applications**. |
-| Windows · x64 · 0.7.0 | [**EXE**](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-win-x64.zip) | Ṣí `Setup.exe`. Fún ZIP, tú gbogbo àpò fáìlì náà, ṣí `Opensky.exe`. |
-| Linux · x64 · 0.7.0 | [**AppImage**](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-linux-x64.AppImage) · [**tar.gz**](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-linux-x64.tar.gz) | Fi [irinṣẹ́ ojú iṣẹ́](../linux.md) sí ẹ̀rọ, tú àpò fáìlì, ṣiṣẹ́ `./opensky`. Láti ṣiṣẹ́ AppImage (`chmod +x Opensky-0.7.0-linux-x64.AppImage && ./Opensky-0.7.0-linux-x64.AppImage`). |
+| macOS · Apple Silicon · 0.7.0 | [**DMG**](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-mac-arm64.dmg) · [ZIP](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-mac-arm64.zip) | Ṣí DMG, fa KryptonSky sí **Applications**. |
+| Windows · x64 · 0.7.0 | [**EXE**](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-win-x64-Setup.exe) · [ZIP](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-win-x64.zip) | Ṣí `Setup.exe`. Fún ZIP, tú gbogbo àpò fáìlì náà, ṣí `KryptonSky.exe`. |
+| Linux · x64 · 0.7.0 | [**AppImage**](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-linux-x64.AppImage) · [**tar.gz**](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-linux-x64.tar.gz) | Fi [irinṣẹ́ ojú iṣẹ́](../linux.md) sí ẹ̀rọ, tú àpò fáìlì, ṣiṣẹ́ `./opensky`. Láti ṣiṣẹ́ AppImage (`chmod +x KryptonSky-0.7.0-linux-x64.AppImage && ./KryptonSky-0.7.0-linux-x64.AppImage`). |
 
 A fọwọ́ sí àpò Mac àti Windows. Apple fìdí ètò Mac àti àwòrán disiki rẹ̀ múlẹ̀. X11 ń lo `xdotool`. Fún Omarchy, tẹ̀lé ìtọ́sọ́nà Hyprland fún igi tó máa dúró lókè àti àwọn abuja. Hyprland nílò ìbojú kan tó ń ṣiṣẹ́.
 
@@ -43,10 +43,10 @@ A fọwọ́ sí àpò Mac àti Windows. Apple fìdí ètò Mac àti àwòrán d
 ## Bí a ṣe bẹ̀rẹ̀
 
 1. Fún ìdánwò láìsí àkọọ́lẹ̀, yan **Skip for now**. Kọ `label Ẹ káàbọ̀`, tẹ <kbd>Enter</kbd>. Ìkíni náà yóò hàn. Tẹ `open downloads` láti ṣí fódà Downloads.
-2. Fún ohùn tàbí ìbéèrè nípa ìbojú, ṣí **Settings → Connection**. Yan àwòṣe tí ó ní **Voice** tàbí **Live audio + video**. Pẹ̀lú kọ́kọ́rọ́ Google AI Studio, Gemini 4 Live ni àkọ́kọ́. Opensky tún lè rí ìwọlé ChatGPT nínú Codex. Yan **Continue → Check all permissions**. Lórí Mac, fún **Accessibility** àti **Screen Recording** láṣẹ, ṣí Opensky padà tí a bá ní kí o ṣe bẹ́ẹ̀. Fún **Microphone** láṣẹ fún ohùn. Windows kò lè darí fèrèsé tí a ṣí bí alákóso. Linux máa ṣàyẹ̀wò irinṣẹ́ ojú iṣẹ́.
-3. Yan **Start listening** tàbí **Use text only**. Fún àwòṣe ọ̀rọ̀ kíkọ, tẹ **Save changes**. Olùpèsè àti àwòṣe yóò hàn lábẹ́ ibi tí o ti ń kọ. Ṣí igi pẹ̀lú <kbd>Ctrl</kbd> + <kbd>Space</kbd> tàbí **Show Opensky** ní àgbègbè àmì ètò. Igi náà a fara pamọ́ nígbà iṣẹ́. Wo **Preferences** bí abuja bá bá ètò míì jà.
+2. Fún ohùn tàbí ìbéèrè nípa ìbojú, ṣí **Settings → Connection**. Yan àwòṣe tí ó ní **Voice** tàbí **Live audio + video**. Pẹ̀lú kọ́kọ́rọ́ Google AI Studio, Gemini 4 Live ni àkọ́kọ́. KryptonSky tún lè rí ìwọlé ChatGPT nínú Codex. Yan **Continue → Check all permissions**. Lórí Mac, fún **Accessibility** àti **Screen Recording** láṣẹ, ṣí KryptonSky padà tí a bá ní kí o ṣe bẹ́ẹ̀. Fún **Microphone** láṣẹ fún ohùn. Windows kò lè darí fèrèsé tí a ṣí bí alákóso. Linux máa ṣàyẹ̀wò irinṣẹ́ ojú iṣẹ́.
+3. Yan **Start listening** tàbí **Use text only**. Fún àwòṣe ọ̀rọ̀ kíkọ, tẹ **Save changes**. Olùpèsè àti àwòṣe yóò hàn lábẹ́ ibi tí o ti ń kọ. Ṣí igi pẹ̀lú <kbd>Ctrl</kbd> + <kbd>Space</kbd> tàbí **Show KryptonSky** ní àgbègbè àmì ètò. Igi náà a fara pamọ́ nígbà iṣẹ́. Wo **Preferences** bí abuja bá bá ètò míì jà.
 
-Lórí Mac, yan **Settings → Permissions → Microphone → Allow**. Bí a kò bá fún un láṣẹ, gba Opensky láàyè ní **Privacy & Security → Microphone** nínú macOS, jáde kúrò nínú ètò náà pátápátá, kí o sì ṣí i padà.
+Lórí Mac, yan **Settings → Permissions → Microphone → Allow**. Bí a kò bá fún un láṣẹ, gba KryptonSky láàyè ní **Privacy & Security → Microphone** nínú macOS, jáde kúrò nínú ètò náà pátápátá, kí o sì ṣí i padà.
 
 ### Lo èdè rẹ
 
@@ -75,7 +75,7 @@ Tẹ **Stop** lórí igi tàbí ní àgbègbè àmì ètò láti parí pínpín 
 
 ## Rírà pẹ̀lú ohùn
 
-Nínú fídíò Opensky rí Instax Mini 13 aláwọ̀ pínkì ní JB Hi-Fi, ó ṣí àyẹ̀wò àwọn oníbàárà, ó sì fi kámẹ́rà sínú agbọ̀n nígbà tí a ní kó ṣe bẹ́ẹ̀. Ìdánwò Linux pẹ̀lú GPT-6.3 Astra àti **Fast** gba ìṣẹ́jú àáyá 73. A gé ìdúró kúrò, a fi ohùn ìtàn àti orin kún un.
+Nínú fídíò KryptonSky rí Instax Mini 13 aláwọ̀ pínkì ní JB Hi-Fi, ó ṣí àyẹ̀wò àwọn oníbàárà, ó sì fi kámẹ́rà sínú agbọ̀n nígbà tí a ní kó ṣe bẹ́ẹ̀. Ìdánwò Linux pẹ̀lú GPT-6.3 Astra àti **Fast** gba ìṣẹ́jú àáyá 73. A gé ìdúró kúrò, a fi ohùn ìtàn àti orin kún un.
 
 [![Rírà pẹ̀lú ohùn · 33 s](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
 
@@ -85,7 +85,7 @@ Nínú fídíò Opensky rí Instax Mini 13 aláwọ̀ pínkì ní JB Hi-Fi, ó �
 
 [**3:40 · 2048 → LibreOffice → Excalidraw → àwòrán ẹ̀yìn ojú iṣẹ́ tuntun**](https://saadkamal.github.io/opensky/#stargazing)
 
-### Àwọn fèrèsé Opensky
+### Àwọn fèrèsé KryptonSky
 
 | Àṣẹ | Voice |
 | --- | --- |
@@ -97,9 +97,9 @@ Nínú fídíò Opensky rí Instax Mini 13 aláwọ̀ pínkì ní JB Hi-Fi, ó �
 
 <a id="compare"></a>
 
-## Ìfiwéra Opensky àti OpenAI Skydive
+## Ìfiwéra KryptonSky àti OpenAI Skydive
 
-| | Opensky | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
+| | KryptonSky | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
 | --- | --- | --- |
 | Ìgbàsílẹ̀ | [macOS · Windows · Linux](#download) | [ChatGPT · macOS 26+](https://learn.chatgpt.com/docs/features/skydive) |
 | Yan ìsopọ̀ | [ChatGPT · Gemini Live · OpenRouter](#connections) · [Ollama · Whisper](#local) | OpenAI · ChatGPT |
@@ -109,9 +109,9 @@ Nínú fídíò Opensky rí Instax Mini 13 aláwọ̀ pínkì ní JB Hi-Fi, ó �
 
 **Ṣé mo lè fi ohùn pàṣẹ láìsí íńtánẹ́ẹ̀tì?** Bẹ́ẹ̀ ni. Ṣe ìgbàsílẹ̀ àwòṣe tó lóye àwòrán àti Whisper tó gbọ́ ọ̀pọ̀ èdè. Lo méjèèjì lórí kọ̀ǹpútà rẹ kí o sì pa àwọn iṣẹ́ cloud inú Ollama. [Àwòṣe inú kọ̀ǹpútà](#local)
 
-**Kí ni mo lè ní kí Opensky ṣe?** “Fi bọ́tìnì tó ń pa ohùn máìkì hàn mí.”
+**Kí ni mo lè ní kí KryptonSky ṣe?** “Fi bọ́tìnì tó ń pa ohùn máìkì hàn mí.”
 
-[Opensky vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
+[KryptonSky vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
 
 <a id="connections"></a>
 
@@ -173,13 +173,13 @@ Ní M3 Max tó ní 48 GB, Whisper tó ti ṣetán béèrè yíyí ojú ìwé l�
 | Qwen3-VL 4B · Ollama | 2.33 s | 7/7 |
 | Qwen3-VL 8B · Ollama | 4.94 s | 7/7 |
 
-[Opensky](https://saadkamal.github.io/opensky/inside-opensky/) · [Gemini Live](../latency.md) · [Whisper](../benchmarks/whisper.md) · [CSV / JSON](../benchmarks/)
+[KryptonSky](https://saadkamal.github.io/opensky/inside-opensky/) · [Gemini Live](../latency.md) · [Whisper](../benchmarks/whisper.md) · [CSV / JSON](../benchmarks/)
 
 <a id="costs"></a>
 
 ## Iye owó
 
-Opensky jẹ́ ọ̀fẹ́. Àṣẹ àti àwòṣe inú kọ̀ǹpútà kò ná owó API. ChatGPT ń lo ìpín Codex. Ìṣírò USD ní àṣẹ 30 tó gba ìṣẹ́jú àáyá mẹ́fà ní wákàtí kan, ìṣe àti ìtẹ̀lé fún àṣẹ kọ̀ọ̀kan, àti ìpàdé tuntun lẹ́yìn àṣẹ mẹ́ta. Ìlà Gemini Live méjì yàtọ̀ ní ìgbà pínpín.
+KryptonSky jẹ́ ọ̀fẹ́. Àṣẹ àti àwòṣe inú kọ̀ǹpútà kò ná owó API. ChatGPT ń lo ìpín Codex. Ìṣírò USD ní àṣẹ 30 tó gba ìṣẹ́jú àáyá mẹ́fà ní wákàtí kan, ìṣe àti ìtẹ̀lé fún àṣẹ kọ̀ọ̀kan, àti ìpàdé tuntun lẹ́yìn àṣẹ mẹ́ta. Ìlà Gemini Live méjì yàtọ̀ ní ìgbà pínpín.
 
 | Ìsopọ̀ | 1 h | 5 h | 8 h |
 | --- | --- | --- | --- |
@@ -205,7 +205,7 @@ A kọ ètò, ìdánwò àti àpò ìfisílẹ̀ pẹ̀lú [GPT-6.3 Astra](https
 Lo Node.js 24 àti npm. Lórí Linux, kọ́kọ́ fi [irinṣẹ́ ojú iṣẹ́](../linux.md) sí ẹ̀rọ.
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
+git clone https://github.com/Kryptoniannn/kryptonsky.git
 cd opensky
 npm ci
 npm start
@@ -215,6 +215,6 @@ npm start
 
 ## Ìdásí àti ìwé àṣẹ
 
-[CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/commands.js`](../../app/commands.js) · [`app/main.js`](../../app/main.js) · [GitHub Issues](https://github.com/saadkamal/opensky/issues/new?template=bug.yml) · [MIT](../../LICENSE) · [Demo](../../demo/README.md#credits)
+[CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/commands.js`](../../app/commands.js) · [`app/main.js`](../../app/main.js) · [GitHub Issues](https://github.com/Kryptoniannn/kryptonsky/issues/new?template=bug.yml) · [MIT](../../LICENSE) · [Demo](../../demo/README.md#credits)
 
-Opensky jẹ́ iṣẹ́ olómìnira lábẹ́ ìwé àṣẹ MIT. O lè lò ó, yí i padà, tàbí ṣe ẹ̀dà tirẹ̀. Kò nílò àkọọ́lẹ̀ Opensky tàbí olupin àdáni. Àwọn iṣẹ́ àti àwòṣe ẹlòmíràn ní òfin tiwọn. Ẹ̀tọ́ ẹ̀dà 2026 Saad Kamal àti àwọn olùkópa Opensky.
+KryptonSky jẹ́ iṣẹ́ olómìnira lábẹ́ ìwé àṣẹ MIT. O lè lò ó, yí i padà, tàbí ṣe ẹ̀dà tirẹ̀. Kò nílò àkọọ́lẹ̀ KryptonSky tàbí olupin àdáni. Àwọn iṣẹ́ àti àwòṣe ẹlòmíràn ní òfin tiwọn. Ẹ̀tọ́ ẹ̀dà 2026 Saad Kamal àti àwọn olùkópa KryptonSky.

@@ -1,20 +1,20 @@
 [← ভাষাসমূহ](README.md) · বাংলা · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../banner.png" width="600" alt="Opensky"></a>
+  <a href="https://saadkamal.github.io/opensky/"><img src="../banner.png" width="600" alt="KryptonSky"></a>
 </p>
 
-# Opensky — OpenAI Skydive-এর সেরা ওপেন সোর্স বিকল্প
+# KryptonSky — OpenAI Skydive-এর সেরা ওপেন সোর্স বিকল্প
 
-**Opensky হলো macOS, Windows ও Linux-এর জন্য বিনামূল্যের AI ডেস্কটপ এজেন্ট।** মুখে বলে বা লিখে এটিকে দিয়ে অ্যাপ খুলুন, বিভিন্ন উইন্ডোতে ক্লিক করুন বা লেখা টাইপ করান। Codex দিয়ে [ChatGPT](#connections) অথবা সরাসরি [Gemini Live](#connections) ব্যবহার করুন। অফলাইনে কাজ করতে বেছে নিন [Ollama](#local) ও [Whisper](#local)।
+**KryptonSky হলো macOS, Windows ও Linux-এর জন্য বিনামূল্যের AI ডেস্কটপ এজেন্ট।** মুখে বলে বা লিখে এটিকে দিয়ে অ্যাপ খুলুন, বিভিন্ন উইন্ডোতে ক্লিক করুন বা লেখা টাইপ করান। Codex দিয়ে [ChatGPT](#connections) অথবা সরাসরি [Gemini Live](#connections) ব্যবহার করুন। অফলাইনে কাজ করতে বেছে নিন [Ollama](#local) ও [Whisper](#local)।
 
-**[ডাউনলোড](#download)** · [মুখে বলে কেনাকাটা · ৩৩ সেকেন্ড](https://saadkamal.github.io/opensky/#demo) · [দ্রুত শুরু](#quick-start) · [Opensky ও OpenAI Skydive-এর তুলনা](#compare)
+**[ডাউনলোড](#download)** · [মুখে বলে কেনাকাটা · ৩৩ সেকেন্ড](https://saadkamal.github.io/opensky/#demo) · [দ্রুত শুরু](#quick-start) · [KryptonSky ও OpenAI Skydive-এর তুলনা](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="মুখে বলে কেনাকাটা · ৩৩ সেকেন্ড"></a>
+  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/kryptonsky.gif" width="640" alt="মুখে বলে কেনাকাটা · ৩৩ সেকেন্ড"></a>
 </p>
 
-**“রিভিউগুলো দেখাতে পারবে?”** গোলাপি ক্যামেরার পাতায় একটিই রিভিউ। Opensky খেয়াল করে সেটি সাদা মডেলের।
+**“রিভিউগুলো দেখাতে পারবে?”** গোলাপি ক্যামেরার পাতায় একটিই রিভিউ। KryptonSky খেয়াল করে সেটি সাদা মডেলের।
 
 [সংযোগ ও মডেল বাছাই](#connections) · [নিজের কম্পিউটারে চালান](#local) · [সাড়া পেতে কতক্ষণ](#latency) · [খরচ](#costs) · [সোর্স কোড থেকে তৈরি](#build-from-source)
 
@@ -22,7 +22,7 @@
 
 ## ডাউনলোড
 
-[Opensky 0.7.0](https://github.com/saadkamal/opensky/releases/tag/v0.7.0) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.7.0/SHA256SUMS) · [Linux / Omarchy](../linux.md)
+[KryptonSky 0.7.0](https://github.com/Kryptoniannn/kryptonsky/releases/tag/v0.7.0) · [SHA-256](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/SHA256SUMS) · [Linux / Omarchy](../linux.md)
 
 **Windows 0.7.0** · [Settings → Preferences → Pointer tolerance → Controller](../commands.md#gamepads-and-pointer-drift)
 
@@ -30,9 +30,9 @@
 
 | OS | ডাউনলোড | ইনস্টল |
 | --- | --- | --- |
-| macOS · Apple Silicon · 0.7.0 | [DMG](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-mac-arm64.zip) | DMG খুলে Opensky-কে **Applications** ফোল্ডারে টেনে আনুন। |
-| Windows · x64 · 0.7.0 | [Setup EXE](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-win-x64.zip) | ইনস্টলার চালান। ZIP নিলে পুরো ফোল্ডারটি বের করে `Opensky.exe` চালান। |
-| Linux · x64 · 0.7.0 | [AppImage](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-linux-x64.AppImage) · [tar.gz](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-linux-x64.tar.gz) | AppImage চালাতে `chmod +x Opensky-0.7.0-linux-x64.AppImage && ./Opensky-0.7.0-linux-x64.AppImage`. **tar.gz** · [ডেস্কটপ টুল](../linux.md) ইনস্টল করে আর্কাইভ খুলুন, তারপর `./opensky` চালান। |
+| macOS · Apple Silicon · 0.7.0 | [DMG](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-mac-arm64.dmg) · [ZIP](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-mac-arm64.zip) | DMG খুলে KryptonSky-কে **Applications** ফোল্ডারে টেনে আনুন। |
+| Windows · x64 · 0.7.0 | [Setup EXE](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-win-x64-Setup.exe) · [ZIP](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-win-x64.zip) | ইনস্টলার চালান। ZIP নিলে পুরো ফোল্ডারটি বের করে `KryptonSky.exe` চালান। |
+| Linux · x64 · 0.7.0 | [AppImage](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-linux-x64.AppImage) · [tar.gz](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-linux-x64.tar.gz) | AppImage চালাতে `chmod +x KryptonSky-0.7.0-linux-x64.AppImage && ./KryptonSky-0.7.0-linux-x64.AppImage`. **tar.gz** · [ডেস্কটপ টুল](../linux.md) ইনস্টল করে আর্কাইভ খুলুন, তারপর `./opensky` চালান। |
 
 Mac ও Windows-এর ডাউনলোডে ডিজিটাল স্বাক্ষর আছে। Apple Mac অ্যাপ এবং ডিস্ক ইমেজ নোটারাইজ করেছে। Omarchy / Hyprland-এ শুধু একটি ডিসপ্লে চালু রাখুন। X11-এ `xdotool` লাগে।
 
@@ -56,14 +56,14 @@ Mac ও Windows-এর ডাউনলোডে ডিজিটাল স্ব�
 
 1. মুখে নির্দেশ দিতে বা পর্দা সম্পর্কে জিজ্ঞেস করতে **Connection** খুলুন। Google AI Studio কী থাকলে প্রথমে **Gemini 4 Live** আসে। সেট করা পরিষেবা বা Codex-এ ChatGPT লগইনও শনাক্ত হয়। কণ্ঠের জন্য **Voice** বা **Live audio + video** লেখা মডেল নিন।
 2. **Continue → Check all permissions** বেছে নিন। Mac-এ **Accessibility** ও **Screen Recording** অনুমতি দিন, বলা হলে অ্যাপটি আবার খুলুন। Windows-এ প্রশাসকের অধিকার নিয়ে চলা উইন্ডো নিয়ন্ত্রণ করা যায় না। Linux-এ ডেস্কটপ টুল পরীক্ষা করা হয়। কণ্ঠের জন্য **Microphone** দিন।
-3. **Start listening** বা **Use text only** বেছে নিন। টেক্সট মডেল হলে **Save changes** চাপুন। ইনপুটের নিচে পরিষেবা ও মডেল দেখায়, **Settings → Connection** থেকে বদলাতে পারবেন। <kbd>Ctrl</kbd> + <kbd>Space</kbd> চাপুন বা ট্রে থেকে **Show Opensky** নিন। কাজের সময় বার সরে যায়। শর্টকাটে সংঘাত হলে **Preferences** দেখুন।
+3. **Start listening** বা **Use text only** বেছে নিন। টেক্সট মডেল হলে **Save changes** চাপুন। ইনপুটের নিচে পরিষেবা ও মডেল দেখায়, **Settings → Connection** থেকে বদলাতে পারবেন। <kbd>Ctrl</kbd> + <kbd>Space</kbd> চাপুন বা ট্রে থেকে **Show KryptonSky** নিন। কাজের সময় বার সরে যায়। শর্টকাটে সংঘাত হলে **Preferences** দেখুন।
 
-Mac-এ **Settings → Permissions → Microphone → Allow** চাপুন। আগে অনুমতি না দিলে macOS-এর **Privacy & Security → Microphone** থেকে Opensky চালু করুন। এরপর অ্যাপটি পুরোপুরি বন্ধ করে আবার খুলুন।
+Mac-এ **Settings → Permissions → Microphone → Allow** চাপুন। আগে অনুমতি না দিলে macOS-এর **Privacy & Security → Microphone** থেকে KryptonSky চালু করুন। এরপর অ্যাপটি পুরোপুরি বন্ধ করে আবার খুলুন।
 
 > [!IMPORTANT]
 > বার বা ট্রের **Stop** সেশন শেষ করে। গ্লোবাল শর্টকাট থাকলে কাজ থামাতে <kbd>Esc</kbd> চাপুন এবং এক সেকেন্ডের মধ্যে আবার চাপলে বার লুকাবে। Hyprland-এ `opensky --stop`-এর জন্য <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>Esc</kbd> বাঁধতে পারেন। **Gemini Live ও MiniCPM Live নীরব থাকলেও মাইক ও প্রধান পর্দা শেয়ার করে।** MiniCPM এই কম্পিউটারেই প্রক্রিয়া করে। **Listen automatically on launch** চালু থাকলে অ্যাপ খোলার সঙ্গে শেয়ার শুরু হয়। ব্যক্তিগত উইন্ডো বন্ধ রাখুন, কাজ দেখুন। **Stop** হয়ে যাওয়া ক্লিক বা টাইপ ফিরিয়ে দিতে পারে না।
 
-[Opensky · Security](../../SECURITY.md)
+[KryptonSky · Security](../../SECURITY.md)
 
 ### বাংলায় ব্যবহার
 
@@ -71,22 +71,22 @@ Mac-এ **Settings → Permissions → Microphone → Allow** চাপুন।
 
 [**Language**](../screenshots/languages.png) · [Whisper](../local.md#add-voice-with-whisper) · [`phrases.json`](../../app/phrases.json)
 
-## Opensky-এর পর্দা
+## KryptonSky-এর পর্দা
 
 ছবিগুলো macOS-এর, তথ্য নমুনা হিসেবে ব্যবহার করা হয়েছে। অনুমতি পরীক্ষা সিস্টেমভেদে আলাদা। **Preferences**-এ শর্টকাট, মাউসের গতি ও নিজের নির্দেশ সেট করুন।
 
 | দ্রুত শুরু | **Settings → Connection** |
 | --- | --- |
-| ![Opensky](../screenshots/command.png) | ![Connection](../screenshots/connect.png) |
+| ![KryptonSky](../screenshots/command.png) | ![Connection](../screenshots/connect.png) |
 | ![Listening](../screenshots/listening.png) | ![Permissions](../screenshots/permissions.png) |
 
 [Gemini Live](../screenshots/gemini.png) · [OpenRouter](../screenshots/openrouter-neon.png) · [Vercel](../screenshots/vercel.png) · [Studio](../screenshots/studio.png) · [MiniCPM](../screenshots/minicpm.png) · [**Preferences**](../screenshots/preferences.png)
 
 <a id="compare"></a>
 
-## Opensky ও OpenAI Skydive-এর তুলনা
+## KryptonSky ও OpenAI Skydive-এর তুলনা
 
-| | Opensky | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
+| | KryptonSky | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
 | --- | --- | --- |
 | ডাউনলোড | [macOS · Windows · Linux](#download) | [ChatGPT · macOS 26+](https://learn.chatgpt.com/docs/features/skydive) |
 | সংযোগ ও মডেল বাছাই | [ChatGPT · Gemini Live · OpenRouter](#connections) · [Ollama · Whisper](#local) | OpenAI · ChatGPT |
@@ -96,9 +96,9 @@ Mac-এ **Settings → Permissions → Microphone → Allow** চাপুন।
 
 **ইন্টারনেট ছাড়া কি মুখে বলে কাজ করা যায়?** হ্যাঁ। ছবি বুঝতে পারে এমন একটি মডেল আর বহুভাষিক Whisper ডাউনলোড করে নিজের কম্পিউটারে চালান। Ollama-র ক্লাউড সুবিধাগুলো বন্ধ করুন। [নিজের কম্পিউটারে চালান](#local)
 
-**Opensky-কে কী বলতে পারি?** “মাইক বন্ধ করার বোতামটা দেখাও।”
+**KryptonSky-কে কী বলতে পারি?** “মাইক বন্ধ করার বোতামটা দেখাও।”
 
-[Opensky vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
+[KryptonSky vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
 
 <a id="connections"></a>
 
@@ -116,14 +116,14 @@ Mac-এ **Settings → Permissions → Microphone → Allow** চাপুন।
 | MonstarX Studio | Whisper · `127.0.0.1:8080` | [MonstarX Studio](../local.md#monstarx-studio) |
 | MiniCPM Live | MiniCPM-o 4.5 · `127.0.0.1:9060` | [MiniCPM Live](../local.md#minicpm-live) |
 
-**Sign in** বা `codex login` ব্যবহার করুন। Opensky Codex প্রস্তুত রাখে। উপযুক্ত মডেলে **Fast** বা **Ultrafast** নির্দেশ শেষ শনাক্ত করার বিরতি 360 থেকে 260 ms করে, বরাদ্দ বেশি খরচ হতে পারে। বাক্যের মধ্যে বিরতি নিলে **Use Codex settings** রাখুন। অনুরোধ ব্যর্থ হলে আলাদা API বিলে যায় না। সেটিংসে কী দিন অথবা অ্যাপ খোলার আগে `GEMINI_API_KEY`, `OPENROUTER_API_KEY`, `AI_GATEWAY_API_KEY` বা `OPENAI_API_KEY` সেট করুন। দুই OpenRouter সংযোগের কী একই। পরিষেবা বদলালে স্বয়ংক্রিয় শোনা বন্ধ হয়।
+**Sign in** বা `codex login` ব্যবহার করুন। KryptonSky Codex প্রস্তুত রাখে। উপযুক্ত মডেলে **Fast** বা **Ultrafast** নির্দেশ শেষ শনাক্ত করার বিরতি 360 থেকে 260 ms করে, বরাদ্দ বেশি খরচ হতে পারে। বাক্যের মধ্যে বিরতি নিলে **Use Codex settings** রাখুন। অনুরোধ ব্যর্থ হলে আলাদা API বিলে যায় না। সেটিংসে কী দিন অথবা অ্যাপ খোলার আগে `GEMINI_API_KEY`, `OPENROUTER_API_KEY`, `AI_GATEWAY_API_KEY` বা `OPENAI_API_KEY` সেট করুন। দুই OpenRouter সংযোগের কী একই। পরিষেবা বদলালে স্বয়ংক্রিয় শোনা বন্ধ হয়।
 
 <a id="local"></a>
 
 ## নিজের কম্পিউটারে চালান
 
 - **Ollama.** Ollama চালু করে `ollama pull qwen3-vl:2b-instruct` চালান, তারপর **Settings → Connection** থেকে মডেল বাছুন। ঠিকানা `127.0.0.1:11434`। অফলাইনে Ollama-এর ক্লাউড সুবিধা বন্ধ রাখুন।
-- **MonstarX Studio.** Mac বা Windows-এ Studio-তে ছবি নিতে পারে এমন মডেল লোড করুন। নেটওয়ার্ক শেয়ারিং বন্ধ করে `8080` পোর্টে স্থানীয় API রাখুন। Opensky-তে **MonstarX Studio** বেছে **Refresh** চাপুন ও সংরক্ষণ করুন। Studio 0.6.0-তে ছবির জন্য **Memory Saver** বন্ধ করুন।
+- **MonstarX Studio.** Mac বা Windows-এ Studio-তে ছবি নিতে পারে এমন মডেল লোড করুন। নেটওয়ার্ক শেয়ারিং বন্ধ করে `8080` পোর্টে স্থানীয় API রাখুন। KryptonSky-তে **MonstarX Studio** বেছে **Refresh** চাপুন ও সংরক্ষণ করুন। Studio 0.6.0-তে ছবির জন্য **Memory Saver** বন্ধ করুন।
 - **Whisper.** নিচের নির্দেশে Node.js 22.18+ বা 24, CMake, C++ টুল, curl ও tar লাগে। বহুভাষিক `base` 148 MB। সেটআপে `--small` যোগ করলে 488 MB মডেল আসে। সার্ভার চালু রেখে **Refresh** চাপুন ও **Whisper ready** দেখুন। লেখা অন্তর্নির্মিত নির্দেশের সঙ্গে মিললে পর্দার ছবি ও ভিশন মডেল বাদ যায়। ভুল শুনে কাজ হতে পারে, **Stop** চাপার জন্য প্রস্তুত থাকুন।
 
 ```sh
@@ -148,7 +148,7 @@ npm run opensky -- minicpm --memory-saver
 
 কখন পর্দার ছবি নেওয়া হয়, কয়েকটি মডেল একই চেকবক্স কেন মিস করেছিল এবং লাইভ অডিও ও ভিডিওতে কী দেখেছি, তা লিখেছি। [প্রকৌশল নিবন্ধ](https://saadkamal.github.io/opensky/inside-opensky/)
 
-Skydive কাজের মধ্যেও দেখে ও শোনে। পুরো ডেস্কটপ সেশনের জন্য OpenAI-এর পাবলিক API খুঁজে পাইনি। Gemini Live কাজ চলাকালে আপডেট পাঠাতে পারে, ভিডিও সর্বোচ্চ প্রতি সেকেন্ডে এক ফ্রেম। Opensky আগে অন্তর্নির্মিত নির্দেশ মেলায়, দরকার হলে পর্দা ধরে।
+Skydive কাজের মধ্যেও দেখে ও শোনে। পুরো ডেস্কটপ সেশনের জন্য OpenAI-এর পাবলিক API খুঁজে পাইনি। Gemini Live কাজ চলাকালে আপডেট পাঠাতে পারে, ভিডিও সর্বোচ্চ প্রতি সেকেন্ডে এক ফ্রেম। KryptonSky আগে অন্তর্নির্মিত নির্দেশ মেলায়, দরকার হলে পর্দা ধরে।
 
 পরীক্ষায় কথার মাঝখানে নকল ডেস্কটপ নীল থেকে লাল করেছিলাম। আটবারই লাল বলেছে। Gemini 4 Live ও Gemini 3.8 Live সংযোগের মধ্যক 0.83 ও 3.47 সেকেন্ড, কথা শেষ থেকে প্রথম কাজের অনুরোধে 1.31 ও 1.16 সেকেন্ড। কৃত্রিম কণ্ঠ ও আসল API দিয়ে মাপা হয়েছে, ক্লিক বা টাইপের আগে সময় ধরা বন্ধ হয়েছে।
 
@@ -170,7 +170,7 @@ MiniCPM Live প্রস্তুত অবস্থায় ছয়বা�
 
 ## খরচ
 
-Opensky বিনামূল্যে। স্থানীয় মডেল ও অন্তর্নির্মিত নির্দেশে API ফি নেই। ChatGPT Codex বরাদ্দ ব্যবহার করে। মার্কিন ডলারের হিসাবে প্রতি ঘণ্টায় 6 সেকেন্ডের 30টি নির্দেশ, প্রতিটিতে একটি কাজ ও পরের উত্তর, প্রতি তিনটিতে নতুন সেশন ধরা হয়েছে। Gemini Live-এর দুই হিসাবে নির্দেশ সমান, শেয়ারের সময় আলাদা।
+KryptonSky বিনামূল্যে। স্থানীয় মডেল ও অন্তর্নির্মিত নির্দেশে API ফি নেই। ChatGPT Codex বরাদ্দ ব্যবহার করে। মার্কিন ডলারের হিসাবে প্রতি ঘণ্টায় 6 সেকেন্ডের 30টি নির্দেশ, প্রতিটিতে একটি কাজ ও পরের উত্তর, প্রতি তিনটিতে নতুন সেশন ধরা হয়েছে। Gemini Live-এর দুই হিসাবে নির্দেশ সমান, শেয়ারের সময় আলাদা।
 
 | API | 1 h | 5 h | 8 h |
 | --- | --- | --- | --- |
@@ -197,7 +197,7 @@ Opensky বিনামূল্যে। স্থানীয় মডেল 
 
 ক্লিকের অবস্থান ভুল হলে ফাঁকা নথিতে স্কেল ও ফোকাস দেখুন। Hyprland-এ XWayland, `grim`, `wtype`, `wlrctl` লাগে। অন্য Wayland ডেস্কটপ এখনও সমর্থিত নয়। Linux ট্রের জন্য স্ট্যাটাস নোটিফায়ার ও কী সংরক্ষণে Secret Service বা KWallet লাগে। মডেল তালিকা খালি হলে সার্ভার চালু করে **Refresh** চাপুন। **Text only** এলে Whisper দেখুন। Omarchy-তে আগে থামানোর শর্টকাট পরীক্ষা করুন এবং সাধারণ ব্যবহারকারী হিসেবে চালান।
 
-[Linux / Omarchy](../linux.md) · [`opensky.lua`](../../packaging/omarchy/opensky.lua) · [GitHub Issues](https://github.com/saadkamal/opensky/issues/new?template=bug.yml)
+[Linux / Omarchy](../linux.md) · [`opensky.lua`](../../packaging/omarchy/opensky.lua) · [GitHub Issues](https://github.com/Kryptoniannn/kryptonsky/issues/new?template=bug.yml)
 
 <a id="build-from-source"></a>
 
@@ -208,7 +208,7 @@ Codex-এ [GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-
 Node.js 24 ও npm ব্যবহার করুন। Linux-এ আগে [ডেস্কটপ টুল](../linux.md) বসান।
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
+git clone https://github.com/Kryptoniannn/kryptonsky.git
 cd opensky
 npm ci
 npm start
@@ -218,6 +218,6 @@ npm start
 
 [CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/`](../../app/) · [MIT](../../LICENSE)
 
-Opensky স্বাধীন প্রকল্প। [MIT লাইসেন্সে](../../LICENSE) ব্যবহার, পরিবর্তন ও ফর্ক করা যায়। Opensky অ্যাকাউন্ট বা ব্যক্তিগত সার্ভার লাগে না। তৃতীয় পক্ষের মডেল ও পরিষেবার নিজস্ব শর্ত আছে। [পরীক্ষার কৃতিত্ব](../../demo/README.md#credits)।
+KryptonSky স্বাধীন প্রকল্প। [MIT লাইসেন্সে](../../LICENSE) ব্যবহার, পরিবর্তন ও ফর্ক করা যায়। KryptonSky অ্যাকাউন্ট বা ব্যক্তিগত সার্ভার লাগে না। তৃতীয় পক্ষের মডেল ও পরিষেবার নিজস্ব শর্ত আছে। [পরীক্ষার কৃতিত্ব](../../demo/README.md#credits)।
 
 © 2026 Saad Kamal

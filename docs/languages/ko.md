@@ -1,20 +1,20 @@
 [← 언어 목록](README.md) · 한국어 · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../banner.png" width="600" alt="Opensky"></a>
+  <a href="https://saadkamal.github.io/opensky/"><img src="../banner.png" width="600" alt="KryptonSky"></a>
 </p>
 
-# Opensky — OpenAI Skydive를 대체할 최고의 오픈 소스 앱
+# KryptonSky — OpenAI Skydive를 대체할 최고의 오픈 소스 앱
 
-**Opensky는 macOS, Windows, Linux에서 사용할 수 있는 무료 데스크톱 AI 에이전트입니다.** 음성이나 텍스트로 앱을 열거나 여러 창에서 버튼을 누르고 글자를 입력해 달라고 요청하세요. Codex를 통해 [ChatGPT](#connections)를 사용하거나 [Gemini Live](#connections)를 선택할 수 있습니다. [Ollama](#local)와 [Whisper](#local)를 함께 쓰면 인터넷 연결 없이도 작동합니다.
+**KryptonSky는 macOS, Windows, Linux에서 사용할 수 있는 무료 데스크톱 AI 에이전트입니다.** 음성이나 텍스트로 앱을 열거나 여러 창에서 버튼을 누르고 글자를 입력해 달라고 요청하세요. Codex를 통해 [ChatGPT](#connections)를 사용하거나 [Gemini Live](#connections)를 선택할 수 있습니다. [Ollama](#local)와 [Whisper](#local)를 함께 쓰면 인터넷 연결 없이도 작동합니다.
 
-**[다운로드](#download)** · [음성으로 쇼핑하기 · 33초](https://saadkamal.github.io/opensky/#demo) · [빠른 시작](#quick-start) · [Opensky와 OpenAI Skydive 비교](#compare)
+**[다운로드](#download)** · [음성으로 쇼핑하기 · 33초](https://saadkamal.github.io/opensky/#demo) · [빠른 시작](#quick-start) · [KryptonSky와 OpenAI Skydive 비교](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="음성으로 쇼핑하기 · 33초"></a>
+  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/kryptonsky.gif" width="640" alt="음성으로 쇼핑하기 · 33초"></a>
 </p>
 
-**“리뷰 좀 보여 줄래?”** Opensky가 분홍색 카메라 페이지에서 리뷰를 하나 찾아, 흰색 모델에 대한 리뷰라고 알려 줍니다.
+**“리뷰 좀 보여 줄래?”** KryptonSky가 분홍색 카메라 페이지에서 리뷰를 하나 찾아, 흰색 모델에 대한 리뷰라고 알려 줍니다.
 
 [연결과 모델 선택](#connections) · [로컬에서 실행하기](#local) · [응답 속도](#latency) · [비용](#costs) · [소스에서 빌드하기](#build-from-source)
 
@@ -22,7 +22,7 @@
 
 ## 다운로드
 
-[Opensky 0.7.0](https://github.com/saadkamal/opensky/releases/tag/v0.7.0) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.7.0/SHA256SUMS) · [Linux / Omarchy](../linux.md)
+[KryptonSky 0.7.0](https://github.com/Kryptoniannn/kryptonsky/releases/tag/v0.7.0) · [SHA-256](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/SHA256SUMS) · [Linux / Omarchy](../linux.md)
 
 **Windows 0.7.0** · [Settings → Preferences → Pointer tolerance → Controller](../commands.md#gamepads-and-pointer-drift)
 
@@ -30,9 +30,9 @@
 
 | OS | 다운로드 | 설치 |
 | --- | --- | --- |
-| macOS · Apple Silicon · 0.7.0 | [DMG](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-mac-arm64.zip) | DMG를 열어 Opensky를 **Applications** 폴더로 끌어다 놓습니다. |
-| Windows · x64 · 0.7.0 | [Setup EXE](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-win-x64.zip) | 설치 파일을 실행합니다. ZIP은 폴더 전체를 압축 해제한 뒤 `Opensky.exe`를 실행합니다. |
-| Linux · x64 · 0.7.0 | [AppImage](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-linux-x64.AppImage) · [tar.gz](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-linux-x64.tar.gz) | AppImage를 사용한다면 `chmod +x Opensky-0.7.0-linux-x64.AppImage && ./Opensky-0.7.0-linux-x64.AppImage`. **tar.gz** · [데스크톱 도구](../linux.md)를 설치하고 압축을 푼 디렉터리에서 `./opensky`를 실행합니다. |
+| macOS · Apple Silicon · 0.7.0 | [DMG](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-mac-arm64.dmg) · [ZIP](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-mac-arm64.zip) | DMG를 열어 KryptonSky를 **Applications** 폴더로 끌어다 놓습니다. |
+| Windows · x64 · 0.7.0 | [Setup EXE](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-win-x64-Setup.exe) · [ZIP](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-win-x64.zip) | 설치 파일을 실행합니다. ZIP은 폴더 전체를 압축 해제한 뒤 `KryptonSky.exe`를 실행합니다. |
+| Linux · x64 · 0.7.0 | [AppImage](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-linux-x64.AppImage) · [tar.gz](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-linux-x64.tar.gz) | AppImage를 사용한다면 `chmod +x KryptonSky-0.7.0-linux-x64.AppImage && ./KryptonSky-0.7.0-linux-x64.AppImage`. **tar.gz** · [데스크톱 도구](../linux.md)를 설치하고 압축을 푼 디렉터리에서 `./opensky`를 실행합니다. |
 
 Mac과 Windows 다운로드 파일은 서명되었습니다. Apple은 Mac 앱과 디스크 이미지도 공증했습니다. Hyprland에서는 디스플레이를 하나만 활성화하세요. X11에는 `xdotool`이 필요합니다.
 
@@ -40,7 +40,7 @@ Mac과 Windows 다운로드 파일은 서명되었습니다. Apple은 Mac 앱과
 
 ## 음성으로 쇼핑하기
 
-저는 Opensky에 JB Hi-Fi에서 분홍색 Instax Mini 13을 찾고 리뷰를 연 다음 카메라를 장바구니에 담아 달라고 요청했습니다. 주문은 하지 않았습니다. 자막이 있는 영상은 33초입니다. Linux에서 ChatGPT와 GPT-6.3 Astra **Fast**로 실행하는 데 73초가 걸렸습니다. 영상에서는 대기 시간을 줄이고 합성 음성과 음악을 넣었습니다. [MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
+저는 KryptonSky에 JB Hi-Fi에서 분홍색 Instax Mini 13을 찾고 리뷰를 연 다음 카메라를 장바구니에 담아 달라고 요청했습니다. 주문은 하지 않았습니다. 자막이 있는 영상은 33초입니다. Linux에서 ChatGPT와 GPT-6.3 Astra **Fast**로 실행하는 데 73초가 걸렸습니다. 영상에서는 대기 시간을 줄이고 합성 음성과 음악을 넣었습니다. [MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
 
 [![음성으로 쇼핑하기](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
 
@@ -56,14 +56,14 @@ Mac과 Windows 다운로드 파일은 서명되었습니다. Apple은 Mac 앱과
 
 1. 음성이나 화면에 관한 질문을 사용하려면 설정에서 **Connection**을 엽니다. Google AI Studio 키가 있으면 기본 모델은 **Gemini 4 Live**입니다. 설정된 서비스나 Codex의 ChatGPT 로그인도 감지합니다. 설정이 없으면 Gemini 4 Live를 먼저 제안합니다. 음성에는 **Voice** 또는 **Live audio + video**가 표시된 모델을 고릅니다.
 2. **Continue → Check all permissions**를 선택합니다. Mac에서는 **Accessibility**와 **Screen Recording**을 허용하고 필요하면 앱을 다시 엽니다. Windows에서 관리자 권한으로 실행된 창은 조작할 수 없습니다. Linux에서는 데스크톱 도구가 있는지 검사합니다. 음성 사용 시 **Microphone**을 허용합니다.
-3. **Start listening** 또는 **Use text only**를 고르고 텍스트 모델은 **Save changes**를 선택합니다. 입력란 아래에서 모델을 확인하고 **Settings → Connection**에서 변경할 수 있습니다. <kbd>Ctrl</kbd> + <kbd>Space</kbd> 또는 트레이의 **Show Opensky**로 명령 막대를 엽니다. 조작 중에는 막대가 화면을 가리지 않습니다. 단축키가 겹치면 **Preferences**를 확인하세요.
+3. **Start listening** 또는 **Use text only**를 고르고 텍스트 모델은 **Save changes**를 선택합니다. 입력란 아래에서 모델을 확인하고 **Settings → Connection**에서 변경할 수 있습니다. <kbd>Ctrl</kbd> + <kbd>Space</kbd> 또는 트레이의 **Show KryptonSky**로 명령 막대를 엽니다. 조작 중에는 막대가 화면을 가리지 않습니다. 단축키가 겹치면 **Preferences**를 확인하세요.
 
-Mac에서 **Settings → Permissions → Microphone → Allow**를 선택하세요. 이전에 권한을 거부했다면 macOS의 **Privacy & Security → Microphone**에서 Opensky를 허용한 뒤 앱을 완전히 종료하고 다시 여세요.
+Mac에서 **Settings → Permissions → Microphone → Allow**를 선택하세요. 이전에 권한을 거부했다면 macOS의 **Privacy & Security → Microphone**에서 KryptonSky를 허용한 뒤 앱을 완전히 종료하고 다시 여세요.
 
 > [!IMPORTANT]
 > 명령 막대나 트레이의 **Stop**으로 세션을 종료합니다. 전역 단축키가 작동하면 <kbd>Esc</kbd>를 눌러 작업을 멈추고 1초 안에 다시 눌러 막대를 숨깁니다. Hyprland에서는 <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>Esc</kbd>에 `opensky --stop`을 연결할 수 있습니다. **Gemini Live와 MiniCPM Live는 말하지 않아도 마이크와 주 화면을 공유합니다.** MiniCPM은 로컬에서 처리합니다. **Listen automatically on launch**를 켜면 실행 즉시 공유가 시작됩니다. 개인 정보가 보이는 창을 닫고 작업을 지켜보세요. 이미 실행한 클릭이나 입력은 **Stop**으로 되돌릴 수 없습니다.
 
-[Opensky · Security](../../SECURITY.md)
+[KryptonSky · Security](../../SECURITY.md)
 
 ### 한국어로 사용하기
 
@@ -77,16 +77,16 @@ macOS에서 예시 데이터로 촬영한 화면입니다. 권한 검사는 운�
 
 | 빠른 시작 | **Settings → Connection** |
 | --- | --- |
-| ![Opensky](../screenshots/command.png) | ![Connection](../screenshots/connect.png) |
+| ![KryptonSky](../screenshots/command.png) | ![Connection](../screenshots/connect.png) |
 | ![Listening](../screenshots/listening.png) | ![Permissions](../screenshots/permissions.png) |
 
 [Gemini Live](../screenshots/gemini.png) · [OpenRouter](../screenshots/openrouter-neon.png) · [Vercel](../screenshots/vercel.png) · [Studio](../screenshots/studio.png) · [MiniCPM](../screenshots/minicpm.png) · [**Preferences**](../screenshots/preferences.png)
 
 <a id="compare"></a>
 
-## Opensky와 OpenAI Skydive 비교
+## KryptonSky와 OpenAI Skydive 비교
 
-| | Opensky | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
+| | KryptonSky | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
 | --- | --- | --- |
 | 다운로드 | [macOS · Windows · Linux](#download) | [ChatGPT · macOS 26+](https://learn.chatgpt.com/docs/features/skydive) |
 | 연결과 모델 선택 | [ChatGPT · Gemini Live · OpenRouter](#connections) · [Ollama · Whisper](#local) | OpenAI · ChatGPT |
@@ -98,7 +98,7 @@ macOS에서 예시 데이터로 촬영한 화면입니다. 권한 검사는 운�
 
 **어떤 요청을 할 수 있나요?** “마이크 음소거 버튼을 가리켜 줘.”
 
-[Opensky vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
+[KryptonSky vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
 
 <a id="connections"></a>
 
@@ -116,14 +116,14 @@ macOS에서 예시 데이터로 촬영한 화면입니다. 권한 검사는 운�
 | MonstarX Studio | Whisper · `127.0.0.1:8080` | [MonstarX Studio](../local.md#monstarx-studio) |
 | MiniCPM Live | MiniCPM-o 4.5 · `127.0.0.1:9060` | [MiniCPM Live](../local.md#minicpm-live) |
 
-**Sign in** 또는 `codex login`으로 로그인하세요. Opensky는 Codex를 준비 상태로 유지합니다. 지원 모델의 **Fast**와 **Ultrafast**는 발화 종료를 판단하는 무음 구간을 360 ms에서 260 ms로 줄이며 사용량 한도를 더 빨리 소진할 수 있습니다. 말하다가 쉬는 편이라면 **Use Codex settings**를 선택하세요. 요청이 실패해도 유료 API로 전환되지 않습니다. 설정에 키를 넣거나 실행 전에 `GEMINI_API_KEY`, `OPENROUTER_API_KEY`, `AI_GATEWAY_API_KEY`, `OPENAI_API_KEY`를 지정하세요. OpenRouter 연결 두 가지는 키를 공유합니다. 서비스를 바꾸면 자동 듣기가 꺼집니다.
+**Sign in** 또는 `codex login`으로 로그인하세요. KryptonSky는 Codex를 준비 상태로 유지합니다. 지원 모델의 **Fast**와 **Ultrafast**는 발화 종료를 판단하는 무음 구간을 360 ms에서 260 ms로 줄이며 사용량 한도를 더 빨리 소진할 수 있습니다. 말하다가 쉬는 편이라면 **Use Codex settings**를 선택하세요. 요청이 실패해도 유료 API로 전환되지 않습니다. 설정에 키를 넣거나 실행 전에 `GEMINI_API_KEY`, `OPENROUTER_API_KEY`, `AI_GATEWAY_API_KEY`, `OPENAI_API_KEY`를 지정하세요. OpenRouter 연결 두 가지는 키를 공유합니다. 서비스를 바꾸면 자동 듣기가 꺼집니다.
 
 <a id="local"></a>
 
 ## 로컬에서 실행하기
 
 - **Ollama.** Ollama를 시작하고 `ollama pull qwen3-vl:2b-instruct`를 실행한 뒤 **Settings → Connection**에서 모델을 고릅니다. 기본 주소는 `127.0.0.1:11434`입니다. 오프라인에서는 Ollama의 클라우드 기능을 끄세요.
-- **MonstarX Studio.** Mac이나 Windows의 Studio에 이미지 입력을 지원하는 모델을 올립니다. 네트워크 공유를 끄고 로컬 API 포트 `8080`을 사용합니다. Opensky에서 **MonstarX Studio**를 선택하고 **Refresh**를 누른 뒤 저장합니다. Studio 0.6.0에서 이미지를 쓰려면 **Memory Saver**를 꺼야 합니다.
+- **MonstarX Studio.** Mac이나 Windows의 Studio에 이미지 입력을 지원하는 모델을 올립니다. 네트워크 공유를 끄고 로컬 API 포트 `8080`을 사용합니다. KryptonSky에서 **MonstarX Studio**를 선택하고 **Refresh**를 누른 뒤 저장합니다. Studio 0.6.0에서 이미지를 쓰려면 **Memory Saver**를 꺼야 합니다.
 - **Whisper.** 아래 명령에는 Node.js 22.18+ 또는 24, CMake, C++ 도구 체인, curl, tar가 필요합니다. 다국어 `base` 모델은 148 MB이며 설치에 `--small`을 추가하면 488 MB 모델을 받습니다. 서버를 켜고 **Refresh**를 눌러 **Whisper ready**를 확인합니다. 받아쓴 문장이 내장 명령과 일치하면 스크린샷과 시각 모델 호출을 생략합니다. 잘못 인식한 명령이 실행될 수 있으니 **Stop**을 누를 수 있도록 가까이에서 시험하세요.
 
 ```sh
@@ -133,7 +133,7 @@ npm run setup:opensky -- whisper
 npm run opensky -- whisper
 ```
 
-- **MiniCPM Live.** Studio 소스 폴더에서 아래 명령을 실행합니다. 모델 파일은 약 6.8 GB입니다. Opensky에서 **MiniCPM Live**를 고르면 변하는 화면에 대해 질문하고 텍스트로 답변을 받을 수 있습니다. 침묵 중에도 초마다 음성과 JPEG를 로컬 서버에 보냅니다. 데스크톱을 조작하려면 시각 모델에 Whisper를 연결하세요. **Stop**은 세션을 종료하며 `--memory-saver`를 사용했으면 모델도 해제합니다. 터미널 서버는 <kbd>Ctrl</kbd> + <kbd>C</kbd>로 끝냅니다.
+- **MiniCPM Live.** Studio 소스 폴더에서 아래 명령을 실행합니다. 모델 파일은 약 6.8 GB입니다. KryptonSky에서 **MiniCPM Live**를 고르면 변하는 화면에 대해 질문하고 텍스트로 답변을 받을 수 있습니다. 침묵 중에도 초마다 음성과 JPEG를 로컬 서버에 보냅니다. 데스크톱을 조작하려면 시각 모델에 Whisper를 연결하세요. **Stop**은 세션을 종료하며 `--memory-saver`를 사용했으면 모델도 해제합니다. 터미널 서버는 <kbd>Ctrl</kbd> + <kbd>C</kbd>로 끝냅니다.
 
 ```sh
 npm run setup:opensky -- minicpm
@@ -148,7 +148,7 @@ npm run opensky -- minicpm --memory-saver
 
 앱이 화면을 캡처하는 시점, 여러 모델이 같은 체크박스를 놓친 이유, 실시간 오디오와 영상을 시험하며 알아낸 내용을 글로 정리했습니다. [개발 이야기](https://saadkamal.github.io/opensky/inside-opensky/)
 
-Skydive는 작업 중에도 화면과 소리를 관찰합니다. 제작 당시 저는 OpenAI의 전체 데스크톱 세션용 공개 API를 찾지 못했습니다. Gemini Live는 작업 중에도 오디오와 화면을 전송하지만 영상은 초당 한 프레임이어서 변화가 도착하는 데 최대 약 1초가 걸립니다. Opensky는 먼저 내장 명령을 확인하고 필요한 경우에만 화면을 캡처합니다.
+Skydive는 작업 중에도 화면과 소리를 관찰합니다. 제작 당시 저는 OpenAI의 전체 데스크톱 세션용 공개 API를 찾지 못했습니다. Gemini Live는 작업 중에도 오디오와 화면을 전송하지만 영상은 초당 한 프레임이어서 변화가 도착하는 데 최대 약 1초가 걸립니다. KryptonSky는 먼저 내장 명령을 확인하고 필요한 경우에만 화면을 캡처합니다.
 
 모의 화면을 발화 도중 파란색에서 빨간색으로 바꿨을 때 두 모델이 각각 네 번 모두 빨간색을 골랐습니다. Gemini 4 Live의 연결 중앙값은 0.83초, 발화 종료부터 첫 동작 요청까지 1.31초입니다. Gemini 3.8 Live의 경우 3.47초, 1.16초입니다. 합성 음성과 실제 API를 사용했으며 클릭과 입력 이전에 계측을 마쳤습니다. Skydive의 클릭 속도와는 다른 지표입니다.
 
@@ -170,7 +170,7 @@ MiniCPM Live는 예열된 여섯 차례에 화면의 새 색을 맞혔습니다.
 
 ## 비용
 
-Opensky는 무료입니다. 내장 명령과 로컬 모델에는 API 비용이 없으며 ChatGPT는 Codex 한도를 사용합니다. 표는 한 시간에 6초짜리 음성 명령 30개, 명령당 동작과 후속 응답 각각 하나, 세 명령마다 새 세션을 가정한 미국 달러 예상치입니다. Gemini Live의 두 행은 명령 수가 같고 화면과 음성을 공유해 둔 시간이 다릅니다.
+KryptonSky는 무료입니다. 내장 명령과 로컬 모델에는 API 비용이 없으며 ChatGPT는 Codex 한도를 사용합니다. 표는 한 시간에 6초짜리 음성 명령 30개, 명령당 동작과 후속 응답 각각 하나, 세 명령마다 새 세션을 가정한 미국 달러 예상치입니다. Gemini Live의 두 행은 명령 수가 같고 화면과 음성을 공유해 둔 시간이 다릅니다.
 
 | API | 1 h | 5 h | 8 h |
 | --- | --- | --- | --- |
@@ -197,7 +197,7 @@ Opensky는 무료입니다. 내장 명령과 로컬 모델에는 API 비용이 �
 
 클릭이 빗나가면 빈 문서에서 포인터와 화면 배율을 확인하세요. Hyprland는 `grim`, `wtype`, `wlrctl`, XWayland가 필요합니다. 다른 Wayland 환경은 데스크톱 제어를 지원하지 않습니다. Linux에서 트레이 아이콘에는 상태 알림 호스트, 키 저장에는 Secret Service 또는 KWallet이 필요합니다. 모델 목록이 비면 서버를 시작한 후 **Refresh**, **Text only**가 뜨면 Whisper를 확인합니다. Omarchy에서는 먼저 중지 단축키를 시험하고 일반 사용자로 실행하세요.
 
-[Linux / Omarchy](../linux.md) · [`opensky.lua`](../../packaging/omarchy/opensky.lua) · [GitHub Issues](https://github.com/saadkamal/opensky/issues/new?template=bug.yml)
+[Linux / Omarchy](../linux.md) · [`opensky.lua`](../../packaging/omarchy/opensky.lua) · [GitHub Issues](https://github.com/Kryptoniannn/kryptonsky/issues/new?template=bug.yml)
 
 <a id="build-from-source"></a>
 
@@ -208,7 +208,7 @@ Codex의 [GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-a
 Node.js 24와 npm을 사용합니다. Linux에서는 먼저 [데스크톱 도구](../linux.md)를 설치합니다.
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
+git clone https://github.com/Kryptoniannn/kryptonsky.git
 cd opensky
 npm ci
 npm start
@@ -218,6 +218,6 @@ npm start
 
 [CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/`](../../app/) · [MIT](../../LICENSE)
 
-Opensky는 독립 프로젝트로 [MIT 라이선스](../../LICENSE)에 따라 사용, 수정, 포크할 수 있습니다. Opensky 전용 계정과 비공개 백엔드는 필요 없습니다. 외부 모델과 도구, 서비스에는 자체 약관이 적용됩니다. [벤치마크 참여자](../../demo/README.md#credits).
+KryptonSky는 독립 프로젝트로 [MIT 라이선스](../../LICENSE)에 따라 사용, 수정, 포크할 수 있습니다. KryptonSky 전용 계정과 비공개 백엔드는 필요 없습니다. 외부 모델과 도구, 서비스에는 자체 약관이 적용됩니다. [벤치마크 참여자](../../demo/README.md#credits).
 
 © 2026 Saad Kamal

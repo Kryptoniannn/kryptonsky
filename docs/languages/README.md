@@ -1,12 +1,12 @@
-[← Opensky](../../README.md) · [Download](https://github.com/saadkamal/opensky/releases/latest) · [Watch the demo](https://saadkamal.github.io/opensky/#demo)
+[← KryptonSky](../../README.md) · [Download](https://github.com/Kryptoniannn/kryptonsky/releases/latest) · [Watch the demo](https://saadkamal.github.io/opensky/#demo)
 
-# Opensky in your language
+# KryptonSky in your language
 
-Choose one of 74 translated READMEs below, or [read in English](../../README.md). Each guide explains what Opensky spotted in the shopping demo, compares Opensky with OpenAI Skydive and shows you how to try two commands without an account.
+Choose one of 74 translated READMEs below, or [read in English](../../README.md). Each guide explains what KryptonSky spotted in the shopping demo, compares KryptonSky with OpenAI Skydive and shows you how to try two commands without an account.
 
 You’ll also find downloads, permissions, offline voice setup, model choices, costs, latency, troubleshooting and build instructions. Setting names match the English interface.
 
-[Watch the Linux demo](https://saadkamal.github.io/opensky/#stargazing) · [Local commands](../commands.md) · [Report a problem](https://github.com/saadkamal/opensky/issues/new?template=bug.yml)
+[Watch the Linux demo](https://saadkamal.github.io/opensky/#stargazing) · [Local commands](../commands.md) · [Report a problem](https://github.com/Kryptoniannn/kryptonsky/issues/new?template=bug.yml)
 
 [العربية](ar.md) · [বাংলা](bn.md) · [简体中文](zh.md) · [Deutsch](de.md) · [Español](es.md) · [Français](fr.md) · [हिन्दी](hi.md) · [日本語](ja.md) · [Kiswahili](sw.md) · [Português](pt.md) · [Русский](ru.md) · [اردو](ur.md)
 
@@ -93,7 +93,7 @@ In [the current downloads](../../README.md#download), go to **Settings → Conne
 
 - You can type a request in any language your model understands. The picker sets a preference for replies. It doesn’t install a language pack.
 - For [local speech](../local.md#add-voice-with-whisper), install multilingual Whisper. A model with `.en` in its name only recognizes English. Each cloud model has its own voice coverage.
-- The [shortcut list](../../app/phrases.json) contains the exact phrases Opensky can handle without a vision model. Type a matching phrase to try it offline. In a local Whisper session the same shortcut runs after transcription.
+- The [shortcut list](../../app/phrases.json) contains the exact phrases KryptonSky can handle without a vision model. Type a matching phrase to try it offline. In a local Whisper session the same shortcut runs after transcription.
 
 ## Help with translations
 

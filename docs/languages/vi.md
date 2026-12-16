@@ -1,20 +1,20 @@
 [← Ngôn ngữ](README.md) · Tiếng Việt · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../banner.png" width="600" alt="Opensky"></a>
+  <a href="https://saadkamal.github.io/opensky/"><img src="../banner.png" width="600" alt="KryptonSky"></a>
 </p>
 
-# Opensky — Lựa chọn mã nguồn mở tốt nhất thay thế OpenAI Skydive
+# KryptonSky — Lựa chọn mã nguồn mở tốt nhất thay thế OpenAI Skydive
 
-**Opensky là trợ lý AI miễn phí cho macOS, Windows và Linux.** Hãy nói hoặc gõ yêu cầu để Opensky mở ứng dụng, nhấp nút và nhập văn bản trong nhiều cửa sổ. Dùng [ChatGPT](#connections) qua Codex hoặc chọn [Gemini Live](#connections). Bạn có thể làm việc ngoại tuyến với [Ollama](#local) và [Whisper](#local).
+**KryptonSky là trợ lý AI miễn phí cho macOS, Windows và Linux.** Hãy nói hoặc gõ yêu cầu để KryptonSky mở ứng dụng, nhấp nút và nhập văn bản trong nhiều cửa sổ. Dùng [ChatGPT](#connections) qua Codex hoặc chọn [Gemini Live](#connections). Bạn có thể làm việc ngoại tuyến với [Ollama](#local) và [Whisper](#local).
 
-**[Tải xuống](#download)** · [Mua sắm bằng giọng nói · 33 s](https://saadkamal.github.io/opensky/#demo) · [Bắt đầu nhanh](#quick-start) · [So sánh Opensky và OpenAI Skydive](#compare)
+**[Tải xuống](#download)** · [Mua sắm bằng giọng nói · 33 s](https://saadkamal.github.io/opensky/#demo) · [Bắt đầu nhanh](#quick-start) · [So sánh KryptonSky và OpenAI Skydive](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="Mua sắm bằng giọng nói · 33 s"></a>
+  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/kryptonsky.gif" width="640" alt="Mua sắm bằng giọng nói · 33 s"></a>
 </p>
 
-**“Cho mình xem các bài đánh giá được không?”** Opensky tìm thấy một bài đánh giá duy nhất trên trang máy ảnh màu hồng và nhận ra bài đó nói về phiên bản màu trắng.
+**“Cho mình xem các bài đánh giá được không?”** KryptonSky tìm thấy một bài đánh giá duy nhất trên trang máy ảnh màu hồng và nhận ra bài đó nói về phiên bản màu trắng.
 
 [Chọn kết nối và mô hình](#connections) · [Chạy trên máy cá nhân](#local) · [Tốc độ phản hồi](#latency) · [Chi phí](#costs) · [Biên dịch từ mã nguồn](#build-from-source)
 
@@ -22,7 +22,7 @@
 
 ## Tải xuống
 
-[Opensky 0.7.0](https://github.com/saadkamal/opensky/releases/tag/v0.7.0) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.7.0/SHA256SUMS) · [Linux / Omarchy](../linux.md)
+[KryptonSky 0.7.0](https://github.com/Kryptoniannn/kryptonsky/releases/tag/v0.7.0) · [SHA-256](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/SHA256SUMS) · [Linux / Omarchy](../linux.md)
 
 **Windows 0.7.0** · [Settings → Preferences → Pointer tolerance → Controller](../commands.md#gamepads-and-pointer-drift)
 
@@ -30,9 +30,9 @@ Kiểm tra qua **Settings → Preferences → Check for Updates** hoặc khay h�
 
 | OS | Tải xuống | Cài đặt |
 | --- | --- | --- |
-| macOS · Apple Silicon · 0.7.0 | [DMG](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-mac-arm64.zip) | Mở DMG rồi kéo Opensky vào thư mục **Applications**. |
-| Windows · x64 · 0.7.0 | [Setup EXE](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-win-x64.zip) | Chạy trình cài đặt. Nếu dùng ZIP, giải nén toàn bộ thư mục rồi mở `Opensky.exe`. |
-| Linux · x64 · 0.7.0 | [AppImage](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-linux-x64.AppImage) · [tar.gz](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-linux-x64.tar.gz) | Với AppImage, chạy `chmod +x Opensky-0.7.0-linux-x64.AppImage && ./Opensky-0.7.0-linux-x64.AppImage`. **tar.gz** · Cài [công cụ màn hình nền](../linux.md), giải nén rồi chạy `./opensky`. |
+| macOS · Apple Silicon · 0.7.0 | [DMG](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-mac-arm64.dmg) · [ZIP](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-mac-arm64.zip) | Mở DMG rồi kéo KryptonSky vào thư mục **Applications**. |
+| Windows · x64 · 0.7.0 | [Setup EXE](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-win-x64-Setup.exe) · [ZIP](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-win-x64.zip) | Chạy trình cài đặt. Nếu dùng ZIP, giải nén toàn bộ thư mục rồi mở `KryptonSky.exe`. |
+| Linux · x64 · 0.7.0 | [AppImage](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-linux-x64.AppImage) · [tar.gz](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-linux-x64.tar.gz) | Với AppImage, chạy `chmod +x KryptonSky-0.7.0-linux-x64.AppImage && ./KryptonSky-0.7.0-linux-x64.AppImage`. **tar.gz** · Cài [công cụ màn hình nền](../linux.md), giải nén rồi chạy `./opensky`. |
 
 Gói tải cho Mac và Windows đã được ký số. Apple đã công chứng ứng dụng và ảnh đĩa Mac. Khi dùng Omarchy / Hyprland, chỉ bật một màn hình. X11 dùng `xdotool`.
 
@@ -40,7 +40,7 @@ Gói tải cho Mac và Windows đã được ký số. Apple đã công chứng 
 
 ## Mua sắm bằng giọng nói
 
-Tôi nhờ Opensky tìm máy ảnh Instax Mini 13 màu hồng trên JB Hi-Fi, mở phần đánh giá rồi thêm vào giỏ hàng. Phiên làm việc dừng trước khi mua. Video có phụ đề dài 33 giây. Lần chạy trên Linux với ChatGPT và GPT-6.3 Astra **Fast** mất 73 giây. Tôi cắt bớt thời gian chờ và thêm giọng đọc tổng hợp cùng nhạc. [MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
+Tôi nhờ KryptonSky tìm máy ảnh Instax Mini 13 màu hồng trên JB Hi-Fi, mở phần đánh giá rồi thêm vào giỏ hàng. Phiên làm việc dừng trước khi mua. Video có phụ đề dài 33 giây. Lần chạy trên Linux với ChatGPT và GPT-6.3 Astra **Fast** mất 73 giây. Tôi cắt bớt thời gian chờ và thêm giọng đọc tổng hợp cùng nhạc. [MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
 
 [![Mua sắm bằng giọng nói](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
 
@@ -54,16 +54,16 @@ Tôi nhờ Opensky tìm máy ảnh Instax Mini 13 màu hồng trên JB Hi-Fi, m�
 
 Chọn **Skip for now** để thử khi chưa có tài khoản. Gõ `label Xin chào` rồi nhấn <kbd>Enter</kbd>. Nhãn sẽ hiện trên màn hình trong chốc lát. Nhập `open downloads` để mở thư mục tải xuống.
 
-1. Để dùng giọng nói hoặc hỏi về màn hình, mở **Connection**. Nếu có khóa Google AI Studio, mặc định dùng **Gemini 4 Live**. Opensky cũng nhận biết nhà cung cấp đã cấu hình hoặc tài khoản ChatGPT đã đăng nhập trong Codex. Chọn mô hình có **Voice** hoặc **Live audio + video** nếu muốn nói.
+1. Để dùng giọng nói hoặc hỏi về màn hình, mở **Connection**. Nếu có khóa Google AI Studio, mặc định dùng **Gemini 4 Live**. KryptonSky cũng nhận biết nhà cung cấp đã cấu hình hoặc tài khoản ChatGPT đã đăng nhập trong Codex. Chọn mô hình có **Voice** hoặc **Live audio + video** nếu muốn nói.
 2. Chọn **Continue → Check all permissions**. Trên Mac cấp quyền **Accessibility** và **Screen Recording**, rồi mở lại ứng dụng nếu được yêu cầu. Trên Windows, ứng dụng không điều khiển được cửa sổ chạy với quyền quản trị. Trên Linux, ứng dụng kiểm tra các công cụ màn hình nền. Cho phép **Microphone** để dùng giọng nói.
-3. Chọn **Start listening** hoặc **Use text only**. Với mô hình văn bản, chọn **Save changes**. Mô hình hiện dưới ô nhập, có thể đổi ở **Settings → Connection**. Nhấn <kbd>Ctrl</kbd> + <kbd>Space</kbd> hoặc chọn **Show Opensky** từ khay hệ thống. Thanh lệnh tránh sang một bên khi làm việc. Nếu trùng phím tắt, hãy xem **Preferences**.
+3. Chọn **Start listening** hoặc **Use text only**. Với mô hình văn bản, chọn **Save changes**. Mô hình hiện dưới ô nhập, có thể đổi ở **Settings → Connection**. Nhấn <kbd>Ctrl</kbd> + <kbd>Space</kbd> hoặc chọn **Show KryptonSky** từ khay hệ thống. Thanh lệnh tránh sang một bên khi làm việc. Nếu trùng phím tắt, hãy xem **Preferences**.
 
-Trên Mac, chọn **Settings → Permissions → Microphone → Allow**. Nếu đã từ chối quyền, cho phép Opensky trong **Privacy & Security → Microphone** của macOS, rồi thoát hẳn ứng dụng và mở lại.
+Trên Mac, chọn **Settings → Permissions → Microphone → Allow**. Nếu đã từ chối quyền, cho phép KryptonSky trong **Privacy & Security → Microphone** của macOS, rồi thoát hẳn ứng dụng và mở lại.
 
 > [!IMPORTANT]
 > Chọn **Stop** trên thanh lệnh hoặc khay để kết thúc phiên. Khi có phím tắt toàn cục, nhấn <kbd>Esc</kbd> để dừng, sau đó nhấn lại trong vòng một giây để ẩn thanh. Trên Hyprland, đặt `opensky --stop` cho <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>Esc</kbd>. **Gemini Live và MiniCPM Live tiếp tục chia sẻ mic và màn hình chính cả lúc im lặng.** MiniCPM xử lý trên máy. **Listen automatically on launch** bắt đầu chia sẻ ngay khi mở ứng dụng. Hãy đóng các cửa sổ riêng tư và theo dõi thao tác. **Stop** không hoàn tác những gì đã xảy ra.
 
-[Opensky · Security](../../SECURITY.md)
+[KryptonSky · Security](../../SECURITY.md)
 
 ### Dùng tiếng Việt
 
@@ -71,22 +71,22 @@ Mở **Settings → Connection → Language**. Giữ **Automatic** để đổi 
 
 [**Language**](../screenshots/languages.png) · [Whisper](../local.md#add-voice-with-whisper) · [`phrases.json`](../../app/phrases.json)
 
-## Giao diện Opensky
+## Giao diện KryptonSky
 
 Ảnh chụp trên macOS dùng dữ liệu mẫu. Kiểm tra quyền thay đổi tùy hệ điều hành. Vào **Preferences** để đổi phím tắt, tốc độ chuột và chỉ dẫn tùy chỉnh.
 
 | Bắt đầu nhanh | **Settings → Connection** |
 | --- | --- |
-| ![Opensky](../screenshots/command.png) | ![Connection](../screenshots/connect.png) |
+| ![KryptonSky](../screenshots/command.png) | ![Connection](../screenshots/connect.png) |
 | ![Listening](../screenshots/listening.png) | ![Permissions](../screenshots/permissions.png) |
 
 [Gemini Live](../screenshots/gemini.png) · [OpenRouter](../screenshots/openrouter-neon.png) · [Vercel](../screenshots/vercel.png) · [Studio](../screenshots/studio.png) · [MiniCPM](../screenshots/minicpm.png) · [**Preferences**](../screenshots/preferences.png)
 
 <a id="compare"></a>
 
-## So sánh Opensky và OpenAI Skydive
+## So sánh KryptonSky và OpenAI Skydive
 
-| | Opensky | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
+| | KryptonSky | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
 | --- | --- | --- |
 | Tải xuống | [macOS · Windows · Linux](#download) | [ChatGPT · macOS 26+](https://learn.chatgpt.com/docs/features/skydive) |
 | Chọn kết nối và mô hình | [ChatGPT · Gemini Live · OpenRouter](#connections) · [Ollama · Whisper](#local) | OpenAI · ChatGPT |
@@ -96,9 +96,9 @@ Mở **Settings → Connection → Language**. Giữ **Automatic** để đổi 
 
 **Tôi có thể điều khiển bằng giọng nói khi không có mạng không?** Có. Tải một mô hình hiểu hình ảnh và phiên bản Whisper đa ngôn ngữ. Chạy cả hai trên máy tính của bạn và tắt các tính năng đám mây của Ollama. [Chạy trên máy cá nhân](#local)
 
-**Tôi có thể yêu cầu Opensky làm gì?** “Chỉ cho tôi nút tắt mic.”
+**Tôi có thể yêu cầu KryptonSky làm gì?** “Chỉ cho tôi nút tắt mic.”
 
-[Opensky vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
+[KryptonSky vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
 
 <a id="connections"></a>
 
@@ -106,7 +106,7 @@ Mở **Settings → Connection → Language**. Giữ **Automatic** để đổi 
 
 | **Settings → Connection** | Chọn kết nối và mô hình | API / CLI |
 | --- | --- | --- |
-| ChatGPT · Codex | Đăng nhập ChatGPT qua Codex. Khi bạn ngừng nói, Opensky gửi đoạn ghi âm và ảnh màn hình. Chọn mô hình **Voice** nếu dùng mic. | [Codex CLI](https://developers.openai.com/codex/cli/) |
+| ChatGPT · Codex | Đăng nhập ChatGPT qua Codex. Khi bạn ngừng nói, KryptonSky gửi đoạn ghi âm và ảnh màn hình. Chọn mô hình **Voice** nếu dùng mic. | [Codex CLI](https://developers.openai.com/codex/cli/) |
 | Gemini Live · Google AI Studio | Truyền liên tục âm thanh và cập nhật màn hình, mặc định `gemini-4-live`. Chế độ văn bản chỉ gửi ảnh khi cần. | [Google AI Studio](https://aistudio.google.com/apikey) |
 | Gemini Live · OpenRouter | `google/gemini-3.8-live` · realtime alpha | [OpenRouter](https://openrouter.ai/settings/keys) |
 | OpenAI API · Realtime | Mặc định `gpt-realtime-2.1`, có thể thử mini cho lệnh ngắn. Gửi ảnh khi bạn bắt đầu nói và gửi ảnh mới nếu màn hình đổi lúc bạn ngừng. Tính phí riêng với ChatGPT. | [OpenAI API](https://platform.openai.com/api-keys) |
@@ -116,15 +116,15 @@ Mở **Settings → Connection → Language**. Giữ **Automatic** để đổi 
 | MonstarX Studio | Whisper · `127.0.0.1:8080` | [MonstarX Studio](../local.md#monstarx-studio) |
 | MiniCPM Live | MiniCPM-o 4.5 · `127.0.0.1:9060` | [MiniCPM Live](../local.md#minicpm-live) |
 
-Dùng **Sign in** hoặc `codex login`. Opensky giữ Codex sẵn sàng. Với mô hình hỗ trợ, **Fast** và **Ultrafast** giảm khoảng lặng kết thúc từ 360 ms xuống 260 ms và có thể tốn hạn mức hơn. Chọn **Use Codex settings** nếu hay ngừng giữa câu. Lỗi yêu cầu không tự chuyển sang tính phí API. Dán khóa vào cài đặt hoặc đặt `GEMINI_API_KEY`, `OPENROUTER_API_KEY`, `AI_GATEWAY_API_KEY`, hoặc `OPENAI_API_KEY` trước khi chạy. Hai kết nối OpenRouter dùng chung khóa. Đổi nhà cung cấp sẽ tắt nghe tự động.
+Dùng **Sign in** hoặc `codex login`. KryptonSky giữ Codex sẵn sàng. Với mô hình hỗ trợ, **Fast** và **Ultrafast** giảm khoảng lặng kết thúc từ 360 ms xuống 260 ms và có thể tốn hạn mức hơn. Chọn **Use Codex settings** nếu hay ngừng giữa câu. Lỗi yêu cầu không tự chuyển sang tính phí API. Dán khóa vào cài đặt hoặc đặt `GEMINI_API_KEY`, `OPENROUTER_API_KEY`, `AI_GATEWAY_API_KEY`, hoặc `OPENAI_API_KEY` trước khi chạy. Hai kết nối OpenRouter dùng chung khóa. Đổi nhà cung cấp sẽ tắt nghe tự động.
 
 <a id="local"></a>
 
 ## Chạy trên máy cá nhân
 
 - **Ollama.** Khởi động Ollama, chạy `ollama pull qwen3-vl:2b-instruct` rồi chọn mô hình trong **Settings → Connection**. Địa chỉ mặc định `127.0.0.1:11434`. Tắt tính năng đám mây của Ollama để dùng ngoại tuyến.
-- **MonstarX Studio.** Nạp mô hình hỗ trợ ảnh trong Studio trên Mac hoặc Windows. Tắt chia sẻ mạng và dùng API cục bộ ở cổng `8080`. Trong Opensky chọn **MonstarX Studio**, nhấn **Refresh** và lưu. Tắt **Memory Saver** trong Studio 0.6.0 nếu cần xử lý ảnh.
-- **Whisper.** Các lệnh dưới đây cần Node.js 22.18+ hoặc 24, CMake, bộ công cụ C++, curl và tar. Mô hình `base` đa ngôn ngữ 148 MB, thêm `--small` lúc thiết lập để tải mô hình 488 MB. Khởi động máy chủ, nhấn **Refresh** và tìm **Whisper ready**. Nếu bản chép lời khớp lệnh có sẵn, Opensky bỏ qua ảnh và mô hình thị giác. Whisper có thể nghe nhầm và thực hiện lệnh, nên hãy sẵn sàng nhấn **Stop**.
+- **MonstarX Studio.** Nạp mô hình hỗ trợ ảnh trong Studio trên Mac hoặc Windows. Tắt chia sẻ mạng và dùng API cục bộ ở cổng `8080`. Trong KryptonSky chọn **MonstarX Studio**, nhấn **Refresh** và lưu. Tắt **Memory Saver** trong Studio 0.6.0 nếu cần xử lý ảnh.
+- **Whisper.** Các lệnh dưới đây cần Node.js 22.18+ hoặc 24, CMake, bộ công cụ C++, curl và tar. Mô hình `base` đa ngôn ngữ 148 MB, thêm `--small` lúc thiết lập để tải mô hình 488 MB. Khởi động máy chủ, nhấn **Refresh** và tìm **Whisper ready**. Nếu bản chép lời khớp lệnh có sẵn, KryptonSky bỏ qua ảnh và mô hình thị giác. Whisper có thể nghe nhầm và thực hiện lệnh, nên hãy sẵn sàng nhấn **Stop**.
 
 ```sh
 git clone https://github.com/saadkamal/monstarx-studio.git
@@ -148,7 +148,7 @@ npm run opensky -- minicpm --memory-saver
 
 Tôi viết về cách ứng dụng quyết định lúc nào cần chụp màn hình, vì sao nhiều mô hình bỏ sót cùng một ô chọn, và những gì tôi học được khi thử âm thanh và video trực tiếp. [Bài viết kỹ thuật](https://saadkamal.github.io/opensky/inside-opensky/)
 
-Skydive vẫn nhìn và nghe trong lúc thao tác. Tôi chưa tìm được API công khai của OpenAI cho phiên điều khiển toàn bộ màn hình nền. Gemini Live vẫn gửi cập nhật nhưng bị giới hạn một khung hình mỗi giây. Opensky kiểm tra lệnh có sẵn trước và chỉ chụp màn hình khi cần.
+Skydive vẫn nhìn và nghe trong lúc thao tác. Tôi chưa tìm được API công khai của OpenAI cho phiên điều khiển toàn bộ màn hình nền. Gemini Live vẫn gửi cập nhật nhưng bị giới hạn một khung hình mỗi giây. KryptonSky kiểm tra lệnh có sẵn trước và chỉ chụp màn hình khi cần.
 
 Trong thử nghiệm, màn hình mô phỏng chuyển từ xanh sang đỏ giữa câu nói. Cả tám lần đều nhận đúng màu đỏ. Trung vị để kết nối Gemini 4 Live và Gemini 3.8 Live lần lượt 0,83 và 3,47 giây. Từ cuối câu nói đến yêu cầu thao tác đầu tiên là 1,31 và 1,16 giây. Dùng giọng tổng hợp và API thật, dừng đồng hồ trước lúc nhấp hoặc gõ.
 
@@ -170,7 +170,7 @@ MiniCPM Live nhận ra màu mới cả sáu lần chạy khi mô hình đã sẵ
 
 ## Chi phí
 
-Opensky miễn phí. Lệnh sẵn có và mô hình cục bộ không mất phí API. ChatGPT dùng hạn mức Codex. Ước tính bằng USD, với 30 lệnh thoại 6 giây mỗi giờ, một thao tác và một phản hồi tiếp theo mỗi lệnh, mở phiên mới sau mỗi ba lệnh. Hai hàng Gemini Live có cùng số lệnh nhưng khác thời lượng chia sẻ.
+KryptonSky miễn phí. Lệnh sẵn có và mô hình cục bộ không mất phí API. ChatGPT dùng hạn mức Codex. Ước tính bằng USD, với 30 lệnh thoại 6 giây mỗi giờ, một thao tác và một phản hồi tiếp theo mỗi lệnh, mở phiên mới sau mỗi ba lệnh. Hai hàng Gemini Live có cùng số lệnh nhưng khác thời lượng chia sẻ.
 
 | API | 1 h | 5 h | 8 h |
 | --- | --- | --- | --- |
@@ -197,7 +197,7 @@ Thử thêm `next tab`, `zoom in`, `open downloads`, `select all` và `bold the 
 
 Nếu nhấp sai vị trí, kiểm tra tỷ lệ hiển thị và tiêu điểm bằng tài liệu trống. Hyprland cần XWayland, `grim`, `wtype` và `wlrctl`. Các môi trường Wayland khác chưa điều khiển được. Trên Linux, biểu tượng khay cần dịch vụ thông báo trạng thái, còn lưu khóa cần Secret Service hoặc KWallet. Nếu danh sách mô hình trống, khởi động máy chủ và nhấn **Refresh**. Thấy **Text only** thì kiểm tra Whisper. Hãy thử phím tắt dừng trên Omarchy và chạy bằng tài khoản thường.
 
-[Linux / Omarchy](../linux.md) · [`opensky.lua`](../../packaging/omarchy/opensky.lua) · [GitHub Issues](https://github.com/saadkamal/opensky/issues/new?template=bug.yml)
+[Linux / Omarchy](../linux.md) · [`opensky.lua`](../../packaging/omarchy/opensky.lua) · [GitHub Issues](https://github.com/Kryptoniannn/kryptonsky/issues/new?template=bug.yml)
 
 <a id="build-from-source"></a>
 
@@ -208,7 +208,7 @@ Tôi dùng [GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3
 Dùng Node.js 24 và npm. Cài [công cụ màn hình nền](../linux.md) trước nếu dùng Linux.
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
+git clone https://github.com/Kryptoniannn/kryptonsky.git
 cd opensky
 npm ci
 npm start
@@ -218,6 +218,6 @@ npm start
 
 [CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/`](../../app/) · [MIT](../../LICENSE)
 
-Opensky là dự án độc lập theo [giấy phép MIT](../../LICENSE), cho phép sử dụng, sửa đổi và tạo bản fork. Không cần tài khoản Opensky hoặc máy chủ riêng. Mô hình và dịch vụ bên thứ ba có điều khoản riêng. [Ghi công kiểm thử](../../demo/README.md#credits).
+KryptonSky là dự án độc lập theo [giấy phép MIT](../../LICENSE), cho phép sử dụng, sửa đổi và tạo bản fork. Không cần tài khoản KryptonSky hoặc máy chủ riêng. Mô hình và dịch vụ bên thứ ba có điều khoản riêng. [Ghi công kiểm thử](../../demo/README.md#credits).
 
 © 2026 Saad Kamal

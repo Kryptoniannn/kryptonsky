@@ -55,7 +55,7 @@ function waylandCommands(env, exec) {
       pid <= 0 ||
       (niri && window.is_focused !== true)
     )
-      throw Error("Focus a window before opening Opensky.");
+      throw Error("Focus a window before opening KryptonSky.");
     return { id, pid };
   }
 
@@ -68,7 +68,7 @@ function waylandCommands(env, exec) {
       throw Error("Use one active display on niri or Sway.");
     const { id, pid } = await active(signal);
     if (pid === process.pid)
-      throw Error("Focus a window before opening Opensky.");
+      throw Error("Focus a window before opening KryptonSky.");
     return { output, id, pid };
   }
 

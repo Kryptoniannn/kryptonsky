@@ -191,7 +191,9 @@ let customRoot = "";
 function updateCustomRoot() {
   const cred = prefs.credentials.custom;
   let root = "";
-  let hint = tr("Use HTTPS or a local server. Opensky adds /chat/completions.");
+  let hint = tr(
+    "Use HTTPS or a local server. KryptonSky adds /chat/completions.",
+  );
   try {
     root = normalizeBaseUrl($("baseUrl").value);
   } catch (error) {
@@ -245,7 +247,7 @@ function refreshVoice() {
       )
     : selected() === "minicpm"
       ? tr(
-          "Starts streaming mic audio and screen images to the local MiniCPM server when Opensky opens.",
+          "Starts streaming mic audio and screen images to the local MiniCPM server when KryptonSky opens.",
         )
       : usesWhisper()
         ? tr(
@@ -253,7 +255,7 @@ function refreshVoice() {
           )
         : live
           ? tr(
-              "Opening Opensky will stream your mic and primary screen to {provider} until you stop. API charges may apply.",
+              "Opening KryptonSky will stream your mic and primary screen to {provider} until you stop. API charges may apply.",
               {
                 provider:
                   selected() === "gemini"
@@ -263,10 +265,10 @@ function refreshVoice() {
             )
           : selected() === "api"
             ? tr(
-                "Starts streaming microphone audio to OpenAI when Opensky opens.",
+                "Starts streaming microphone audio to OpenAI when KryptonSky opens.",
               )
             : tr(
-                "Starts the microphone when Opensky opens. Spoken commands and screen images go to {provider}.",
+                "Starts the microphone when KryptonSky opens. Spoken commands and screen images go to {provider}.",
                 { provider: names[selected()] },
               );
   buttons();
@@ -614,7 +616,7 @@ async function checkPermission(name) {
         error: message(e),
       }) +
         (prefs.platform === "darwin"
-          ? tr(" After granting access, quit and reopen Opensky.")
+          ? tr(" After granting access, quit and reopen KryptonSky.")
           : ""),
     );
   }
@@ -683,14 +685,14 @@ async function openSettings(saved, reconnect = false) {
   tested.clear();
   first = !prefs.onboarded;
   $("title").textContent = first
-    ? tr("Welcome to Opensky")
-    : tr("Opensky settings");
+    ? tr("Welcome to KryptonSky")
+    : tr("KryptonSky settings");
   $("subtitle").textContent = first
     ? tr("Choose a connection, then check access.")
     : tr("Manage your connection and desktop access.");
   $("command").hidden = $("identity").hidden = true;
   $("settings").hidden = false;
-  $("quit").textContent = tr("Quit Opensky");
+  $("quit").textContent = tr("Quit KryptonSky");
   $("shortcut").textContent = prefs.shortcut;
   $("startAtLogin").checked = !!prefs.startAtLogin;
   $("startAtLogin").disabled =
@@ -699,7 +701,7 @@ async function openSettings(saved, reconnect = false) {
   $("loginError").hidden = !prefs.startAtLoginError;
   $("loginError").textContent = prefs.startAtLoginError || "";
   $("pointerMode").value = prefs.pointerMode;
-  $("appVersion").textContent = "Opensky " + prefs.version;
+  $("appVersion").textContent = "KryptonSky " + prefs.version;
   $("updateRow").hidden = !prefs.packaged;
   $("automaticUpdates").checked = prefs.automaticUpdates;
   $("provider").value = prefs.provider;

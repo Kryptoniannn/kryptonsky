@@ -1,20 +1,20 @@
 [← Језици](README.md) · српски · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../banner.png" width="600" alt="Opensky"></a>
+  <a href="https://saadkamal.github.io/opensky/"><img src="../banner.png" width="600" alt="KryptonSky"></a>
 </p>
 
-# Opensky — Најбоља алтернатива отвореног кода за OpenAI Skydive
+# KryptonSky — Најбоља алтернатива отвореног кода за OpenAI Skydive
 
-**Opensky је бесплатан помоћник заснован на вештачкој интелигенцији за macOS, Windows и Linux.** Реци му или напиши које апликације да отвори, где да кликне и шта да упише у различите прозоре. Користи [ChatGPT](#connections) преко Codex-а или изабери [Gemini Live](#connections). За рад без интернета користи [Ollama](#local) и [Whisper](#local).
+**KryptonSky је бесплатан помоћник заснован на вештачкој интелигенцији за macOS, Windows и Linux.** Реци му или напиши које апликације да отвори, где да кликне и шта да упише у различите прозоре. Користи [ChatGPT](#connections) преко Codex-а или изабери [Gemini Live](#connections). За рад без интернета користи [Ollama](#local) и [Whisper](#local).
 
-**[Преузимање и инсталација](#download)** · [Демонстрација · 33 s](https://saadkamal.github.io/opensky/#demo) · [Прво покретање](#quick-start) · [Поређење апликација Opensky и OpenAI Skydive](#compare)
+**[Преузимање и инсталација](#download)** · [Демонстрација · 33 s](https://saadkamal.github.io/opensky/#demo) · [Прво покретање](#quick-start) · [Поређење апликација KryptonSky и OpenAI Skydive](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="Демонстрација · 33 s"></a>
+  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/kryptonsky.gif" width="640" alt="Демонстрација · 33 s"></a>
 </p>
 
-**„Можеш ли да ми покажеш рецензије?“** Opensky примећује да се једина рецензија на страници ружичастог фотоапарата односи на бели модел.
+**„Можеш ли да ми покажеш рецензије?“** KryptonSky примећује да се једина рецензија на страници ружичастог фотоапарата односи на бели модел.
 
 [Избор везе](#connections) · [Локални модели](#local) · [Кашњење и архитектура](#latency) · [Трошкови](#costs) · [Компајлирање из изворног кода](#build-from-source)
 
@@ -22,13 +22,13 @@
 
 ## Преузимање и инсталација
 
-[Opensky 0.7.0](https://github.com/saadkamal/opensky/releases/tag/v0.7.0) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.7.0/SHA256SUMS) · [Компајлирање из изворног кода](#build-from-source)
+[KryptonSky 0.7.0](https://github.com/Kryptoniannn/kryptonsky/releases/tag/v0.7.0) · [SHA-256](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/SHA256SUMS) · [Компајлирање из изворног кода](#build-from-source)
 
 | Платформа | Преузмите | Инсталација |
 | --- | --- | --- |
-| macOS · Apple Silicon | [DMG](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-mac-arm64.zip) | На Mac рачунару превуци Opensky из DMG датотеке у фасциклу **Applications**. |
-| Windows · x64 | [Setup.exe](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-win-x64.zip) | На Windows-у покрени `Setup.exe`. За преносиви ZIP, извадите целу фасцину и покренуте `Opensky.exe`. |
-| Linux · x64 | [AppImage](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-linux-x64.AppImage) · [tar.gz](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-linux-x64.tar.gz) | **AppImage** — `chmod +x Opensky-0.7.0-linux-x64.AppImage` → `./Opensky-0.7.0-linux-x64.AppImage`. **tar.gz** — На Linux-у инсталирај потребне алате, распакуј архиву и покрени `./opensky`. [Линукс водич](../linux.md) |
+| macOS · Apple Silicon | [DMG](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-mac-arm64.dmg) · [ZIP](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-mac-arm64.zip) | На Mac рачунару превуци KryptonSky из DMG датотеке у фасциклу **Applications**. |
+| Windows · x64 | [Setup.exe](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-win-x64-Setup.exe) · [ZIP](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-win-x64.zip) | На Windows-у покрени `Setup.exe`. За преносиви ZIP, извадите целу фасцину и покренуте `KryptonSky.exe`. |
+| Linux · x64 | [AppImage](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-linux-x64.AppImage) · [tar.gz](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-linux-x64.tar.gz) | **AppImage** — `chmod +x KryptonSky-0.7.0-linux-x64.AppImage` → `./KryptonSky-0.7.0-linux-x64.AppImage`. **tar.gz** — На Linux-у инсталирај потребне алате, распакуј архиву и покрени `./opensky`. [Линукс водич](../linux.md) |
 
 **Windows 0.7.0** · [Settings → Preferences → Pointer tolerance → Controller](../commands.md#gamepads-and-pointer-drift)
 
@@ -40,9 +40,9 @@
 
 ## Демонстрација
 
-[![Opensky купује гласним путем на Линуксу](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
+[![KryptonSky купује гласним путем на Линуксу](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
 
-На демонстрацији Opensky проналази розе Instax Mini 13 у продавници JB Hi-Fi, отвара рецензију и на захтев додаје фотоапарат у корпу. Снимак је настао на Linux-у користећи ChatGPT и GPT-6.3 Astra у режиму Fast. Извршавање је трајало 73 секунде. У снимку од 33 секунде скраћене су паузе и додати су синтетички глас и музика. [Погледај са титловима](https://saadkamal.github.io/opensky/#demo) · [MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
+На демонстрацији KryptonSky проналази розе Instax Mini 13 у продавници JB Hi-Fi, отвара рецензију и на захтев додаје фотоапарат у корпу. Снимак је настао на Linux-у користећи ChatGPT и GPT-6.3 Astra у режиму Fast. Извршавање је трајало 73 секунде. У снимку од 33 секунде скраћене су паузе и додати су синтетички глас и музика. [Погледај са титловима](https://saadkamal.github.io/opensky/#demo) · [MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
 
 [![Друга демонстрација · 3:40 · 2048 → LibreOffice → Excalidraw → позадина](../demo/stargazing-preview.jpg)](https://saadkamal.github.io/opensky/#stargazing)
 
@@ -54,16 +54,16 @@
 
 За пробу без налога изабери **Skip for now**, унеси `label Здраво` и притисни <kbd>Enter</kbd>. Видећеш поздрав. Унеси `open downloads` да отвориш фасциклу са преузетим датотекама.
 
-1. **Connection** — Изабери пружаоца услуге и модел при подешавању или у **Settings**. Opensky може да пронађе постојећу конфигурацију или пријаву у ChatGPT преко Codex-а. Без конфигурације прво нуди Gemini 4 Live. За говор потражи **Voice** или **Live audio + video**.
-2. **Continue → Check all permissions** — На Mac-у дозволи **Accessibility** и **Screen Recording**. Поново отвори Opensky ако систем то затражи. За говор дозволи **Microphone**. На Windows-у апликација не може да управља прозорима са повишеним овлашћењима. На Linux-у проверава потребне алате.
+1. **Connection** — Изабери пружаоца услуге и модел при подешавању или у **Settings**. KryptonSky може да пронађе постојећу конфигурацију или пријаву у ChatGPT преко Codex-а. Без конфигурације прво нуди Gemini 4 Live. За говор потражи **Voice** или **Live audio + video**.
+2. **Continue → Check all permissions** — На Mac-у дозволи **Accessibility** и **Screen Recording**. Поново отвори KryptonSky ако систем то затражи. За говор дозволи **Microphone**. На Windows-у апликација не може да управља прозорима са повишеним овлашћењима. На Linux-у проверава потребне алате.
 3. **Start listening** / **Use text only** — Изабери глас или текст. За текстуални модел сачувај подешавања преко **Save changes**. Пружалац услуге и модел приказани су испод поља за унос и мењају се у **Settings → Connection**.
 
-На Mac-у отвори **Settings → Permissions → Microphone → Allow**. Ако си одбио приступ, дозволи Opensky у подешавањима macOS-а, у **Privacy & Security → Microphone**. Потпуно затвори апликацију и покрени је поново.
+На Mac-у отвори **Settings → Permissions → Microphone → Allow**. Ако си одбио приступ, дозволи KryptonSky у подешавањима macOS-а, у **Privacy & Security → Microphone**. Потпуно затвори апликацију и покрени је поново.
 
-<kbd>Ctrl</kbd> + <kbd>Space</kbd> / **Show Opensky** — Прикажи траку преко пречице или менија на системској траци. Трака се склања док Opensky ради. Ако пречицу користи друга апликација, промени је у **Preferences**.
+<kbd>Ctrl</kbd> + <kbd>Space</kbd> / **Show KryptonSky** — Прикажи траку преко пречице или менија на системској траци. Трака се склања док KryptonSky ради. Ако пречицу користи друга апликација, промени је у **Preferences**.
 
 > [!IMPORTANT]
-> **Stop** — Заврши сесију на траци или у менију на системској траци. Gemini Live и MiniCPM Live деле звук микрофона и слику главног екрана чак и док ћутиш. MiniCPM обрађује пренос локално. **Listen automatically on launch** — Уз ову поставку дељење почиње чим отвориш Opensky. Затвори прозоре с приватним садржајем и прати радње. [Конфиденциалност и потоци података](../../SECURITY.md)
+> **Stop** — Заврши сесију на траци или у менију на системској траци. Gemini Live и MiniCPM Live деле звук микрофона и слику главног екрана чак и док ћутиш. MiniCPM обрађује пренос локално. **Listen automatically on launch** — Уз ову поставку дељење почиње чим отвориш KryptonSky. Затвори прозоре с приватним садржајем и прати радње. [Конфиденциалност и потоци података](../../SECURITY.md)
 
 <kbd>Esc</kbd> — Током задатка притисни једном за заустављање и још једном у року од једне секунде да сакријеш траку. За Omarchy користи правила за плутајући прозор и пречице из водича. <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>O</kbd> / <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>Esc</kbd> · `opensky --stop` · [Hyprland](../../packaging/omarchy/opensky.lua)
 
@@ -91,9 +91,9 @@
 Дужи захтеви зависе од модела. За офлајн говор користите вишејезични Виспер када подржава језик. Шепње може погрешно чути говор и препозната команда може одмах да делује, тако да останете на клавиатури. [Whisper](../benchmarks/whisper.md)
 
 <table>
-<tr><td width="50%"><img src="../screenshots/command.png" alt="Opensky · command"></td><td width="50%"><img src="../screenshots/listening.png" alt="Opensky · listening"></td></tr>
+<tr><td width="50%"><img src="../screenshots/command.png" alt="KryptonSky · command"></td><td width="50%"><img src="../screenshots/listening.png" alt="KryptonSky · listening"></td></tr>
 <tr><td>Уписати захтев</td><td>Питајте јако.</td></tr>
-<tr><td><img src="../screenshots/connect.png" alt="Opensky · Connection"></td><td><img src="../screenshots/permissions.png" alt="Opensky · Permissions"></td></tr>
+<tr><td><img src="../screenshots/connect.png" alt="KryptonSky · Connection"></td><td><img src="../screenshots/permissions.png" alt="KryptonSky · Permissions"></td></tr>
 <tr><td>Изаберете повезаност и модел</td><td>Проверите дозволе за рачун и микрофон</td></tr>
 </table>
 
@@ -101,9 +101,9 @@
 
 <a id="compare"></a>
 
-## Поређење апликација Opensky и OpenAI Skydive
+## Поређење апликација KryptonSky и OpenAI Skydive
 
-| | Opensky | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
+| | KryptonSky | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
 | --- | --- | --- |
 | Преузимање и инсталација | [macOS · Windows · Linux](#download) | [ChatGPT · macOS 26+](https://learn.chatgpt.com/docs/features/skydive) |
 | Избор везе | [ChatGPT · Gemini Live · OpenRouter](#connections) · [Ollama · Whisper](#local) | OpenAI · ChatGPT |
@@ -113,9 +113,9 @@
 
 **Могу ли да користим гласовне команде без интернета?** Да. Преузми модел који разуме слике и вишејезичну верзију Whisper-а. Покрени оба на свом рачунару и искључи функције у облаку у апликацији Ollama. [Локални модели](#local)
 
-**Шта могу да затражим од апликације Opensky?** „Покажи ми дугме за искључивање микрофона.“
+**Шта могу да затражим од апликације KryptonSky?** „Покажи ми дугме за искључивање микрофона.“
 
-[Opensky vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
+[KryptonSky vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
 
 <a id="connections"></a>
 
@@ -135,7 +135,7 @@
 | MonstarX Studio | Користи модел визије нагруђен у студиј апликацији на овом рачунару. [Whisper](../local.md#add-voice-with-whisper) · [MonstarX Studio](https://github.com/saadkamal/monstarx-studio) |
 | MiniCPM Live | Локално обрађује звук са микрофона и слику екрана. Одговара текстом без додатног модела или API кључа. [MiniCPM Live](../local.md#minicpm-live) |
 
-- **ChatGPT** — Opensky чува Codex спреман између захтева. Са подржаним моделама као што је ГПТ-6.3 Астра, брже подешавања сусу паузу која завршава команду од 360 до 260 мс и могу користити више од вашег дозволе. За дуже паузе у реченицама, користите подешавање кодес. Непоспјешно захтев не прелази на платну АПИ фактуризацију. **Fast** · **Ultrafast** · **Use Codex settings**
+- **ChatGPT** — KryptonSky чува Codex спреман између захтева. Са подржаним моделама као што је ГПТ-6.3 Астра, брже подешавања сусу паузу која завршава команду од 360 до 260 мс и могу користити више од вашег дозволе. За дуже паузе у реченицама, користите подешавање кодес. Непоспјешно захтев не прелази на платну АПИ фактуризацију. **Fast** · **Ultrafast** · **Use Codex settings**
 - **Gemini Live** — Почни да делиш са микрофоном. Стоп завршава оба струја. Текстови режим šalје слике на захтев, а одговори се појављују у траци.
 - **OpenAI Realtime** — Изаберете или унесете идентификатор образа. Сачувани модел има приоритет над променљивом средине. `OPENSKY_MODEL`
 - **Vercel AI Gateway** — У **Settings → Connection** унеси API кључ и изабери модел који прихвата слике и подржава позиве алата. За говор покрени Whisper и кликни **Refresh**. Звук остаје на рачунару. Кад је потребан модел, Vercel и изабрани пружалац добијају препис и снимке екрана. `provider/model` · **Refresh** · [Gemini 4 Neon Fast](https://vercel.com/ai-gateway/models/google/gemini-4-neon-fast)
@@ -145,10 +145,10 @@
 
 ## Локални модели
 
-Преузмите датотеке модели. Локалне услуге се покрећу одвојено од Опенскија и могу радити без интернета или API таксама након постављања. Opensky се повезује са локалном машином и не прелази на облачни провајдер ако локални сервер не успе. [Попуна локална водица за подешавање](../local.md)
+Преузмите датотеке модели. Локалне услуге се покрећу одвојено од Опенскија и могу радити без интернета или API таксама након постављања. KryptonSky се повезује са локалном машином и не прелази на облачни провајдер ако локални сервер не успе. [Попуна локална водица за подешавање](../local.md)
 
 - **Ollama** — Покрени Ollama и искључи функције у облаку. Преузми модел који прима слике, изабери га у **Settings → Connection → Ollama** и сачувај подешавања. `ollama pull qwen3-vl:2b-instruct` · `127.0.0.1:11434`
-- **MonstarX Studio** — На Mac-у или Windows-у учитај у MonstarX Studio модел који прима слике, нпр. 4-битни Qwen4 35B-A3B. Остави дељење преко мреже искључено. После промене модела кликни **Refresh** у Opensky-ју. У Студију 0.6.0 искључи **Memory Saver** за рад са сликама. `127.0.0.1:8080`
+- **MonstarX Studio** — На Mac-у или Windows-у учитај у MonstarX Studio модел који прима слике, нпр. 4-битни Qwen4 35B-A3B. Остави дељење преко мреже искључено. После промене модела кликни **Refresh** у KryptonSky-ју. У Студију 0.6.0 искључи **Memory Saver** за рад са сликама. `127.0.0.1:8080`
 - **Whisper** — Команде испод компајлирају whisper.cpp и преузимају вишејезични модел `base` (148 MB). Модел `small` заузима 488 MB. Потребни су Node.js 22.18 или новији, CMake, C++ алати, curl и tar. Сервер је испробан на Apple Silicon-у. Помоћне сервере за Windows и Linux тек треба тестирати. `127.0.0.1:8178`
 
 ```sh
@@ -158,7 +158,7 @@ npm run setup:opensky -- whisper
 npm run opensky -- whisper
 ```
 
-Остави сервер покренут. У **Settings → Connection** изабери Ollama, MonstarX Studio или Vercel AI Gateway и кликни **Refresh**. Провери да ли пише **Whisper ready**. Дозволи микрофон и испробај команду за померање. Ако се препис подудара са уграђеном командом, Opensky прескаче снимак екрана и визуелни модел. `npm run setup:opensky -- whisper --small`
+Остави сервер покренут. У **Settings → Connection** изабери Ollama, MonstarX Studio или Vercel AI Gateway и кликни **Refresh**. Провери да ли пише **Whisper ready**. Дозволи микрофон и испробај команду за померање. Ако се препис подудара са уграђеном командом, KryptonSky прескаче снимак екрана и визуелни модел. `npm run setup:opensky -- whisper --small`
 
 - **MiniCPM Live** — Покрени команде испод у клонираном репозиторијуму Студија. Датотеке модела заузимају око 6,8 GB. Изабери **MiniCPM Live** и кликни **Start listening**. Сервер прима по једну секунду звука и један JPEG, чак и током тишине. Одговор стиже као текст. **Stop** завршава сесију и ослобађа модел из меморије у режиму **Memory Saver**. Заустави сервер у терминалу пречицом <kbd>Ctrl</kbd> + <kbd>C</kbd>. `127.0.0.1:9060`
 
@@ -171,7 +171,7 @@ npm run opensky -- minicpm --memory-saver
 
 ## Кашњење и архитектура
 
-Opensky директно управља локалним командама. За друге захтеве он снима екран када је изабраним повезивањем потребна слика. Инжењерски чланак објашњава одлуку о скриншоту, зашто је неколико модела изгледало да недостаје иста кутија за проверење и како су се радили живо аудио и видео тестови. [У Опенскију](https://saadkamal.github.io/opensky/inside-opensky/)
+KryptonSky директно управља локалним командама. За друге захтеве он снима екран када је изабраним повезивањем потребна слика. Инжењерски чланак објашњава одлуку о скриншоту, зашто је неколико модела изгледало да недостаје иста кутија за проверење и како су се радили живо аудио и видео тестови. [У Опенскију](https://saadkamal.github.io/opensky/inside-opensky/)
 
 На симулираној радној површини позадина је прешла из плаве у црвену на половини гласовног снимка. Gemini Live је одговорио „црвена” у свих осам покушаја, четири по моделу. Вредности су медијане стварних API позива са синтетичким говором. Веза се успоставља једном по сесији. Друго време се мери од краја говора до првог захтева за радњу, пре клика или притиска тастера.
 
@@ -184,7 +184,7 @@ Google ограничава видео Gemini Live на једну сличиц�
 
 Са већ учитаним Whisper-ом на M3 Max-у са 48 GB меморије, од краја говора до захтева за померање прошло је 369 ms, а у поновљеном покушају 309 ms. Снимци екрана нису коришћени. У 20 покушаја са `label` на Apple Silicon-у и отвореном траком медијана је била 7,7 ms, а 95. перцентил 10,1 ms до освежавања слоја, пре освежавања екрана.
 
-Следећи тестови су захтевали од модела видјења да указују на седам контрола. Време почиње са сликом у меморији и завршава се након што Opensky провери предложен знак. У резултате улазе и неуспешни покушаји.
+Следећи тестови су захтевали од модела видјења да указују на седам контрола. Време почиње са сликом у меморији и завршава се након што KryptonSky провери предложен знак. У резултате улазе и неуспешни покушаји.
 
 | Модел видјења | Медијан у секундама | Знаци унутар циљева |
 | --- | ---: | ---: |
@@ -200,7 +200,7 @@ Google ограничава видео Gemini Live на једну сличиц�
 
 ## Трошкови
 
-Opensky је бесплатан. Уграђене команде и локални модели немају API трошкове. ChatGPT користи квоту за Codex. Процене у америчким доларима полазе од 30 гласовних команди од шест секунди на сат, једне радње и накнадног захтева по команди и нове сесије након сваке три команде.
+KryptonSky је бесплатан. Уграђене команде и локални модели немају API трошкове. ChatGPT користи квоту за Codex. Процене у америчким доларима полазе од 30 гласовних команди од шест секунди на сат, једне радње и накнадног захтева по команди и нове сесије након сваке три команде.
 
 | Спрема | 1 h | 5 h | 8 h |
 | --- | ---: | ---: | ---: |
@@ -216,7 +216,7 @@ Opensky је бесплатан. Уграђене команде и локалн
 ## Решавање проблема и приватност
 
 - Ако се лента не отвара, користите мени на талину да бисте проверили прескок клавиатуре. Хиперланд може прихватити дефолтне кључеве. Следите Omarchy водич и тестирајте прекид за заустављање пре делегације десктоп акција. [Линукс водич](../linux.md)
-- Ако не успете да кликнете, да пишете или да улазите, проверите дозволе на макосу и потребним настолним алатима на Линуксу. Проба против празног документа и проверите упоређивање указателя ако користите скалирање дисплеја. На Линуксу, Opensky може приметити покрет указника током задатка, али не може поуздано открити када почнете да пишете.
+- Ако не успете да кликнете, да пишете или да улазите, проверите дозволе на макосу и потребним настолним алатима на Линуксу. Проба против празног документа и проверите упоређивање указателя ако користите скалирање дисплеја. На Линуксу, KryptonSky може приметити покрет указника током задатка, али не може поуздано открити када почнете да пишете.
 - Ако је листа празна, покрени локални сервер и кликни **Refresh**. Ако видиш **Text only**, провери Whisper и дозволу за микрофон. За MiniCPM ослободи меморију коју заузимају други велики модели и сачекај прво учитавање.
 - Доставници облака могу добити снимке екрана, аудио или транскрипте, у зависности од везе. Локалне службе користе адресе за повратак. Други софтвер на рачунару може се претставити локалним сервером, а заустављен процес МиниЦПМ може оставити привремени медијски датотеке иза себе. [Безбедност и приватност](../../SECURITY.md)
 
@@ -231,7 +231,7 @@ Opensky је бесплатан. Уграђене команде и локалн
 Користите Node.js 24 и npm. На Линуксу, прво инсталирајте рачунске алате. [Линукс водич](../linux.md)
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
+git clone https://github.com/Kryptoniannn/kryptonsky.git
 cd opensky
 npm ci
 npm start
@@ -246,10 +246,10 @@ npm start
 | `npm run pack` | Изградите и прегледајте непаковану апликацију за тренутни оперативни систем. |
 | `npm run dist` | Изградите инсталатере и архиве за циљни систем. |
 
-Када пријавите грешку, укључите свој оперативни систем, улаз који сте покушали и шта се догодило. У водич који доприноси објашњава драйвере за десктоп, препознавање команда, сесије модели и провере пуштања. [Извести проблем](https://github.com/saadkamal/opensky/issues/new?template=bug.yml) · [Улогајући водич](../../CONTRIBUTING.md)
+Када пријавите грешку, укључите свој оперативни систем, улаз који сте покушали и шта се догодило. У водич који доприноси објашњава драйвере за десктоп, препознавање команда, сесије модели и провере пуштања. [Извести проблем](https://github.com/Kryptoniannn/kryptonsky/issues/new?template=bug.yml) · [Улогајући водич](../../CONTRIBUTING.md)
 
 ## Лиценца
 
-MIT лиценца дозвољава коришћење, измену и израду сопствених верзија Opensky-ја. Нису потребни налог за Opensky ни приватни сервер. Услуге и модели трећих страна имају сопствене услове. [MIT](../../LICENSE) · [Промерни кредити](../../demo/README.md#credits)
+MIT лиценца дозвољава коришћење, измену и израду сопствених верзија KryptonSky-ја. Нису потребни налог за KryptonSky ни приватни сервер. Услуге и модели трећих страна имају сопствене услове. [MIT](../../LICENSE) · [Промерни кредити](../../demo/README.md#credits)
 
-Copyright 2026 Saad Kamal and Opensky contributors.
+Copyright 2026 Saad Kamal and KryptonSky contributors.

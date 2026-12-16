@@ -1,10 +1,10 @@
 {
-  "name": "opensky",
-  "productName": "Opensky",
+  "name": "kryptonsky",
+  "productName": "KryptonSky",
   "version": "0.7.0",
   "private": true,
   "description": "Control your desktop by voice or text",
-  "author": "Saad Kamal and Opensky contributors",
+  "author": "Kryptoniannn",
   "main": "app/main.js",
   "scripts": {
     "start": "node scripts/start.js",
@@ -29,7 +29,7 @@
     "costs": "node scripts/costs.js"
   },
   "build": {
-    "appId": "app.opensky.desktop",
+    "appId": "app.kryptonsky.desktop",
     "files": [
       "app/**",
       "assets/**",
@@ -38,9 +38,9 @@
     "npmRebuild": false,
     "publish": {
       "provider": "generic",
-      "url": "https://github.com/saadkamal/opensky/releases/latest/download/",
+      "url": "https://github.com/Kryptoniannn/kryptonsky/releases/latest/download/",
       "publisherName": [
-        "Monstar Lab Pte Ltd"
+        "Kryptoniannn"
       ]
     },
     "mac": {
@@ -89,7 +89,7 @@
         "tar.gz"
       ],
       "category": "Utility",
-      "executableName": "opensky",
+      "executableName": "kryptonsky",
       "files": [
         "app/**",
         "assets/**",
@@ -102,7 +102,7 @@
         "assets/icon.png"
       ]
     },
-    "artifactName": "Opensky-${version}-${os}-${arch}.${ext}",
+    "artifactName": "KryptonSky-${version}-${os}-${arch}.${ext}",
     "extraResources": [
       "LICENSE"
     ],
@@ -114,7 +114,7 @@
       "oneClick": true,
       "perMachine": false,
       "packElevateHelper": false,
-      "artifactName": "Opensky-${version}-win-${arch}-Setup.exe"
+      "artifactName": "KryptonSky-${version}-win-${arch}-Setup.exe"
     }
   },
   "devDependencies": {
@@ -135,11 +135,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/saadkamal/opensky.git"
+    "url": "git+https://github.com/Kryptoniannn/kryptonsky.git"
   },
-  "homepage": "https://github.com/saadkamal/opensky",
+  "homepage": "https://github.com/Kryptoniannn/kryptonsky",
   "bugs": {
-    "url": "https://github.com/saadkamal/opensky/issues"
+    "url": "https://github.com/Kryptoniannn/kryptonsky/issues"
   },
   "engines": {
     "node": ">=22.13.0"

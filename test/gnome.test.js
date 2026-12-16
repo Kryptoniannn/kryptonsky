@@ -407,7 +407,7 @@ test("setup explains the GNOME permission", () => {
   assert.equal(state(false).input, "help");
 });
 
-// These rules decide when Opensky hands control back.
+// These rules decide when KryptonSky hands control back.
 test("tell the person's input apart from our own", (t) => {
   const code = `
 import importlib.util, sys

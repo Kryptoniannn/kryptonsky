@@ -5,7 +5,9 @@ const { translate } = require("../app/i18n");
 const release = (version, ...names) => ({
   tag_name: "v" + version,
   assets: names.map((name) => ({
-    name: name.startsWith("latest") ? name : "Opensky-" + version + "-" + name,
+    name: name.startsWith("latest")
+      ? name
+      : "KryptonSky-" + version + "-" + name,
     state: "uploaded",
   })),
 });
@@ -14,7 +16,7 @@ const manifest = {
   version: "0.10.1",
   files: [
     {
-      url: "Opensky-0.10.1-mac-arm64.zip",
+      url: "KryptonSky-0.10.1-mac-arm64.zip",
       sha512: Buffer.alloc(64).toString("base64"),
     },
   ],
@@ -89,7 +91,7 @@ function fixture(answers, overrides = {}) {
     request: async (url) => {
       assert.match(
         url,
-        /^https:\/\/api.github.com\/repos\/saadkamal\/opensky\/releases\?/,
+        /^https:\/\/api.github.com\/repos\/Kryptoniannn\/kryptonsky\/releases\?/,
       );
       return Response.json([mac]);
     },
@@ -115,7 +117,7 @@ test("download and restart are separate user choices", async () => {
   assert.equal(engine.autoDownload, false);
   assert.ok(
     events.includes(
-      "https://github.com/saadkamal/opensky/releases/download/v0.10.1/",
+      "https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.10.1/",
     ),
   );
   assert.ok(!events.includes("install"));
@@ -140,7 +142,7 @@ test("Chinese update prompts preserve version numbers and the choice to defer", 
     });
     await client.check();
     assert.deepEqual(prompt.buttons, [download, later]);
-    assert.match(prompt.message, /Opensky 0\.10\.1/);
+    assert.match(prompt.message, /KryptonSky 0\.10\.1/);
     assert.match(prompt.detail, /0\.6\.2/);
     assert.equal(prompt.cancelId, 1);
     assert.deepEqual(events, []);
@@ -167,7 +169,7 @@ test("a source build only opens the official release page", async () => {
   await client.check();
   assert.equal(
     target,
-    "https://github.com/saadkamal/opensky/releases/tag/v0.10.1",
+    "https://github.com/Kryptoniannn/kryptonsky/releases/tag/v0.10.1",
   );
   assert.deepEqual(events, ["View release"]);
 });

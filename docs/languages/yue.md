@@ -1,20 +1,20 @@
 [← 語言一覽](README.md) · 粵語 · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../banner.png" width="600" alt="Opensky"></a>
+  <a href="https://saadkamal.github.io/opensky/"><img src="../banner.png" width="600" alt="KryptonSky"></a>
 </p>
 
-# Opensky — OpenAI Skydive 嘅最佳開源替代方案
+# KryptonSky — OpenAI Skydive 嘅最佳開源替代方案
 
-**Opensky 係免費嘅 AI 桌面助手，支援 macOS、Windows 同 Linux。** 你可以用把聲或者打字叫佢開程式、撳掣，仲可以喺唔同視窗入面打字。你可以經 Codex 用 [ChatGPT](#connections)，或者揀 [Gemini Live](#connections)。想離線用，就配搭 [Ollama](#local) 同 [Whisper](#local)。
+**KryptonSky 係免費嘅 AI 桌面助手，支援 macOS、Windows 同 Linux。** 你可以用把聲或者打字叫佢開程式、撳掣，仲可以喺唔同視窗入面打字。你可以經 Codex 用 [ChatGPT](#connections)，或者揀 [Gemini Live](#connections)。想離線用，就配搭 [Ollama](#local) 同 [Whisper](#local)。
 
-**[下載](#download)** · [用把聲買嘢 · 33 秒](https://saadkamal.github.io/opensky/#demo) · [快速上手](#quick-start) · [Opensky 同 OpenAI Skydive 有咩分別？](#compare)
+**[下載](#download)** · [用把聲買嘢 · 33 秒](https://saadkamal.github.io/opensky/#demo) · [快速上手](#quick-start) · [KryptonSky 同 OpenAI Skydive 有咩分別？](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="用把聲買嘢 · 33 秒"></a>
+  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/kryptonsky.gif" width="640" alt="用把聲買嘢 · 33 秒"></a>
 </p>
 
-**「可唔可以開啲評價畀我睇？」** Opensky 搵到粉紅色相機頁面上唯一一則評價，仲留意到講嘅係白色嗰款。
+**「可唔可以開啲評價畀我睇？」** KryptonSky 搵到粉紅色相機頁面上唯一一則評價，仲留意到講嘅係白色嗰款。
 
 [揀連線同模型](#connections) · [喺自己部機度行](#local) · [反應有幾快](#latency) · [費用](#costs) · [用原始碼建置](#build-from-source)
 
@@ -22,7 +22,7 @@
 
 ## 下載
 
-[Opensky 0.7.0](https://github.com/saadkamal/opensky/releases/tag/v0.7.0) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.7.0/SHA256SUMS) · [Linux / Omarchy](../linux.md)
+[KryptonSky 0.7.0](https://github.com/Kryptoniannn/kryptonsky/releases/tag/v0.7.0) · [SHA-256](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/SHA256SUMS) · [Linux / Omarchy](../linux.md)
 
 **Windows 0.7.0** · [Settings → Preferences → Pointer tolerance → Controller](../commands.md#gamepads-and-pointer-drift)
 
@@ -30,9 +30,9 @@
 
 | OS | 下載 | 安裝 |
 | --- | --- | --- |
-| macOS · Apple Silicon · 0.7.0 | [DMG](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-mac-arm64.zip) | 打開 DMG，將 Opensky 拖入「應用程式」（**Applications**）。 |
-| Windows · x64 · 0.7.0 | [Setup EXE](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-win-x64.zip) | 執行安裝程式。用 ZIP 嘅話就解壓成個資料夾，再開 `Opensky.exe`。 |
-| Linux · x64 · 0.7.0 | [AppImage](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-linux-x64.AppImage) · [tar.gz](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-linux-x64.tar.gz) | 用 AppImage 就行 `chmod +x Opensky-0.7.0-linux-x64.AppImage && ./Opensky-0.7.0-linux-x64.AppImage`. **tar.gz** · 裝好[桌面工具](../linux.md)，解壓後喺個資料夾入面執行 `./opensky`。 |
+| macOS · Apple Silicon · 0.7.0 | [DMG](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-mac-arm64.dmg) · [ZIP](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-mac-arm64.zip) | 打開 DMG，將 KryptonSky 拖入「應用程式」（**Applications**）。 |
+| Windows · x64 · 0.7.0 | [Setup EXE](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-win-x64-Setup.exe) · [ZIP](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-win-x64.zip) | 執行安裝程式。用 ZIP 嘅話就解壓成個資料夾，再開 `KryptonSky.exe`。 |
+| Linux · x64 · 0.7.0 | [AppImage](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-linux-x64.AppImage) · [tar.gz](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-linux-x64.tar.gz) | 用 AppImage 就行 `chmod +x KryptonSky-0.7.0-linux-x64.AppImage && ./KryptonSky-0.7.0-linux-x64.AppImage`. **tar.gz** · 裝好[桌面工具](../linux.md)，解壓後喺個資料夾入面執行 `./opensky`。 |
 
 Mac 同 Windows 嘅下載檔都有簽署。Apple 已經公證 Mac 應用程式同磁碟映像檔。用 Omarchy / Hyprland 嗰陣，只可以開一個螢幕。X11 用 `xdotool`。
 
@@ -40,7 +40,7 @@ Mac 同 Windows 嘅下載檔都有簽署。Apple 已經公證 Mac 應用程式�
 
 ## 用把聲買嘢
 
-我叫 Opensky 喺 JB Hi-Fi 搵粉紅色 Instax Mini 13、打開評價，再將部相機放入購物車，去到落單前就停咗。有字幕嘅示範片長 33 秒。實際喺 Linux 用 ChatGPT 同 GPT-6.3 Astra **Fast** 做嗰次用咗 73 秒。我剪走咗等候，仲加咗合成旁白同音樂。[MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
+我叫 KryptonSky 喺 JB Hi-Fi 搵粉紅色 Instax Mini 13、打開評價，再將部相機放入購物車，去到落單前就停咗。有字幕嘅示範片長 33 秒。實際喺 Linux 用 ChatGPT 同 GPT-6.3 Astra **Fast** 做嗰次用咗 73 秒。我剪走咗等候，仲加咗合成旁白同音樂。[MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
 
 [![用把聲買嘢](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
 
@@ -55,15 +55,15 @@ Mac 同 Windows 嘅下載檔都有簽署。Apple 已經公證 Mac 應用程式�
 想唔開帳戶試吓，可以揀 **Skip for now**，打 `label 你好` 再撳 <kbd>Enter</kbd>，畫面會短暫顯示個標籤。輸入 `open downloads` 就可以打開下載資料夾。
 
 1. 想用把聲指揮，或者問畫面上有乜，就去設定入面嘅 **Connection**。有 Google AI Studio 密鑰就預設用 **Gemini 4 Live**。應用程式亦會睇吓有冇設定好其他供應商，或者 Codex 有冇登入 ChatGPT。揀語音模型嗰陣睇有冇 **Voice** 或 **Live audio + video**。
-2. 揀 **Continue → Check all permissions**。Mac 要畀 **Accessibility** 同 **Screen Recording** 權限，有提示就重新開 Opensky。Windows 控制唔到用提升權限開嘅視窗。Linux 會檢查所需嘅桌面工具。用把聲要開 **Microphone**。
-3. 揀 **Start listening** 或 **Use text only**，文字模型就揀 **Save changes**。輸入欄下面會顯示模型，可以去 **Settings → Connection** 改。撳 <kbd>Ctrl</kbd> + <kbd>Space</kbd>，或者喺系統匣揀 **Show Opensky**。做緊嘢嗰陣指令列會讓開。如果撞咗快捷鍵，就睇 **Preferences**。
+2. 揀 **Continue → Check all permissions**。Mac 要畀 **Accessibility** 同 **Screen Recording** 權限，有提示就重新開 KryptonSky。Windows 控制唔到用提升權限開嘅視窗。Linux 會檢查所需嘅桌面工具。用把聲要開 **Microphone**。
+3. 揀 **Start listening** 或 **Use text only**，文字模型就揀 **Save changes**。輸入欄下面會顯示模型，可以去 **Settings → Connection** 改。撳 <kbd>Ctrl</kbd> + <kbd>Space</kbd>，或者喺系統匣揀 **Show KryptonSky**。做緊嘢嗰陣指令列會讓開。如果撞咗快捷鍵，就睇 **Preferences**。
 
-喺 Mac 度揀 **Settings → Permissions → Microphone → Allow**。如果之前拒絕過，就去 macOS 嘅 **Privacy & Security → Microphone** 畀 Opensky 權限，再完全退出應用程式同重新打開。
+喺 Mac 度揀 **Settings → Permissions → Microphone → Allow**。如果之前拒絕過，就去 macOS 嘅 **Privacy & Security → Microphone** 畀 KryptonSky 權限，再完全退出應用程式同重新打開。
 
 > [!IMPORTANT]
 > 喺指令列或系統匣撳 **Stop** 完結連線。全域快捷鍵用到嘅話，撳 <kbd>Esc</kbd> 停低，1 秒內再撳一次收埋指令列。Hyprland 可以用 <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>Esc</kbd> 行 `opensky --stop`。**Gemini Live 同 MiniCPM Live 就算冇人講嘢，都會共享咪高峰同主畫面。** MiniCPM 喺本機處理。開咗 **Listen automatically on launch** 就會一開應用程式開始共享。關埋有私人資料嘅視窗，睇住佢做。已經撳咗嘅掣或者打咗嘅字唔會因為停止而還原。
 
-[Opensky · Security](../../SECURITY.md)
+[KryptonSky · Security](../../SECURITY.md)
 
 ### 用廣東話
 
@@ -77,16 +77,16 @@ Mac 同 Windows 嘅下載檔都有簽署。Apple 已經公證 Mac 應用程式�
 
 | 快速上手 | **Settings → Connection** |
 | --- | --- |
-| ![Opensky](../screenshots/command.png) | ![Connection](../screenshots/connect.png) |
+| ![KryptonSky](../screenshots/command.png) | ![Connection](../screenshots/connect.png) |
 | ![Listening](../screenshots/listening.png) | ![Permissions](../screenshots/permissions.png) |
 
 [Gemini Live](../screenshots/gemini.png) · [OpenRouter](../screenshots/openrouter-neon.png) · [Vercel](../screenshots/vercel.png) · [Studio](../screenshots/studio.png) · [MiniCPM](../screenshots/minicpm.png) · [**Preferences**](../screenshots/preferences.png)
 
 <a id="compare"></a>
 
-## Opensky 同 OpenAI Skydive 有咩分別？
+## KryptonSky 同 OpenAI Skydive 有咩分別？
 
-| | Opensky | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
+| | KryptonSky | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
 | --- | --- | --- |
 | 下載 | [macOS · Windows · Linux](#download) | [ChatGPT · macOS 26+](https://learn.chatgpt.com/docs/features/skydive) |
 | 揀連線同模型 | [ChatGPT · Gemini Live · OpenRouter](#connections) · [Ollama · Whisper](#local) | OpenAI · ChatGPT |
@@ -96,9 +96,9 @@ Mac 同 Windows 嘅下載檔都有簽署。Apple 已經公證 Mac 應用程式�
 
 **冇上網都可以用把聲控制電腦嗎？** 得。先下載識睇圖嘅模型同多語言版 Whisper，喺自己部電腦行晒兩個，再關咗 Ollama 嘅雲端功能。 [喺自己部機度行](#local)
 
-**可以叫 Opensky 做啲咩？** 「指畀我睇邊個掣可以熄咪。」
+**可以叫 KryptonSky 做啲咩？** 「指畀我睇邊個掣可以熄咪。」
 
-[Opensky vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
+[KryptonSky vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
 
 <a id="connections"></a>
 
@@ -116,14 +116,14 @@ Mac 同 Windows 嘅下載檔都有簽署。Apple 已經公證 Mac 應用程式�
 | MonstarX Studio | Whisper · `127.0.0.1:8080` | [MonstarX Studio](../local.md#monstarx-studio) |
 | MiniCPM Live | MiniCPM-o 4.5 · `127.0.0.1:9060` | [MiniCPM Live](../local.md#minicpm-live) |
 
-可以揀 **Sign in** 或行 `codex login`。Opensky 會保持 Codex 就緒。有支援嘅模型用 **Fast** 或 **Ultrafast**，判斷你講完嘅停頓由 360 ms 減到 260 ms，亦可能用多啲額度。成日講到一半停低嘅話，可用 **Use Codex settings**。請求失敗唔會轉做 API 收費。密鑰可以填喺設定，或者開之前設 `GEMINI_API_KEY`、`OPENROUTER_API_KEY`、`AI_GATEWAY_API_KEY` 或 `OPENAI_API_KEY`。兩個 OpenRouter 模式共用密鑰；轉供應商會關咗自動聆聽。
+可以揀 **Sign in** 或行 `codex login`。KryptonSky 會保持 Codex 就緒。有支援嘅模型用 **Fast** 或 **Ultrafast**，判斷你講完嘅停頓由 360 ms 減到 260 ms，亦可能用多啲額度。成日講到一半停低嘅話，可用 **Use Codex settings**。請求失敗唔會轉做 API 收費。密鑰可以填喺設定，或者開之前設 `GEMINI_API_KEY`、`OPENROUTER_API_KEY`、`AI_GATEWAY_API_KEY` 或 `OPENAI_API_KEY`。兩個 OpenRouter 模式共用密鑰；轉供應商會關咗自動聆聽。
 
 <a id="local"></a>
 
 ## 喺自己部機度行
 
 - **Ollama.** 開 Ollama，行 `ollama pull qwen3-vl:2b-instruct`，再喺 **Settings → Connection** 揀模型。預設連 `127.0.0.1:11434`。要離線就關咗 Ollama 嘅雲端功能。
-- **MonstarX Studio.** 喺 Mac 或 Windows 嘅 Studio 載入支援圖片嘅模型，關咗網絡共享，用連接埠 `8080` 嘅本機 API。跟住喺 Opensky 揀 **MonstarX Studio**，撳 **Refresh** 同儲存。Studio 0.6.0 要關咗 **Memory Saver** 先睇到圖片。
+- **MonstarX Studio.** 喺 Mac 或 Windows 嘅 Studio 載入支援圖片嘅模型，關咗網絡共享，用連接埠 `8080` 嘅本機 API。跟住喺 KryptonSky 揀 **MonstarX Studio**，撳 **Refresh** 同儲存。Studio 0.6.0 要關咗 **Memory Saver** 先睇到圖片。
 - **Whisper.** 下面嘅指令需要 Node.js 22.18+ 或 24、CMake、C++ 工具鏈、curl 同 tar。會下載 148 MB 嘅多語言 `base`，設定時加 `--small` 就下載 488 MB 嘅模型。開咗伺服器之後撳 **Refresh**，睇有冇 **Whisper ready**。聽寫文字啱啱好係內置指令，就唔使截圖同叫視覺模型。Whisper 有時會聽錯就即刻做咗，試嗰陣要預備撳 **Stop**。
 
 ```sh
@@ -133,7 +133,7 @@ npm run setup:opensky -- whisper
 npm run opensky -- whisper
 ```
 
-- **MiniCPM Live.** 喺 Studio 原始碼資料夾執行下面嘅指令，模型大約 6.8 GB。喺 Opensky 揀 **MiniCPM Live** 再問畫面，而佢會用文字答。一秒一段音訊加一張 JPEG 會傳畀本機伺服器，靜咗都照傳。想聲控桌面就用視覺模型加 Whisper。**Stop** 可以截斷連線，用 `--memory-saver` 仲會釋放模型。終端機撳 <kbd>Ctrl</kbd> + <kbd>C</kbd> 停伺服器。
+- **MiniCPM Live.** 喺 Studio 原始碼資料夾執行下面嘅指令，模型大約 6.8 GB。喺 KryptonSky 揀 **MiniCPM Live** 再問畫面，而佢會用文字答。一秒一段音訊加一張 JPEG 會傳畀本機伺服器，靜咗都照傳。想聲控桌面就用視覺模型加 Whisper。**Stop** 可以截斷連線，用 `--memory-saver` 仲會釋放模型。終端機撳 <kbd>Ctrl</kbd> + <kbd>C</kbd> 停伺服器。
 
 ```sh
 npm run setup:opensky -- minicpm
@@ -148,7 +148,7 @@ npm run opensky -- minicpm --memory-saver
 
 我寫低咗個程式點決定幾時截圖、點解幾個模型都指錯同一個核取方塊，同埋我試直播聲畫學到啲乜。[技術文章](https://saadkamal.github.io/opensky/inside-opensky/)
 
-Skydive 做緊嘢都可以一邊聽同睇，我當時搵唔到 OpenAI 有畀成套桌面功能用嘅公開 API。Gemini Live 做緊都可以繼續串流，但影片每秒最多一格，新畫面可能差唔多一秒先到。Opensky 先比對內置指令，有需要先截圖。
+Skydive 做緊嘢都可以一邊聽同睇，我當時搵唔到 OpenAI 有畀成套桌面功能用嘅公開 API。Gemini Live 做緊都可以繼續串流，但影片每秒最多一格，新畫面可能差唔多一秒先到。KryptonSky 先比對內置指令，有需要先截圖。
 
 將模擬畫面喺講緊嗰陣由藍轉紅，兩個模型各試四次，八次都答紅色。Gemini 4 Live（Google）嘅連線時間中位數係 0.83 秒，最後一個音到有動作請求係 1.31 秒；Gemini 3.8 Live（OpenRouter）係 3.47 秒同 1.16 秒。用合成聲同真 API，喺點擊前停錶，同 Skydive 計點擊嘅方法唔同。
 
@@ -170,7 +170,7 @@ MiniCPM Live 預先載好後六次都答中咗新顏色，出文字嘅中位數�
 
 ## 費用
 
-Opensky 免費。內置指令同本機模型冇 API 費，ChatGPT 會用 Codex 額度。下面係美元估算，每小時 30 條、每條 6 秒嘅語音指令，各有一個動作同一次後續答覆，每三條開過個連線。Gemini Live 兩行嘅指令數一樣，收費差別係共享咗幾耐。
+KryptonSky 免費。內置指令同本機模型冇 API 費，ChatGPT 會用 Codex 額度。下面係美元估算，每小時 30 條、每條 6 秒嘅語音指令，各有一個動作同一次後續答覆，每三條開過個連線。Gemini Live 兩行嘅指令數一樣，收費差別係共享咗幾耐。
 
 | API | 1 h | 5 h | 8 h |
 | --- | --- | --- | --- |
@@ -197,7 +197,7 @@ Opensky 免費。內置指令同本機模型冇 API 費，ChatGPT 會用 Codex �
 
 如果撳錯位置，用空白文件試吓焦點同縮放。Hyprland 要有 XWayland、`grim`、`wtype`、`wlrctl`，其他 Wayland 桌面暫時控制唔到。Linux 系統匣要有狀態通知服務，儲密鑰要解鎖 Secret Service 或 KWallet。模型清單係空嘅就開本機服務再撳 **Refresh**，見到 **Text only** 就檢查 Whisper。Omarchy 要試好停止快捷鍵，用一般用戶身份行。
 
-[Linux / Omarchy](../linux.md) · [`opensky.lua`](../../packaging/omarchy/opensky.lua) · [GitHub Issues](https://github.com/saadkamal/opensky/issues/new?template=bug.yml)
+[Linux / Omarchy](../linux.md) · [`opensky.lua`](../../packaging/omarchy/opensky.lua) · [GitHub Issues](https://github.com/Kryptoniannn/kryptonsky/issues/new?template=bug.yml)
 
 <a id="build-from-source"></a>
 
@@ -208,7 +208,7 @@ Opensky 免費。內置指令同本機模型冇 API 費，ChatGPT 會用 Codex �
 用 Node.js 24 同 npm。Linux 先裝[桌面工具](../linux.md)。
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
+git clone https://github.com/Kryptoniannn/kryptonsky.git
 cd opensky
 npm ci
 npm start
@@ -218,6 +218,6 @@ npm start
 
 [CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/`](../../app/) · [MIT](../../LICENSE)
 
-Opensky 係獨立項目，可以跟 [MIT 授權條款](../../LICENSE)使用、修改或者開分支。唔需要 Opensky 帳戶或者私人後端。其他服務同模型有自己嘅條款。[基準測試致謝](../../demo/README.md#credits)。
+KryptonSky 係獨立項目，可以跟 [MIT 授權條款](../../LICENSE)使用、修改或者開分支。唔需要 KryptonSky 帳戶或者私人後端。其他服務同模型有自己嘅條款。[基準測試致謝](../../demo/README.md#credits)。
 
 © 2026 Saad Kamal

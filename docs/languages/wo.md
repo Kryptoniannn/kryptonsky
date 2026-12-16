@@ -1,38 +1,38 @@
 [← Làkk yi](README.md) · Wolof · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../banner.png" width="600" alt="Opensky"></a>
+  <a href="https://saadkamal.github.io/opensky/"><img src="../banner.png" width="600" alt="KryptonSky"></a>
 </p>
 
-# Opensky — Porogaraam bi gën ci yi man a wuutu OpenAI Skydive te seen kóod ubbeeku
+# KryptonSky — Porogaraam bi gën ci yi man a wuutu OpenAI Skydive te seen kóod ubbeeku
 
-**Opensky ndimbal la bu AI bu ñuy jëfandikoo ci macOS, Windows ak Linux te doo fey dara.** Waxal walla nga bind ngir mu ubbi porogaraam yi, bës ci butoŋ yi te bind ci palanteer yu wuute. Jëfandikool [ChatGPT](#connections) jaarale ko ci Codex walla tànnal [Gemini Live](#connections). Boo amul internet, jëfandikool [Ollama](#local) ak [Whisper](#local).
+**KryptonSky ndimbal la bu AI bu ñuy jëfandikoo ci macOS, Windows ak Linux te doo fey dara.** Waxal walla nga bind ngir mu ubbi porogaraam yi, bës ci butoŋ yi te bind ci palanteer yu wuute. Jëfandikool [ChatGPT](#connections) jaarale ko ci Codex walla tànnal [Gemini Live](#connections). Boo amul internet, jëfandikool [Ollama](#local) ak [Whisper](#local).
 
-**[Yebbil Opensky](#download)** · [Jënd ak sa baat · 33 s](https://saadkamal.github.io/opensky/#demo) · [Tàmbali liggéey](#quick-start) · [Wuute gi nekk ci diggante Opensky ak OpenAI Skydive](#compare)
+**[Yebbil KryptonSky](#download)** · [Jënd ak sa baat · 33 s](https://saadkamal.github.io/opensky/#demo) · [Tàmbali liggéey](#quick-start) · [Wuute gi nekk ci diggante KryptonSky ak OpenAI Skydive](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="Jënd ak sa baat · 33 s"></a>
+  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/kryptonsky.gif" width="640" alt="Jënd ak sa baat · 33 s"></a>
 </p>
 
-**“Mën nga ma won li jëndkat yi wax?”** Opensky gis na ne benn xalaat bi ci xëtu kamera bu ros bi, ci kamera bu weex bi lañu koy wax.
+**“Mën nga ma won li jëndkat yi wax?”** KryptonSky gis na ne benn xalaat bi ci xëtu kamera bu ros bi, ci kamera bu weex bi lañu koy wax.
 
-[Ndigeel yi dox ci ordinatër bi](#commands) · [Tànnal jokkoo](#connections) · [Model yi dox ci ordinatër bi](#local) · [Gaawaayu tontu](#latency) · [Njëg](#costs) · [Defar Opensky ak kóod bi](#build-from-source)
+[Ndigeel yi dox ci ordinatër bi](#commands) · [Tànnal jokkoo](#connections) · [Model yi dox ci ordinatër bi](#local) · [Gaawaayu tontu](#latency) · [Njëg](#costs) · [Defar KryptonSky ak kóod bi](#build-from-source)
 
 <a id="download"></a>
 
-## Yebbil Opensky
+## Yebbil KryptonSky
 
-[Opensky 0.7.0](https://github.com/saadkamal/opensky/releases/tag/v0.7.0) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.7.0/SHA256SUMS) · [Linux / Omarchy](../linux.md)
+[KryptonSky 0.7.0](https://github.com/Kryptoniannn/kryptonsky/releases/tag/v0.7.0) · [SHA-256](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/SHA256SUMS) · [Linux / Omarchy](../linux.md)
 
-| Sistem | Yebbil Opensky | Samp |
+| Sistem | Yebbil KryptonSky | Samp |
 | --- | --- | --- |
-| macOS · Apple Silicon · 0.7.0 | [**DMG**](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-mac-arm64.zip) | Ubbil DMG te diri Opensky ci **Applications**. |
-| Windows · x64 · 0.7.0 | [**EXE**](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-win-x64.zip) | Tambalil `Setup.exe`. Soo tànnee ZIP, génnel dosiye bi bépp te ubbi `Opensky.exe`. |
-| Linux · x64 · 0.7.0 | [**AppImage**](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-linux-x64.AppImage) · [**tar.gz**](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-linux-x64.tar.gz) | Sampal [jumtukaayi biro bi](../linux.md), génne dencukaay yi te tambali `./opensky`. Ngir tàmbali AppImage (`chmod +x Opensky-0.7.0-linux-x64.AppImage && ./Opensky-0.7.0-linux-x64.AppImage`). |
+| macOS · Apple Silicon · 0.7.0 | [**DMG**](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-mac-arm64.dmg) · [ZIP](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-mac-arm64.zip) | Ubbil DMG te diri KryptonSky ci **Applications**. |
+| Windows · x64 · 0.7.0 | [**EXE**](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-win-x64-Setup.exe) · [ZIP](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-win-x64.zip) | Tambalil `Setup.exe`. Soo tànnee ZIP, génnel dosiye bi bépp te ubbi `KryptonSky.exe`. |
+| Linux · x64 · 0.7.0 | [**AppImage**](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-linux-x64.AppImage) · [**tar.gz**](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-linux-x64.tar.gz) | Sampal [jumtukaayi biro bi](../linux.md), génne dencukaay yi te tambali `./opensky`. Ngir tàmbali AppImage (`chmod +x KryptonSky-0.7.0-linux-x64.AppImage && ./KryptonSky-0.7.0-linux-x64.AppImage`). |
 
 Ñu xaatim nañu pake Mac ak Windows yi. Apple nangu na porogaraamu Mac ak nataalu disk bi. X11 dafay jëfandikoo `xdotool`. Ci Omarchy toppal tegtalu Hyprland ngir barr bi toog ci kaw te nga tëral gàttal yi. Hyprland soxla na benn seetu buy dox.
 
-[GNOME / Wayland · Defar Opensky ak kóod bi](../linux.md#gnome-on-wayland)
+[GNOME / Wayland · Defar KryptonSky ak kóod bi](../linux.md#gnome-on-wayland)
 
 **Windows 0.7.0** · [Settings → Preferences → Pointer tolerance → Controller](../commands.md#gamepads-and-pointer-drift)
 
@@ -43,10 +43,10 @@ Seetal yeesal yi ci **Settings → Preferences → Check for Updates** walla ci 
 ## Tàmbali liggéey
 
 1. Soo amul kont, tànnal **Skip for now**. Bindal `label Salaam`, bës <kbd>Enter</kbd>. Nuyoo bi dina feeñ. Bindal `open downloads` ngir ubbi wayndare Downloads.
-2. Ngir wax walla laaj lu jëm ci seetu bi, ubbil **Settings → Connection** te tànn **Voice** walla **Live audio + video**. Gemini 4 Live moo jiitu boo amee caabi Google AI Studio. Opensky mën na gis sa dugg ChatGPT ci Codex. Tànnal **Continue → Check all permissions**. Ci Mac may **Accessibility** ak **Screen Recording**, ubbiwaat su ko laajee. Mayal **Microphone** ngir wax. Windows mënta jiite palanteer yu am sañ-sañu admin. Linux dina seet jumtukaayi biro bi.
-3. Tànnal **Start listening** walla **Use text only**. Ngir model bu bind, tànnal **Save changes**. Joxekat ak model bi dañuy feeñ ci suufu bérabu bind bi. Ubbil barr bi ak <kbd>Ctrl</kbd> + <kbd>Space</kbd> walla **Show Opensky** ci bérabu màndarga sistem bi. Barr bi dafay nëbbu buy liggéey. Seetal **Preferences** su gàttal yi daje.
+2. Ngir wax walla laaj lu jëm ci seetu bi, ubbil **Settings → Connection** te tànn **Voice** walla **Live audio + video**. Gemini 4 Live moo jiitu boo amee caabi Google AI Studio. KryptonSky mën na gis sa dugg ChatGPT ci Codex. Tànnal **Continue → Check all permissions**. Ci Mac may **Accessibility** ak **Screen Recording**, ubbiwaat su ko laajee. Mayal **Microphone** ngir wax. Windows mënta jiite palanteer yu am sañ-sañu admin. Linux dina seet jumtukaayi biro bi.
+3. Tànnal **Start listening** walla **Use text only**. Ngir model bu bind, tànnal **Save changes**. Joxekat ak model bi dañuy feeñ ci suufu bérabu bind bi. Ubbil barr bi ak <kbd>Ctrl</kbd> + <kbd>Space</kbd> walla **Show KryptonSky** ci bérabu màndarga sistem bi. Barr bi dafay nëbbu buy liggéey. Seetal **Preferences** su gàttal yi daje.
 
-Ci Mac, tànnal **Settings → Permissions → Microphone → Allow**. Bu ñu ko teree, may Opensky sañ-sañ ci **Privacy & Security → Microphone** ci macOS. Tëjal porogaraam bi ba noppi ubbiwaat ko.
+Ci Mac, tànnal **Settings → Permissions → Microphone → Allow**. Bu ñu ko teree, may KryptonSky sañ-sañ ci **Privacy & Security → Microphone** ci macOS. Tëjal porogaraam bi ba noppi ubbiwaat ko.
 
 ### Jëfandikool sa làkk
 
@@ -75,7 +75,7 @@ Bësal **Stop** ci barr bi walla ci bérabu màndarga yi ngir taxawal séddoo la
 
 ## Jënd ak sa baat
 
-Ci wideo bi Opensky gis na Instax Mini 13 bu roos ci JB Hi-Fi, ubbi xalaati jëfandikukat yi, teg kamera bi ci pañe bi ba ñu ko ko waxee. Nattu bi ci Linux ak GPT-6.3 Astra ak **Fast** jël na 73 saa. Ñu wàññi négandiku yi, dolli leeral ak misik.
+Ci wideo bi KryptonSky gis na Instax Mini 13 bu roos ci JB Hi-Fi, ubbi xalaati jëfandikukat yi, teg kamera bi ci pañe bi ba ñu ko ko waxee. Nattu bi ci Linux ak GPT-6.3 Astra ak **Fast** jël na 73 saa. Ñu wàññi négandiku yi, dolli leeral ak misik.
 
 [![Jënd ak sa baat · 33 s](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
 
@@ -85,7 +85,7 @@ Ci wideo bi Opensky gis na Instax Mini 13 bu roos ci JB Hi-Fi, ubbi xalaati jëf
 
 [**3:40 · 2048 → LibreOffice → Excalidraw → nataalu biro bu bees**](https://saadkamal.github.io/opensky/#stargazing)
 
-### Palanteeri Opensky
+### Palanteeri KryptonSky
 
 | Ndigeel | Voice |
 | --- | --- |
@@ -97,11 +97,11 @@ Ci wideo bi Opensky gis na Instax Mini 13 bu roos ci JB Hi-Fi, ubbi xalaati jëf
 
 <a id="compare"></a>
 
-## Wuute gi nekk ci diggante Opensky ak OpenAI Skydive
+## Wuute gi nekk ci diggante KryptonSky ak OpenAI Skydive
 
-| | Opensky | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
+| | KryptonSky | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
 | --- | --- | --- |
-| Yebbil Opensky | [macOS · Windows · Linux](#download) | [ChatGPT · macOS 26+](https://learn.chatgpt.com/docs/features/skydive) |
+| Yebbil KryptonSky | [macOS · Windows · Linux](#download) | [ChatGPT · macOS 26+](https://learn.chatgpt.com/docs/features/skydive) |
 | Tànnal jokkoo | [ChatGPT · Gemini Live · OpenRouter](#connections) · [Ollama · Whisper](#local) | OpenAI · ChatGPT |
 | [Njëg](#costs) | $0 · [MIT](../../LICENSE) | [ChatGPT Pro · Business Premium](https://learn.chatgpt.com/docs/features/skydive) |
 
@@ -109,9 +109,9 @@ Ci wideo bi Opensky gis na Instax Mini 13 bu roos ci JB Hi-Fi, ubbi xalaati jëf
 
 **Mën naa joxe ndigal ak sama baat su internet amul?** Waaw. Yebalal ci sa ordinatër ab model buy dégg nataal ak Whisper buy dégg ay làkk yu bari. Dawal leen ñoom ñaar ci sa ordinatër te nga dindi liggéeyu cloud bi ci Ollama. [Model yi dox ci ordinatër bi](#local)
 
-**Lan laa man a laaj Opensky?** “Won ma butoŋ bi ngay bës ngir fay mikro bi.”
+**Lan laa man a laaj KryptonSky?** “Won ma butoŋ bi ngay bës ngir fay mikro bi.”
 
-[Opensky vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
+[KryptonSky vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
 
 <a id="connections"></a>
 
@@ -173,13 +173,13 @@ Ci M3 Max bu am 48 GB, Whisper bu waaj na laaj yëngal xët wi 369 ms gannaaw ba
 | Qwen3-VL 4B · Ollama | 2.33 s | 7/7 |
 | Qwen3-VL 8B · Ollama | 4.94 s | 7/7 |
 
-[Opensky](https://saadkamal.github.io/opensky/inside-opensky/) · [Gemini Live](../latency.md) · [Whisper](../benchmarks/whisper.md) · [CSV / JSON](../benchmarks/)
+[KryptonSky](https://saadkamal.github.io/opensky/inside-opensky/) · [Gemini Live](../latency.md) · [Whisper](../benchmarks/whisper.md) · [CSV / JSON](../benchmarks/)
 
 <a id="costs"></a>
 
 ## Njëg
 
-Opensky amul pey. Ndigeel ak model yi dox ci ordinatër bi amuñu peyu API. ChatGPT dafay jëfandikoo sa cér ci Codex. Njëgu USD yi dañuy lim 30 ndigeel yu 6 saa ci waxtu, benn jëf ak toppandoo ci ndigeel bu nekk, ak jokkoo bu bees ci ñetti ndigeel. Layi Gemini Live yi wuute nañu ci diiru séddoo.
+KryptonSky amul pey. Ndigeel ak model yi dox ci ordinatër bi amuñu peyu API. ChatGPT dafay jëfandikoo sa cér ci Codex. Njëgu USD yi dañuy lim 30 ndigeel yu 6 saa ci waxtu, benn jëf ak toppandoo ci ndigeel bu nekk, ak jokkoo bu bees ci ñetti ndigeel. Layi Gemini Live yi wuute nañu ci diiru séddoo.
 
 | Jokkoo | 1 h | 5 h | 8 h |
 | --- | --- | --- | --- |
@@ -198,14 +198,14 @@ Su limu model yi neen, tambalil server bi te bës **Refresh**. Boo gisee **Text 
 
 <a id="build-from-source"></a>
 
-## Defar Opensky ak kóod bi
+## Defar KryptonSky ak kóod bi
 
 Defar nañu porogaraam bi, nattu yi ak pake yi ci Codex ak [GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra).
 
 Jëfandikool Node.js 24 ak npm. Ci Linux sampal [jumtukaayi biro bi](../linux.md) ba noppi.
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
+git clone https://github.com/Kryptoniannn/kryptonsky.git
 cd opensky
 npm ci
 npm start
@@ -215,6 +215,6 @@ Tambalil `npm run check` ngir nattu yu soxlawul internet, `npm run smoke` ngir n
 
 ## Wall ak sañ-sañ
 
-[CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/commands.js`](../../app/commands.js) · [`app/main.js`](../../app/main.js) · [GitHub Issues](https://github.com/saadkamal/opensky/issues/new?template=bug.yml) · [MIT](../../LICENSE) · [Demo](../../demo/README.md#credits)
+[CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/commands.js`](../../app/commands.js) · [`app/main.js`](../../app/main.js) · [GitHub Issues](https://github.com/Kryptoniannn/kryptonsky/issues/new?template=bug.yml) · [MIT](../../LICENSE) · [Demo](../../demo/README.md#credits)
 
-Opensky liggéey bu moom boppam la ci sañ-sañu MIT. Mën nga ko jëfandikoo, soppi walla am sa royu bopp. Soxlawul kont Opensky walla server bu sutura. Model ak sarwiisi ñeneen am nañu seen sàrt. Sañ-sañu bind 2026 Saad Kamal ak ñi jàppale ci Opensky.
+KryptonSky liggéey bu moom boppam la ci sañ-sañu MIT. Mën nga ko jëfandikoo, soppi walla am sa royu bopp. Soxlawul kont KryptonSky walla server bu sutura. Model ak sarwiisi ñeneen am nañu seen sàrt. Sañ-sañu bind 2026 Saad Kamal ak ñi jàppale ci KryptonSky.

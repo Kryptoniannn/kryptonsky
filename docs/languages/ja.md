@@ -1,20 +1,20 @@
 [← 言語一覧](README.md) · 日本語 · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../banner.png" width="600" alt="Opensky"></a>
+  <a href="https://saadkamal.github.io/opensky/"><img src="../banner.png" width="600" alt="KryptonSky"></a>
 </p>
 
-# Opensky — OpenAI Skydive に代わる最高のオープンソースアプリ
+# KryptonSky — OpenAI Skydive に代わる最高のオープンソースアプリ
 
-**Opensky は macOS、Windows、Linux で使える無料のデスクトップ AI エージェントです。** 音声やテキストで頼むと、アプリを開いたり、複数のウィンドウをまたいでクリックや文字入力をしたりできます。Codex 経由で [ChatGPT](#connections) を使うことも、[Gemini Live](#connections) を選ぶこともできます。[Ollama](#local) と [Whisper](#local) を組み合わせればオフラインでも動作します。
+**KryptonSky は macOS、Windows、Linux で使える無料のデスクトップ AI エージェントです。** 音声やテキストで頼むと、アプリを開いたり、複数のウィンドウをまたいでクリックや文字入力をしたりできます。Codex 経由で [ChatGPT](#connections) を使うことも、[Gemini Live](#connections) を選ぶこともできます。[Ollama](#local) と [Whisper](#local) を組み合わせればオフラインでも動作します。
 
-**[ダウンロード](#download)** · [音声で買い物 · 33 秒](https://saadkamal.github.io/opensky/#demo) · [クイックスタート](#quick-start) · [Opensky と OpenAI Skydive の違い](#compare)
+**[ダウンロード](#download)** · [音声で買い物 · 33 秒](https://saadkamal.github.io/opensky/#demo) · [クイックスタート](#quick-start) · [KryptonSky と OpenAI Skydive の違い](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="音声で買い物 · 33 秒"></a>
+  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/kryptonsky.gif" width="640" alt="音声で買い物 · 33 秒"></a>
 </p>
 
-**「レビューを見せてくれる？」** Opensky はピンクのカメラのページでレビューを1件見つけ、白いモデルについての投稿だと教えてくれます。
+**「レビューを見せてくれる？」** KryptonSky はピンクのカメラのページでレビューを1件見つけ、白いモデルについての投稿だと教えてくれます。
 
 [接続先とモデル](#connections) · [ローカルで動かす](#local) · [応答速度](#latency) · [料金](#costs) · [ソースからビルド](#build-from-source)
 
@@ -22,7 +22,7 @@
 
 ## ダウンロード
 
-[Opensky 0.7.0](https://github.com/saadkamal/opensky/releases/tag/v0.7.0) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.7.0/SHA256SUMS) · [Linux / Omarchy](../linux.md)
+[KryptonSky 0.7.0](https://github.com/Kryptoniannn/kryptonsky/releases/tag/v0.7.0) · [SHA-256](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/SHA256SUMS) · [Linux / Omarchy](../linux.md)
 
 **Windows 0.7.0** · [Settings → Preferences → Pointer tolerance → Controller](../commands.md#gamepads-and-pointer-drift)
 
@@ -30,9 +30,9 @@
 
 | OS | ダウンロード | インストール |
 | --- | --- | --- |
-| macOS · Apple Silicon · 0.7.0 | [DMG](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-mac-arm64.zip) | DMG を開き、Opensky を **Applications** にドラッグします。 |
-| Windows · x64 · 0.7.0 | [Setup EXE](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-win-x64.zip) | セットアップを実行します。ZIP の場合はフォルダー全体を展開し、`Opensky.exe` を開きます。 |
-| Linux · x64 · 0.7.0 | [AppImage](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-linux-x64.AppImage) · [tar.gz](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-linux-x64.tar.gz) | AppImage の場合 `chmod +x Opensky-0.7.0-linux-x64.AppImage && ./Opensky-0.7.0-linux-x64.AppImage`. **tar.gz** · [デスクトップ用ツール](../linux.md)を導入し、展開したフォルダーで `./opensky` を実行します。 |
+| macOS · Apple Silicon · 0.7.0 | [DMG](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-mac-arm64.dmg) · [ZIP](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-mac-arm64.zip) | DMG を開き、KryptonSky を **Applications** にドラッグします。 |
+| Windows · x64 · 0.7.0 | [Setup EXE](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-win-x64-Setup.exe) · [ZIP](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-win-x64.zip) | セットアップを実行します。ZIP の場合はフォルダー全体を展開し、`KryptonSky.exe` を開きます。 |
+| Linux · x64 · 0.7.0 | [AppImage](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-linux-x64.AppImage) · [tar.gz](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-linux-x64.tar.gz) | AppImage の場合 `chmod +x KryptonSky-0.7.0-linux-x64.AppImage && ./KryptonSky-0.7.0-linux-x64.AppImage`. **tar.gz** · [デスクトップ用ツール](../linux.md)を導入し、展開したフォルダーで `./opensky` を実行します。 |
 
 Mac と Windows の配布物は署名済みです。Mac のアプリとディスクイメージは Apple の公証も済んでいます。X11 では `xdotool` が必要です。Omarchy / Hyprland では、ディスプレイを 1 台だけ有効にしてください。
 
@@ -56,14 +56,14 @@ JB Hi-Fi でピンクの Instax Mini 13 を探し、レビューを開いて、�
 
 1. 音声操作や画面についての質問にはセットアップの **Connection** を開きます。Google AI Studio のキーがあれば既定は **Gemini 4 Live** です。設定済みの接続先や Codex の ChatGPT ログインも検出します。音声には **Voice** または **Live audio + video** 対応のモデルを選びます。
 2. **Continue → Check all permissions** を選びます。Mac では **Accessibility** と **Screen Recording** を許可し、指示があればアプリを開き直します。Windows では管理者権限で実行しているウィンドウは操作できません。Linux ではツールの有無を確認します。音声には **Microphone** を許可します。
-3. **Start listening** または **Use text only** を選び、テキストモデルでは **Save changes** を押します。モデル名は入力欄の下に表示され、**Settings → Connection** で変更できます。<kbd>Ctrl</kbd> + <kbd>Space</kbd> またはトレイの **Show Opensky** でバーを開きます。操作中はバーがよけます。キーが競合する場合は **Preferences** を確認してください。
+3. **Start listening** または **Use text only** を選び、テキストモデルでは **Save changes** を押します。モデル名は入力欄の下に表示され、**Settings → Connection** で変更できます。<kbd>Ctrl</kbd> + <kbd>Space</kbd> またはトレイの **Show KryptonSky** でバーを開きます。操作中はバーがよけます。キーが競合する場合は **Preferences** を確認してください。
 
-Mac では **Settings → Permissions → Microphone → Allow** を選択します。許可しなかった場合は、macOS の **Privacy & Security → Microphone** で Opensky を有効にして、アプリを完全に終了してから開き直します。
+Mac では **Settings → Permissions → Microphone → Allow** を選択します。許可しなかった場合は、macOS の **Privacy & Security → Microphone** で KryptonSky を有効にして、アプリを完全に終了してから開き直します。
 
 > [!IMPORTANT]
 > バーやトレイの **Stop** でセッションを終了できます。グローバルショートカットが有効なら <kbd>Esc</kbd> で作業を中断し、1 秒以内にもう一度押すとバーを隠せます。Hyprland では `opensky --stop` または <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>Esc</kbd> を設定します。**Gemini Live と MiniCPM Live は無音の間もマイクとメイン画面を共有します。** MiniCPM は端末内で処理します。**Listen automatically on launch** を有効にすると起動時から共有されます。機密情報のあるウィンドウは閉じ、操作を見守ってください。停止前に実行された操作は元に戻りません。
 
-[Opensky · Security](../../SECURITY.md)
+[KryptonSky · Security](../../SECURITY.md)
 
 ### 日本語で使う
 
@@ -77,16 +77,16 @@ macOS でサンプルデータを表示しています。権限チェックは O
 
 | クイックスタート | **Settings → Connection** |
 | --- | --- |
-| ![Opensky](../screenshots/command.png) | ![Connection](../screenshots/connect.png) |
+| ![KryptonSky](../screenshots/command.png) | ![Connection](../screenshots/connect.png) |
 | ![Listening](../screenshots/listening.png) | ![Permissions](../screenshots/permissions.png) |
 
 [Gemini Live](../screenshots/gemini.png) · [OpenRouter](../screenshots/openrouter-neon.png) · [Vercel](../screenshots/vercel.png) · [Studio](../screenshots/studio.png) · [MiniCPM](../screenshots/minicpm.png) · [**Preferences**](../screenshots/preferences.png)
 
 <a id="compare"></a>
 
-## Opensky と OpenAI Skydive の違い
+## KryptonSky と OpenAI Skydive の違い
 
-| | Opensky | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
+| | KryptonSky | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
 | --- | --- | --- |
 | ダウンロード | [macOS · Windows · Linux](#download) | [ChatGPT · macOS 26+](https://learn.chatgpt.com/docs/features/skydive) |
 | 接続先とモデル | [ChatGPT · Gemini Live · OpenRouter](#connections) · [Ollama · Whisper](#local) | OpenAI · ChatGPT |
@@ -98,7 +98,7 @@ macOS でサンプルデータを表示しています。権限チェックは O
 
 **どんなことを頼めますか？** 「ミュートボタンを指して。」
 
-[Opensky vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
+[KryptonSky vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
 
 <a id="connections"></a>
 
@@ -123,7 +123,7 @@ ChatGPT は **Sign in** または `codex login` で接続します。Codex を�
 ## ローカルで動かす
 
 - **Ollama.** Ollama を起動し、`ollama pull qwen3-vl:2b-instruct` を実行して、**Settings → Connection** でモデルを選びます。オフラインで使うときは Ollama のクラウド機能を無効にします。既定の接続先は `127.0.0.1:11434` です。
-- **MonstarX Studio.** Mac または Windows の Studio で画像対応モデルを読み込みます。ネットワーク共有を切り、ポート `8080` のローカル API を使います。Opensky で **MonstarX Studio → Refresh** を選んで保存します。Studio 0.6.0 で画像を使うには **Memory Saver** を切ります。
+- **MonstarX Studio.** Mac または Windows の Studio で画像対応モデルを読み込みます。ネットワーク共有を切り、ポート `8080` のローカル API を使います。KryptonSky で **MonstarX Studio → Refresh** を選んで保存します。Studio 0.6.0 で画像を使うには **Memory Saver** を切ります。
 - **Whisper.** 下のコマンドには Node.js 22.18+ または 24、CMake、C++ ツールチェーン、curl、tar が必要です。多言語 `base` は 148 MB で、`--small` を追加すると 488 MB のモデルを取得します。**Refresh** で **Whisper ready** を確認します。短い発話を文字起こしした結果が組み込みコマンドと一致すると、画像を取得せずモデルの呼び出しも省略します。認識違いで意図しない操作が実行される可能性があるため、**Stop** を使える状態で試してください。
 
 ```sh
@@ -133,7 +133,7 @@ npm run setup:opensky -- whisper
 npm run opensky -- whisper
 ```
 
-- **MiniCPM Live.** 下のコマンドを Studio のソースフォルダーで実行します。約 6.8 GB のモデルを取得します。Opensky で **MiniCPM Live** を選び、画面上の色などを質問できます。無音でも 1 秒ごとに音声と JPEG をローカルに送ります。返答は文字で、デスクトップの操作には画像対応モデルと Whisper を使います。**Stop** はセッションを閉じ、`--memory-saver` の場合はモデルを解放します。サーバーは <kbd>Ctrl</kbd> + <kbd>C</kbd> で終了します。
+- **MiniCPM Live.** 下のコマンドを Studio のソースフォルダーで実行します。約 6.8 GB のモデルを取得します。KryptonSky で **MiniCPM Live** を選び、画面上の色などを質問できます。無音でも 1 秒ごとに音声と JPEG をローカルに送ります。返答は文字で、デスクトップの操作には画像対応モデルと Whisper を使います。**Stop** はセッションを閉じ、`--memory-saver` の場合はモデルを解放します。サーバーは <kbd>Ctrl</kbd> + <kbd>C</kbd> で終了します。
 
 ```sh
 npm run setup:opensky -- minicpm
@@ -148,7 +148,7 @@ npm run opensky -- minicpm --memory-saver
 
 画面をいつ取得するか、複数のモデルが同じチェックボックスをなぜ外したか、ライブの音声や映像を試して分かったことを記事にまとめました。[技術記事](https://saadkamal.github.io/opensky/inside-opensky/)
 
-元になった Skydive は操作中も画面と音声を追跡します。デスクトップの全機能を利用できる OpenAI の公開 API は見つかりませんでした。Gemini Live では操作中も情報を送れますが、動画は最大 1 fps なので画面の変化が届くまで最大約 1 秒かかります。Opensky は組み込みの指示を先に処理し、必要な場合に画面を取得します。
+元になった Skydive は操作中も画面と音声を追跡します。デスクトップの全機能を利用できる OpenAI の公開 API は見つかりませんでした。Gemini Live では操作中も情報を送れますが、動画は最大 1 fps なので画面の変化が届くまで最大約 1 秒かかります。KryptonSky は組み込みの指示を先に処理し、必要な場合に画面を取得します。
 
 模擬デスクトップを発話の途中で青から赤にすると、2 モデル各 4 回の全試行で「赤」を選びました。音声の終わりから操作リクエストまでの中央値は Gemini 4 Live（Google）が 1.31 秒、Gemini 3.8 Live（OpenRouter）が 1.16 秒でした。接続はそれぞれ 0.83 秒、3.47 秒。合成音声と実 API を使い、クリック前に測定を止めています。
 
@@ -170,7 +170,7 @@ MiniCPM Live は変化後の色を 6 回すべてで正答し、起動済みの�
 
 ## 料金
 
-Opensky は無料で、組み込み指示とローカルモデルに API 料金はありません。ChatGPT は Codex の利用枠を使います。下表は発話 6 秒の指示を毎時 30 回、それぞれ操作 1 回と追加応答 1 回、3 指示ごとに新しいセッションとして試算した米ドル額です。Gemini Live は同じ 30 指示でも共有を続ける時間で変わります。
+KryptonSky は無料で、組み込み指示とローカルモデルに API 料金はありません。ChatGPT は Codex の利用枠を使います。下表は発話 6 秒の指示を毎時 30 回、それぞれ操作 1 回と追加応答 1 回、3 指示ごとに新しいセッションとして試算した米ドル額です。Gemini Live は同じ 30 指示でも共有を続ける時間で変わります。
 
 | API | 1 h | 5 h | 8 h |
 | --- | --- | --- | --- |
@@ -197,7 +197,7 @@ Opensky は無料で、組み込み指示とローカルモデルに API 料金�
 
 空白の文書で入力とポインターの位置を確認してください。Hyprland は 1 画面で `grim`、`wtype`、`wlrctl`、XWayland を使います。ほかの Wayland デスクトップは操作できません。Linux でキーの保存には Secret Service か KWallet、トレイには StatusNotifier のホストが必要です。モデル一覧が空ならローカルサーバーを起動し **Refresh** を押し、**Text only** なら Whisper を確認します。ショートカットが効かなければ **Preferences** や Omarchy の割り当てを確認し、先に停止キーを試してください。
 
-[Linux / Omarchy](../linux.md) · [`opensky.lua`](../../packaging/omarchy/opensky.lua) · [GitHub Issues](https://github.com/saadkamal/opensky/issues/new?template=bug.yml)
+[Linux / Omarchy](../linux.md) · [`opensky.lua`](../../packaging/omarchy/opensky.lua) · [GitHub Issues](https://github.com/Kryptoniannn/kryptonsky/issues/new?template=bug.yml)
 
 <a id="build-from-source"></a>
 
@@ -208,7 +208,7 @@ Opensky は無料で、組み込み指示とローカルモデルに API 料金�
 Node.js 24 と npm を使います。Linux では先に[デスクトップ用ツール](../linux.md)を入れてください。
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
+git clone https://github.com/Kryptoniannn/kryptonsky.git
 cd opensky
 npm ci
 npm start
@@ -218,6 +218,6 @@ npm start
 
 [CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/`](../../app/) · [MIT](../../LICENSE)
 
-Opensky は独立したプロジェクトです。[MIT ライセンス](../../LICENSE)で使用、改変、フォークできます。Opensky 独自のアカウントやバックエンドは不要です。外部サービスやモデルの利用条件、[計測のクレジット](../../demo/README.md#credits)も確認できます。
+KryptonSky は独立したプロジェクトです。[MIT ライセンス](../../LICENSE)で使用、改変、フォークできます。KryptonSky 独自のアカウントやバックエンドは不要です。外部サービスやモデルの利用条件、[計測のクレジット](../../demo/README.md#credits)も確認できます。
 
 © 2026 Saad Kamal

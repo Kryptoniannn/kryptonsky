@@ -1,20 +1,20 @@
 [← Mitauro](README.md) · chiShona · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../banner.png" width="600" alt="Opensky"></a>
+  <a href="https://saadkamal.github.io/opensky/"><img src="../banner.png" width="600" alt="KryptonSky"></a>
 </p>
 
-# Opensky — Chirongwa chakanakisisa chine kodhi yakavhurika chinotsiva OpenAI Skydive
+# KryptonSky — Chirongwa chakanakisisa chine kodhi yakavhurika chinotsiva OpenAI Skydive
 
-**Opensky mubatsiri weAI wepachena pa macOS, Windows neLinux.** Muudze nezwi kana kunyora kuti avhure mapurogiramu, adzvanye mabhatani uye anyore mumahwindo akasiyana. Shandisa [ChatGPT](#connections) kuburikidza neCodex kana sarudza [Gemini Live](#connections). Kana usina indaneti, shandisa [Ollama](#local) ne[Whisper](#local).
+**KryptonSky mubatsiri weAI wepachena pa macOS, Windows neLinux.** Muudze nezwi kana kunyora kuti avhure mapurogiramu, adzvanye mabhatani uye anyore mumahwindo akasiyana. Shandisa [ChatGPT](#connections) kuburikidza neCodex kana sarudza [Gemini Live](#connections). Kana usina indaneti, shandisa [Ollama](#local) ne[Whisper](#local).
 
-**[Dhaunirodha](#download)** · [Kutenga nezwi · 33 s](https://saadkamal.github.io/opensky/#demo) · [Kutanga kushandisa](#quick-start) · [Kuenzanisa Opensky neOpenAI Skydive](#compare)
+**[Dhaunirodha](#download)** · [Kutenga nezwi · 33 s](https://saadkamal.github.io/opensky/#demo) · [Kutanga kushandisa](#quick-start) · [Kuenzanisa KryptonSky neOpenAI Skydive](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="Kutenga nezwi · 33 s"></a>
+  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/kryptonsky.gif" width="640" alt="Kutenga nezwi · 33 s"></a>
 </p>
 
-**“Ungandiratidza zvakataurwa nevatengi here?”** Opensky inoona kuti mashoko emutengi mumwe chete ari papeji yekamera yepingi anotaura nezvekamera chena.
+**“Ungandiratidza zvakataurwa nevatengi here?”** KryptonSky inoona kuti mashoko emutengi mumwe chete ari papeji yekamera yepingi anotaura nezvekamera chena.
 
 [Mirayiro yemukombiyuta](#commands) · [Sarudza chinobatanidza](#connections) · [Modhi dzemukombiyuta](#local) · [Kukurumidza kupindura](#latency) · [Mari](#costs) · [Kuvaka nekodhi](#build-from-source)
 
@@ -22,13 +22,13 @@
 
 ## Dhaunirodha
 
-[Opensky 0.7.0](https://github.com/saadkamal/opensky/releases/tag/v0.7.0) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.7.0/SHA256SUMS) · [Linux / Omarchy](../linux.md)
+[KryptonSky 0.7.0](https://github.com/Kryptoniannn/kryptonsky/releases/tag/v0.7.0) · [SHA-256](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/SHA256SUMS) · [Linux / Omarchy](../linux.md)
 
 | Sisitimu | Dhaunirodha | Kuisa |
 | --- | --- | --- |
-| macOS · Apple Silicon · 0.7.0 | [**DMG**](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-mac-arm64.zip) | Vhura DMG wokwevera Opensky mu **Applications**. |
-| Windows · x64 · 0.7.0 | [**EXE**](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-win-x64.zip) | Mhanyisa `Setup.exe`. PaZIP buritsa forodha yose wovhura `Opensky.exe`. |
-| Linux · x64 · 0.7.0 | [**AppImage**](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-linux-x64.AppImage) · [**tar.gz**](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-linux-x64.tar.gz) | Isa [maturusi edesktop](../linux.md), buritsa mafaira womhanyisa `./opensky`. Kumhanyisa AppImage (`chmod +x Opensky-0.7.0-linux-x64.AppImage && ./Opensky-0.7.0-linux-x64.AppImage`). |
+| macOS · Apple Silicon · 0.7.0 | [**DMG**](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-mac-arm64.dmg) · [ZIP](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-mac-arm64.zip) | Vhura DMG wokwevera KryptonSky mu **Applications**. |
+| Windows · x64 · 0.7.0 | [**EXE**](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-win-x64-Setup.exe) · [ZIP](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-win-x64.zip) | Mhanyisa `Setup.exe`. PaZIP buritsa forodha yose wovhura `KryptonSky.exe`. |
+| Linux · x64 · 0.7.0 | [**AppImage**](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-linux-x64.AppImage) · [**tar.gz**](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-linux-x64.tar.gz) | Isa [maturusi edesktop](../linux.md), buritsa mafaira womhanyisa `./opensky`. Kumhanyisa AppImage (`chmod +x KryptonSky-0.7.0-linux-x64.AppImage && ./KryptonSky-0.7.0-linux-x64.AppImage`). |
 
 Mapakeji eMac neWindows ane siginicha yedhijitari. Apple yakasimbisa app yeMac nemufananidzo wedhisiki. X11 inoshandisa `xdotool`. PaOmarchy tevera gwara reHyprland kuti bha riyangarare uye uise mapfupiso. Hyprland inoda chidzitiro chimwe chinoshanda.
 
@@ -43,10 +43,10 @@ Tarisa zvitsva mu **Settings → Preferences → Check for Updates** kana mutire
 ## Kutanga kushandisa
 
 1. Kuyedza usina akaundi, sarudza **Skip for now**. Nyora `label Mhoro` wodzvanya <kbd>Enter</kbd>. “Mhoro” ichaonekwa pachidzitiro. Nyora `open downloads` kuti uvhure folda yeDownloads.
-2. Kuti utaure kana kubvunza nezvechidzitiro, vhura **Settings → Connection** wosarudza **Voice** kana **Live audio + video**. Nekiyi yeGoogle AI Studio sarudzo yokutanga iGemini 4 Live. Opensky inogona kuona kupinda muChatGPT kweCodex. Sarudza **Continue → Check all permissions**. PaMac bvumira **Accessibility** ne **Screen Recording** wovhurazve pazvinodiwa. Bvumira **Microphone** yezwi. Windows haigoni kudzora hwindo rine mvumo yakakwirira. Linux inoongorora maturusi.
-3. Sarudza **Start listening** kana **Use text only**. Pamodhi yemashoko dzvanya **Save changes**. Mupi nemodhi zvinoonekwa pasi pekunyora. Vhura bha ne <kbd>Ctrl</kbd> + <kbd>Space</kbd> kana **Show Opensky** mutireyi. Rinovanda parinoshanda. Tarisa **Preferences** kana chidimburiso chichishandiswa neimwe app.
+2. Kuti utaure kana kubvunza nezvechidzitiro, vhura **Settings → Connection** wosarudza **Voice** kana **Live audio + video**. Nekiyi yeGoogle AI Studio sarudzo yokutanga iGemini 4 Live. KryptonSky inogona kuona kupinda muChatGPT kweCodex. Sarudza **Continue → Check all permissions**. PaMac bvumira **Accessibility** ne **Screen Recording** wovhurazve pazvinodiwa. Bvumira **Microphone** yezwi. Windows haigoni kudzora hwindo rine mvumo yakakwirira. Linux inoongorora maturusi.
+3. Sarudza **Start listening** kana **Use text only**. Pamodhi yemashoko dzvanya **Save changes**. Mupi nemodhi zvinoonekwa pasi pekunyora. Vhura bha ne <kbd>Ctrl</kbd> + <kbd>Space</kbd> kana **Show KryptonSky** mutireyi. Rinovanda parinoshanda. Tarisa **Preferences** kana chidimburiso chichishandiswa neimwe app.
 
-PaMac, sarudza **Settings → Permissions → Microphone → Allow**. Kana mvumo yarambwa, bvumira Opensky mu **Privacy & Security → Microphone** ye macOS, vhara chirongwa chose wochivhurazve.
+PaMac, sarudza **Settings → Permissions → Microphone → Allow**. Kana mvumo yarambwa, bvumira KryptonSky mu **Privacy & Security → Microphone** ye macOS, vhara chirongwa chose wochivhurazve.
 
 ### Shandisa mutauro wako
 
@@ -75,7 +75,7 @@ Dzvanya **Stop** mubha kana mutireyi kuti upedze kugovera usati wanyora murayiro
 
 ## Kutenga nezwi
 
-Muvhidhiyo Opensky yakatsvaga Instax Mini 13 yepingi paJB Hi-Fi, ikavhura ongororo, ikawedzera kamera mudengu payakakumbirwa. Muedzo weLinux neGPT-6.3 Astra mu **Fast** wakatora masekonzi 73. Kumirira kwakapfupiswa uye kwakawedzerwa rondedzero nemimhanzi.
+Muvhidhiyo KryptonSky yakatsvaga Instax Mini 13 yepingi paJB Hi-Fi, ikavhura ongororo, ikawedzera kamera mudengu payakakumbirwa. Muedzo weLinux neGPT-6.3 Astra mu **Fast** wakatora masekonzi 73. Kumirira kwakapfupiswa uye kwakawedzerwa rondedzero nemimhanzi.
 
 [![Kutenga nezwi · 33 s](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
 
@@ -85,7 +85,7 @@ Muvhidhiyo Opensky yakatsvaga Instax Mini 13 yepingi paJB Hi-Fi, ikavhura ongoro
 
 [**3:40 · 2048 → LibreOffice → Excalidraw → mufananidzo mutsva wedesktop**](https://saadkamal.github.io/opensky/#stargazing)
 
-### Mahwindo eOpensky
+### Mahwindo eKryptonSky
 
 | Murayiro | Voice |
 | --- | --- |
@@ -97,9 +97,9 @@ Muvhidhiyo Opensky yakatsvaga Instax Mini 13 yepingi paJB Hi-Fi, ikavhura ongoro
 
 <a id="compare"></a>
 
-## Kuenzanisa Opensky neOpenAI Skydive
+## Kuenzanisa KryptonSky neOpenAI Skydive
 
-| | Opensky | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
+| | KryptonSky | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
 | --- | --- | --- |
 | Dhaunirodha | [macOS · Windows · Linux](#download) | [ChatGPT · macOS 26+](https://learn.chatgpt.com/docs/features/skydive) |
 | Sarudza chinobatanidza | [ChatGPT · Gemini Live · OpenRouter](#connections) · [Ollama · Whisper](#local) | OpenAI · ChatGPT |
@@ -109,9 +109,9 @@ Muvhidhiyo Opensky yakatsvaga Instax Mini 13 yepingi paJB Hi-Fi, ikavhura ongoro
 
 **Ndingapa mirayiro nezwi pasina indaneti here?** Hongu. Dhaunirodha modhi inonzwisisa mifananidzo neWhisper inonzwisisa mitauro yakawanda. Shandisa zvose pakombiyuta yako wodzima mabasa ecloud eOllama. [Modhi dzemukombiyuta](#local)
 
-**Chii chandingakumbira Opensky kuti iite?** “Ndiratidze bhatani rekudzima maikorofoni.”
+**Chii chandingakumbira KryptonSky kuti iite?** “Ndiratidze bhatani rekudzima maikorofoni.”
 
-[Opensky vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
+[KryptonSky vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
 
 <a id="connections"></a>
 
@@ -173,13 +173,13 @@ PaM3 Max ine 48 GB, Whisper yakagadzirira yakakumbira kufambisa peji pa369 ms ku
 | Qwen3-VL 4B · Ollama | 2.33 s | 7/7 |
 | Qwen3-VL 8B · Ollama | 4.94 s | 7/7 |
 
-[Opensky](https://saadkamal.github.io/opensky/inside-opensky/) · [Gemini Live](../latency.md) · [Whisper](../benchmarks/whisper.md) · [CSV / JSON](../benchmarks/)
+[KryptonSky](https://saadkamal.github.io/opensky/inside-opensky/) · [Gemini Live](../latency.md) · [Whisper](../benchmarks/whisper.md) · [CSV / JSON](../benchmarks/)
 
 <a id="costs"></a>
 
 ## Mari
 
-Opensky ndeyemahara. Mirayiro nemodhi dzemukombiyuta hazvina muripo weAPI. ChatGPT inoshandisa mugove weCodex. Fungidziro yeUSD inoti mirayiro 30 ine masekonzi matanhatu paawa, chiito nekutevera pamurayiro, nechikamu chitsva pamirayiro mitatu. Mitsara miviri yeGemini Live inosiyana nenguva yokugovera.
+KryptonSky ndeyemahara. Mirayiro nemodhi dzemukombiyuta hazvina muripo weAPI. ChatGPT inoshandisa mugove weCodex. Fungidziro yeUSD inoti mirayiro 30 ine masekonzi matanhatu paawa, chiito nekutevera pamurayiro, nechikamu chitsva pamirayiro mitatu. Mitsara miviri yeGemini Live inosiyana nenguva yokugovera.
 
 | Chinobatanidza | 1 h | 5 h | 8 h |
 | --- | --- | --- | --- |
@@ -205,7 +205,7 @@ Chirongwa, miedzo nemapakeji zvakagadzirwa muCodex ne [GPT-6.3 Astra](https://de
 Shandisa Node.js 24 nenpm. PaLinux tanga ne [maturusi edesktop](../linux.md).
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
+git clone https://github.com/Kryptoniannn/kryptonsky.git
 cd opensky
 npm ci
 npm start
@@ -215,6 +215,6 @@ Shandisa `npm run check` kuongorora fomati nemiedzo isina indaneti, `npm run smo
 
 ## Mupiro nerezinesi
 
-[CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/commands.js`](../../app/commands.js) · [`app/main.js`](../../app/main.js) · [GitHub Issues](https://github.com/saadkamal/opensky/issues/new?template=bug.yml) · [MIT](../../LICENSE) · [Demo](../../demo/README.md#credits)
+[CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/commands.js`](../../app/commands.js) · [`app/main.js`](../../app/main.js) · [GitHub Issues](https://github.com/Kryptoniannn/kryptonsky/issues/new?template=bug.yml) · [MIT](../../LICENSE) · [Demo](../../demo/README.md#credits)
 
-Opensky ipurojekiti yakazvimirira ine rezinesi reMIT. Unogona kuishandisa, kuichinja kana kuita kopi yako. Hapadiwi akaundi yeOpensky kana sevha yakavanzika. Mamwe mamodhi nemasevhisi ane mitemo yawo. Kodzero dzekutsikisa 2026 Saad Kamal nevabatsiri veOpensky.
+KryptonSky ipurojekiti yakazvimirira ine rezinesi reMIT. Unogona kuishandisa, kuichinja kana kuita kopi yako. Hapadiwi akaundi yeKryptonSky kana sevha yakavanzika. Mamwe mamodhi nemasevhisi ane mitemo yawo. Kodzero dzekutsikisa 2026 Saad Kamal nevabatsiri veKryptonSky.

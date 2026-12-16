@@ -32,7 +32,7 @@ test("Chinese UI honors the script before the region and survives a second looku
 
 test("Chinese privacy and review prompts preserve recipients, consent and diagnostics", () => {
   const notice =
-    "Opening Opensky will stream your mic and primary screen to {provider} until you stop. API charges may apply.";
+    "Opening KryptonSky will stream your mic and primary screen to {provider} until you stop. API charges may apply.";
   for (const [locale, privacy, allow] of [
     [
       "zh-Hans",
@@ -89,10 +89,10 @@ test("the action approval warning covers the risks in every UI language", () => 
 
 test("provider notices preserve dynamic values and privacy details", () => {
   const notice =
-    "Opening Opensky will stream your mic and primary screen to {provider} until you stop. API charges may apply.";
+    "Opening KryptonSky will stream your mic and primary screen to {provider} until you stop. API charges may apply.";
   assert.equal(
     translate("en", notice, { provider: "Google" }),
-    "Opening Opensky will stream your mic and primary screen to Google until you stop. API charges may apply.",
+    "Opening KryptonSky will stream your mic and primary screen to Google until you stop. API charges may apply.",
   );
   const ko = translate("ko", notice, { provider: "OpenRouter와 Google" });
   assert.match(ko, /중지할 때까지 마이크 음성과 주 화면/);
@@ -150,24 +150,24 @@ test("launch-at-login preferences are localized without changing the English cop
   ].map((pattern) => html.match(pattern)[1].trim().replace(/\s+/g, " "));
   const expected = {
     en: [
-      "Start Opensky at login",
-      "Opens quietly in the tray with the shortcut ready. The microphone and screen stay off until you ask. Quit closes Opensky until the next login or launch.",
-      "Available in the installed app. Use an OS launcher shortcut to open Opensky from a closed state.",
+      "Start KryptonSky at login",
+      "Opens quietly in the tray with the shortcut ready. The microphone and screen stay off until you ask. Quit closes KryptonSky until the next login or launch.",
+      "Available in the installed app. Use an OS launcher shortcut to open KryptonSky from a closed state.",
     ],
     ko: [
-      "로그인할 때 Opensky 시작",
-      "Opensky가 트레이에서 조용히 시작되며 단축키를 바로 사용할 수 있습니다. 사용자가 요청하기 전에는 마이크와 화면 공유가 꺼져 있습니다. 종료하면 다음에 로그인하거나 앱을 실행할 때까지 Opensky가 닫혀 있습니다.",
-      "설치된 앱에서 사용할 수 있습니다. Opensky가 종료된 상태에서는 운영체제의 앱 실행 바로가기로 열 수 있습니다.",
+      "로그인할 때 KryptonSky 시작",
+      "KryptonSky가 트레이에서 조용히 시작되며 단축키를 바로 사용할 수 있습니다. 사용자가 요청하기 전에는 마이크와 화면 공유가 꺼져 있습니다. 종료하면 다음에 로그인하거나 앱을 실행할 때까지 KryptonSky가 닫혀 있습니다.",
+      "설치된 앱에서 사용할 수 있습니다. KryptonSky가 종료된 상태에서는 운영체제의 앱 실행 바로가기로 열 수 있습니다.",
     ],
     "zh-Hans": [
-      "登录系统时启动 Opensky",
-      "Opensky 会在系统托盘中静默启动，快捷键可立即使用。麦克风和屏幕共享在你主动发起请求前保持关闭。退出后，Opensky 会保持关闭，直到下次登录或手动启动。",
-      "仅已安装的应用支持此选项。Opensky 已退出时，可以通过操作系统的启动快捷方式重新打开。",
+      "登录系统时启动 KryptonSky",
+      "KryptonSky 会在系统托盘中静默启动，快捷键可立即使用。麦克风和屏幕共享在你主动发起请求前保持关闭。退出后，KryptonSky 会保持关闭，直到下次登录或手动启动。",
+      "仅已安装的应用支持此选项。KryptonSky 已退出时，可以通过操作系统的启动快捷方式重新打开。",
     ],
     "zh-Hant": [
-      "登入系統時啟動 Opensky",
-      "Opensky 會在系統匣中靜默啟動，快速鍵可立即使用。麥克風與螢幕分享在你主動提出請求前保持關閉。結束程式後，Opensky 會保持關閉，直到下次登入或手動啟動。",
-      "僅已安裝的應用程式支援此選項。Opensky 已結束時，可以透過作業系統的啟動捷徑重新開啟。",
+      "登入系統時啟動 KryptonSky",
+      "KryptonSky 會在系統匣中靜默啟動，快速鍵可立即使用。麥克風與螢幕分享在你主動提出請求前保持關閉。結束程式後，KryptonSky 會保持關閉，直到下次登入或手動啟動。",
+      "僅已安裝的應用程式支援此選項。KryptonSky 已結束時，可以透過作業系統的啟動捷徑重新開啟。",
     ],
   };
   for (const [locale, copy] of Object.entries(expected))

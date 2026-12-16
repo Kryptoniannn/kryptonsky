@@ -1,20 +1,20 @@
 [← Sprog](README.md) · dansk · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../banner.png" width="600" alt="Opensky"></a>
+  <a href="https://saadkamal.github.io/opensky/"><img src="../banner.png" width="600" alt="KryptonSky"></a>
 </p>
 
-# Opensky — Det bedste open source-alternativ til OpenAI Skydive
+# KryptonSky — Det bedste open source-alternativ til OpenAI Skydive
 
-**Opensky er en gratis AI-agent til macOS, Windows og Linux.** Bed den med stemmen eller på skrift om at åbne programmer, klikke og skrive i forskellige vinduer. Brug [ChatGPT](#connections) via Codex eller [Gemini Live](#connections), eller arbejd offline med [Ollama](#local) og [Whisper](#local).
+**KryptonSky er en gratis AI-agent til macOS, Windows og Linux.** Bed den med stemmen eller på skrift om at åbne programmer, klikke og skrive i forskellige vinduer. Brug [ChatGPT](#connections) via Codex eller [Gemini Live](#connections), eller arbejd offline med [Ollama](#local) og [Whisper](#local).
 
-**[Download og installation](#download)** · [Demonstration · 33 s](https://saadkamal.github.io/opensky/#demo) · [Første start](#quick-start) · [Sammenligning af Opensky og OpenAI Skydive](#compare)
+**[Download og installation](#download)** · [Demonstration · 33 s](https://saadkamal.github.io/opensky/#demo) · [Første start](#quick-start) · [Sammenligning af KryptonSky og OpenAI Skydive](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="Demonstration · 33 s"></a>
+  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/kryptonsky.gif" width="640" alt="Demonstration · 33 s"></a>
 </p>
 
-**“Kan du vise mig anmeldelserne?”** Opensky finder den eneste anmeldelse på siden med det lyserøde kamera og gør opmærksom på, at den gælder den hvide model.
+**“Kan du vise mig anmeldelserne?”** KryptonSky finder den eneste anmeldelse på siden med det lyserøde kamera og gør opmærksom på, at den gælder den hvide model.
 
 [Vælg en forbindelse](#connections) · [Lokale modeller](#local) · [Svartider og arkitektur](#latency) · [Omkostninger](#costs) · [Byg fra kildekoden](#build-from-source)
 
@@ -22,13 +22,13 @@
 
 ## Download og installation
 
-[Opensky 0.7.0](https://github.com/saadkamal/opensky/releases/tag/v0.7.0) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.7.0/SHA256SUMS) · [Byg fra kildekoden](#build-from-source)
+[KryptonSky 0.7.0](https://github.com/Kryptoniannn/kryptonsky/releases/tag/v0.7.0) · [SHA-256](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/SHA256SUMS) · [Byg fra kildekoden](#build-from-source)
 
 | Platformen | Download | Installation |
 | --- | --- | --- |
-| macOS · Apple Silicon | [DMG](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-mac-arm64.zip) | Åbn DMG-filen på Mac, og træk Opensky til **Applications**. |
-| Windows · x64 | [Setup.exe](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-win-x64.zip) | Kør `Setup.exe` på Windows. For den bærbare ZIP, udvælg hele mappen og starte `Opensky.exe`. |
-| Linux · x64 | [AppImage](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-linux-x64.AppImage) · [tar.gz](https://github.com/saadkamal/opensky/releases/download/v0.7.0/Opensky-0.7.0-linux-x64.tar.gz) | **AppImage** — `chmod +x Opensky-0.7.0-linux-x64.AppImage` → `./Opensky-0.7.0-linux-x64.AppImage`. **tar.gz** — På Linux skal du installere værktøjerne, pakke arkivet ud og køre `./opensky`. [Linux-vejledning](../linux.md) |
+| macOS · Apple Silicon | [DMG](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-mac-arm64.dmg) · [ZIP](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-mac-arm64.zip) | Åbn DMG-filen på Mac, og træk KryptonSky til **Applications**. |
+| Windows · x64 | [Setup.exe](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-win-x64-Setup.exe) · [ZIP](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-win-x64.zip) | Kør `Setup.exe` på Windows. For den bærbare ZIP, udvælg hele mappen og starte `KryptonSky.exe`. |
+| Linux · x64 | [AppImage](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-linux-x64.AppImage) · [tar.gz](https://github.com/Kryptoniannn/kryptonsky/releases/download/v0.7.0/KryptonSky-0.7.0-linux-x64.tar.gz) | **AppImage** — `chmod +x KryptonSky-0.7.0-linux-x64.AppImage` → `./KryptonSky-0.7.0-linux-x64.AppImage`. **tar.gz** — På Linux skal du installere værktøjerne, pakke arkivet ud og køre `./opensky`. [Linux-vejledning](../linux.md) |
 
 **Windows 0.7.0** · [Settings → Preferences → Pointer tolerance → Controller](../commands.md#gamepads-and-pointer-drift)
 
@@ -40,9 +40,9 @@ Installationsfilerne til macOS og Windows er signeret. Apple har notariseret bå
 
 ## Demonstration
 
-[![Opensky indkøb via voice på Linux](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
+[![KryptonSky indkøb via voice på Linux](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
 
-I demonstrationen finder Opensky et lyserødt Instax Mini 13 hos JB Hi-Fi, åbner en anmeldelse og lægger kameraet i kurven efter anmodning. Optagelsen blev lavet på Linux med ChatGPT og GPT-6.3 Astra i tilstanden Fast. Kørslen tog 73 sekunder. Klippet på 33 sekunder er klippet for pauser og har fået syntetisk speak og musik. [Se med undertekster](https://saadkamal.github.io/opensky/#demo) · [MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
+I demonstrationen finder KryptonSky et lyserødt Instax Mini 13 hos JB Hi-Fi, åbner en anmeldelse og lægger kameraet i kurven efter anmodning. Optagelsen blev lavet på Linux med ChatGPT og GPT-6.3 Astra i tilstanden Fast. Kørslen tog 73 sekunder. Klippet på 33 sekunder er klippet for pauser og har fået syntetisk speak og musik. [Se med undertekster](https://saadkamal.github.io/opensky/#demo) · [MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
 
 [![Anden demonstration · 3:40 · 2048 → LibreOffice → Excalidraw → skrivebordsbaggrund](../demo/stargazing-preview.jpg)](https://saadkamal.github.io/opensky/#stargazing)
 
@@ -54,16 +54,16 @@ I demonstrationen finder Opensky et lyserødt Instax Mini 13 hos JB Hi-Fi, åbne
 
 Prøv uden en konto. Vælg **Skip for now**, skriv `label Hej`, og tryk på <kbd>Enter</kbd>. Hilsenen vises kort. Skriv `open downloads` for at åbne mappen med overførsler.
 
-1. **Connection** — Vælg udbyder og model under opsætningen eller i **Settings**. Opensky kan finde en eksisterende udbyderkonfiguration eller et ChatGPT-login via Codex. Uden en konfiguration foreslår den først Gemini 4 Live. Til talestyring skal du se efter **Voice** eller **Live audio + video**.
-2. **Continue → Check all permissions** — På Mac skal du give adgang til **Accessibility** og **Screen Recording**. Genåbn Opensky, hvis systemet beder dig om det. Giv adgang til **Microphone** til tale. På Windows kan appen ikke styre vinduer med forhøjede rettigheder. På Linux tjekker den de nødvendige værktøjer.
+1. **Connection** — Vælg udbyder og model under opsætningen eller i **Settings**. KryptonSky kan finde en eksisterende udbyderkonfiguration eller et ChatGPT-login via Codex. Uden en konfiguration foreslår den først Gemini 4 Live. Til talestyring skal du se efter **Voice** eller **Live audio + video**.
+2. **Continue → Check all permissions** — På Mac skal du give adgang til **Accessibility** og **Screen Recording**. Genåbn KryptonSky, hvis systemet beder dig om det. Giv adgang til **Microphone** til tale. På Windows kan appen ikke styre vinduer med forhøjede rettigheder. På Linux tjekker den de nødvendige værktøjer.
 3. **Start listening** / **Use text only** — Vælg stemme eller tekst. Gem indstillingerne for en tekstmodel med **Save changes**. Udbyderen og modellen vises under inputfeltet og kan skiftes under **Settings → Connection**.
 
-På Mac skal du vælge **Settings → Permissions → Microphone → Allow**. Hvis du afviste adgangen, skal du tillade Opensky i macOS-indstillingerne under **Privacy & Security → Microphone**. Luk derefter appen helt, og åbn den igen.
+På Mac skal du vælge **Settings → Permissions → Microphone → Allow**. Hvis du afviste adgangen, skal du tillade KryptonSky i macOS-indstillingerne under **Privacy & Security → Microphone**. Luk derefter appen helt, og åbn den igen.
 
-<kbd>Ctrl</kbd> + <kbd>Space</kbd> / **Show Opensky** — Vis linjen med genvejen eller menuen i systembakken. Linjen flytter sig, mens Opensky arbejder. Skift genvejen i **Preferences**, hvis den allerede er i brug.
+<kbd>Ctrl</kbd> + <kbd>Space</kbd> / **Show KryptonSky** — Vis linjen med genvejen eller menuen i systembakken. Linjen flytter sig, mens KryptonSky arbejder. Skift genvejen i **Preferences**, hvis den allerede er i brug.
 
 > [!IMPORTANT]
-> **Stop** — Afslut sessionen fra linjen eller menuen i systembakken. Gemini Live og MiniCPM Live deler lyd fra mikrofonen og din primære skærm, også når du er stille. MiniCPM behandler strømmen lokalt. **Listen automatically on launch** — Aktivér denne indstilling for at starte delingen, så snart Opensky åbner. Luk private vinduer, og hold øje med handlingerne. [Privatlivets fred og datastrømme](../../SECURITY.md)
+> **Stop** — Afslut sessionen fra linjen eller menuen i systembakken. Gemini Live og MiniCPM Live deler lyd fra mikrofonen og din primære skærm, også når du er stille. MiniCPM behandler strømmen lokalt. **Listen automatically on launch** — Aktivér denne indstilling for at starte delingen, så snart KryptonSky åbner. Luk private vinduer, og hold øje med handlingerne. [Privatlivets fred og datastrømme](../../SECURITY.md)
 
 <kbd>Esc</kbd> — Tryk én gang under en opgave for at stoppe den og igen inden for et sekund for at skjule linjen. Følg vejledningen til svævende vindue og genveje på Omarchy. <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>O</kbd> / <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>Esc</kbd> · `opensky --stop` · [Hyprland](../../packaging/omarchy/opensky.lua)
 
@@ -91,9 +91,9 @@ Skriv en kommando direkte ind i baren for at hoppe over modellen. Stop enhver li
 Længere anmodninger afhænger af modellen. For offline tale brug flersproget Whisper, når det understøtter sproget. Hvis man hvisker, kan man mislyde tale, og hvis man genkender en kommando, kan den handle øjeblikkeligt. [Whisper](../benchmarks/whisper.md)
 
 <table>
-<tr><td width="50%"><img src="../screenshots/command.png" alt="Opensky · command"></td><td width="50%"><img src="../screenshots/listening.png" alt="Opensky · listening"></td></tr>
+<tr><td width="50%"><img src="../screenshots/command.png" alt="KryptonSky · command"></td><td width="50%"><img src="../screenshots/listening.png" alt="KryptonSky · listening"></td></tr>
 <tr><td>Indtast en anmodning</td><td>Spørg højt</td></tr>
-<tr><td><img src="../screenshots/connect.png" alt="Opensky · Connection"></td><td><img src="../screenshots/permissions.png" alt="Opensky · Permissions"></td></tr>
+<tr><td><img src="../screenshots/connect.png" alt="KryptonSky · Connection"></td><td><img src="../screenshots/permissions.png" alt="KryptonSky · Permissions"></td></tr>
 <tr><td>Vælg forbindelse og model</td><td>Tjek desktop- og mikrofontilladelser</td></tr>
 </table>
 
@@ -101,9 +101,9 @@ Disse screenshots viser eksempel data på macOS. Tilladelseskontrol varierer eft
 
 <a id="compare"></a>
 
-## Sammenligning af Opensky og OpenAI Skydive
+## Sammenligning af KryptonSky og OpenAI Skydive
 
-| | Opensky | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
+| | KryptonSky | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
 | --- | --- | --- |
 | Download og installation | [macOS · Windows · Linux](#download) | [ChatGPT · macOS 26+](https://learn.chatgpt.com/docs/features/skydive) |
 | Vælg en forbindelse | [ChatGPT · Gemini Live · OpenRouter](#connections) · [Ollama · Whisper](#local) | OpenAI · ChatGPT |
@@ -113,9 +113,9 @@ Disse screenshots viser eksempel data på macOS. Tilladelseskontrol varierer eft
 
 **Kan jeg bruge stemmen uden internet?** Ja. Hent en model, der kan tolke billeder, og den flersprogede version af Whisper. Kør begge på din computer, og slå cloudfunktionerne i Ollama fra. [Lokale modeller](#local)
 
-**Hvad kan jeg bede Opensky om?** “Vis mig knappen til at slå mikrofonen fra.”
+**Hvad kan jeg bede KryptonSky om?** “Vis mig knappen til at slå mikrofonen fra.”
 
-[Opensky vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
+[KryptonSky vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
 
 <a id="connections"></a>
 
@@ -135,7 +135,7 @@ Disse screenshots viser eksempel data på macOS. Tilladelseskontrol varierer eft
 | MonstarX Studio | Bruger visionmodellen indlæst i Studio-appen på denne computer. [Whisper](../local.md#add-voice-with-whisper) · [MonstarX Studio](https://github.com/saadkamal/monstarx-studio) |
 | MiniCPM Live | Behandler lyd fra mikrofonen og skærmbilleder lokalt. Svarer med tekst uden en ekstra model eller API-nøgle. [MiniCPM Live](../local.md#minicpm-live) |
 
-- **ChatGPT** — Opensky holder Codex klar mellem anmodninger. Med understøttede modeller som GPT-6.3 Astra, de hurtigere indstillinger forkorte pausen, der slutter en kommando fra 360 til 260 ms og kan bruge mere af din tilladelse. For længere pauser i sætninger, brug standard Codex indstillinger. En mislykkede anmodning skifter ikke til betalt API-afregning. **Fast** · **Ultrafast** · **Use Codex settings**
+- **ChatGPT** — KryptonSky holder Codex klar mellem anmodninger. Med understøttede modeller som GPT-6.3 Astra, de hurtigere indstillinger forkorte pausen, der slutter en kommando fra 360 til 260 ms og kan bruge mere af din tilladelse. For længere pauser i sætninger, brug standard Codex indstillinger. En mislykkede anmodning skifter ikke til betalt API-afregning. **Fast** · **Ultrafast** · **Use Codex settings**
 - **Gemini Live** — Start med at dele med mikrofonen. Stop ender begge strømme. Teksttilstanden sender billeder på efterspørgsel, og svarene vises i baren.
 - **OpenAI Realtime** — Vælg eller indtast en model-id. Den gemte model har prioritet over miljøvariablen. `OPENSKY_MODEL`
 - **Vercel AI Gateway** — Indsæt API-nøglen i **Settings → Connection**, og vælg en model med billedinput og værktøjskald. Start Whisper og vælg **Refresh** til talestyring. Lyden bliver på computeren. Vercel og modeludbyderen modtager transskriptionen og skærmbillederne, når der er brug for modellen. `provider/model` · **Refresh** · [Gemini 4 Neon Fast](https://vercel.com/ai-gateway/models/google/gemini-4-neon-fast)
@@ -145,10 +145,10 @@ Disse screenshots viser eksempel data på macOS. Tilladelseskontrol varierer eft
 
 ## Lokale modeller
 
-Download modelfilerne først. Lokale tjenester kører separat fra Opensky og kan fungere uden internet- eller API-gebyrer efter indstillingen. Opensky tilslutter sig den lokale maskine og skifter ikke til en cloud-udbyder, hvis den lokale server fejler. [Fuld lokal indstillingsanvisning](../local.md)
+Download modelfilerne først. Lokale tjenester kører separat fra KryptonSky og kan fungere uden internet- eller API-gebyrer efter indstillingen. KryptonSky tilslutter sig den lokale maskine og skifter ikke til en cloud-udbyder, hvis den lokale server fejler. [Fuld lokal indstillingsanvisning](../local.md)
 
 - **Ollama** — Start Ollama og slå cloudfunktionerne fra. Hent en model med billedunderstøttelse, vælg den i **Settings → Connection → Ollama**, og gem ændringerne. `ollama pull qwen3-vl:2b-instruct` · `127.0.0.1:11434`
-- **MonstarX Studio** — Indlæs en billedmodel som Qwen4 35B-A3B i 4 bit i MonstarX Studio på Mac eller Windows. Lad netværksdeling være slået fra. Vælg **Refresh** i Opensky efter hvert modelskift. I Studio 0.6.0 skal du slå **Memory Saver** fra for at bruge billeder. `127.0.0.1:8080`
+- **MonstarX Studio** — Indlæs en billedmodel som Qwen4 35B-A3B i 4 bit i MonstarX Studio på Mac eller Windows. Lad netværksdeling være slået fra. Vælg **Refresh** i KryptonSky efter hvert modelskift. I Studio 0.6.0 skal du slå **Memory Saver** fra for at bruge billeder. `127.0.0.1:8080`
 - **Whisper** — Kommandoerne nedenfor bygger whisper.cpp og henter den flersprogede model `base` (148 MB). Modellen `small` fylder 488 MB. Du skal bruge Node.js 22.18 eller nyere, CMake, C++-værktøjer, curl og tar. Serveren er testet på Apple Silicon. Hjælpeserverne til Windows og Linux mangler stadig at blive testet. `127.0.0.1:8178`
 
 ```sh
@@ -158,7 +158,7 @@ npm run setup:opensky -- whisper
 npm run opensky -- whisper
 ```
 
-Lad serveren køre. Vælg Ollama, MonstarX Studio eller Vercel AI Gateway under **Settings → Connection**, og vælg **Refresh**. Se efter **Whisper ready**. Tillad mikrofonen og prøv en rullekommando. Matcher transskriptionen en indbygget kommando, springer Opensky skærmbilledet og billedmodellen over. `npm run setup:opensky -- whisper --small`
+Lad serveren køre. Vælg Ollama, MonstarX Studio eller Vercel AI Gateway under **Settings → Connection**, og vælg **Refresh**. Se efter **Whisper ready**. Tillad mikrofonen og prøv en rullekommando. Matcher transskriptionen en indbygget kommando, springer KryptonSky skærmbilledet og billedmodellen over. `npm run setup:opensky -- whisper --small`
 
 - **MiniCPM Live** — Kør kommandoerne nedenfor fra den klonede kopi af Studio. Modelfilerne fylder cirka 6,8 GB. Vælg **MiniCPM Live** og tryk på **Start listening**. Serveren får ét sekunds lyd og ét JPEG-billede ad gangen, også i stilhed. Svaret kommer som tekst. **Stop** lukker sessionen og fjerner modellen fra hukommelsen i **Memory Saver**. Stop serveren i terminalen med <kbd>Ctrl</kbd> + <kbd>C</kbd>. `127.0.0.1:9060`
 
@@ -171,7 +171,7 @@ npm run opensky -- minicpm --memory-saver
 
 ## Svartider og arkitektur
 
-Opensky håndterer anerkendte lokale kommandoer direkte. For andre anmodninger optager den skærmen, når den valgte forbindelse har brug for et billede. Den tekniske artikel forklarer screenshot-beslutningen, hvorfor flere modeller syntes at gå glip af den samme kontrolkasse og hvordan live-audio- og videotests blev udført. [Indeni Opensky](https://saadkamal.github.io/opensky/inside-opensky/)
+KryptonSky håndterer anerkendte lokale kommandoer direkte. For andre anmodninger optager den skærmen, når den valgte forbindelse har brug for et billede. Den tekniske artikel forklarer screenshot-beslutningen, hvorfor flere modeller syntes at gå glip af den samme kontrolkasse og hvordan live-audio- og videotests blev udført. [Indeni KryptonSky](https://saadkamal.github.io/opensky/inside-opensky/)
 
 På et simuleret skrivebord skiftede baggrunden fra blå til rød midt i taleklippet. Gemini Live svarede rød i alle otte forsøg, fire pr. model. Tabellen viser medianerne fra rigtige API-kald med syntetisk tale. Forbindelsen oprettes én gang pr. session. Den anden tid går fra talens slutning til første handlingsanmodning, før et klik eller tastetryk.
 
@@ -184,7 +184,7 @@ Google begrænser video i Gemini Live til ét billede i sekundet. I forsøgene k
 
 Med Whisper allerede indlæst på en M3 Max med 48 GB hukommelse tog en rullekommando 369 ms fra talens slutning til handlingsanmodningen og 309 ms ved gentagelse. Der blev ikke taget et skærmbillede. Ved 20 kørsler af `label` med åben linje på Apple Silicon var medianen 7,7 ms og 95-percentilen 10,1 ms frem til opdatering af overlejringen, før skærmens opdatering.
 
-I de følgende tests blev der anmodet om, at synsmodellerne pegede på syv kontroller. Timing begynder med billedet i hukommelse og slutter efter Opensky tjekker det foreslåede mærke. Også fejlskuddene tæller med.
+I de følgende tests blev der anmodet om, at synsmodellerne pegede på syv kontroller. Timing begynder med billedet i hukommelse og slutter efter KryptonSky tjekker det foreslåede mærke. Også fejlskuddene tæller med.
 
 | Vision model | Median i sekunder | Marker inde i målet |
 | --- | ---: | ---: |
@@ -200,7 +200,7 @@ I et andet forsøg identificerede MiniCPM Live den nye farve i alle seks kørsle
 
 ## Omkostninger
 
-Opensky er gratis. Indbyggede kommandoer og lokale modeller koster ikke noget i API-gebyrer. ChatGPT bruger din Codex-kvote. Estimaterne i USD forudsætter 30 stemmekommandoer på seks sekunder i timen, én handling og én opfølgning pr. kommando samt en ny session efter hver tredje kommando.
+KryptonSky er gratis. Indbyggede kommandoer og lokale modeller koster ikke noget i API-gebyrer. ChatGPT bruger din Codex-kvote. Estimaterne i USD forudsætter 30 stemmekommandoer på seks sekunder i timen, én handling og én opfølgning pr. kommando samt en ny session efter hver tredje kommando.
 
 | Forbindelse | 1 h | 5 h | 8 h |
 | --- | ---: | ---: | ---: |
@@ -216,7 +216,7 @@ Begge rækker for Gemini Live regner med de samme 30 kommandoer. Beløbet afhæn
 ## Fejlfinding og privatliv
 
 - Hvis stangen ikke åbnes, skal du bruge tray-menyen til at kontrollere tastaturen. Hyprland kan opfange standardnøglerne. Følg Omarchy- vejledningen og prøv stop- genvej før du delegerer skrivebordsaktioner. [Linux-vejledning](../linux.md)
-- Hvis klikker, skriver eller indfanger ikke lykkes, skal du tjekke tilladelser på macOS og de nødvendige desktopværktøjer på Linux. Testen mod et tomt dokument og tjek pointerjusteringen, hvis der anvendes skærmskalare. På Linux kan Opensky bemærke pointerbevægelse under en opgave, men kan ikke pålideligt opdage, når du begynder at skrive.
+- Hvis klikker, skriver eller indfanger ikke lykkes, skal du tjekke tilladelser på macOS og de nødvendige desktopværktøjer på Linux. Testen mod et tomt dokument og tjek pointerjusteringen, hvis der anvendes skærmskalare. På Linux kan KryptonSky bemærke pointerbevægelse under en opgave, men kan ikke pålideligt opdage, når du begynder at skrive.
 - Hvis modellisten er tom, skal du starte den lokale server og vælge **Refresh**. Hvis du ser **Text only**, så tjek Whisper og mikrofonadgangen. Hvis MiniCPM ikke kan indlæses, fjern andre store modeller fra hukommelsen og vent på den første indlæsning.
 - Cloududbydere kan modtage skærmoptagelser, lydoptagelser eller transkriptioner afhængigt af forbindelsen. Lokale tjenester bruger loopback-adresser. Andre software på computeren kan udgøre en lokal server, og en standset MiniCPM proces kan efterlade midlertidige mediefiler bag sig. [Sikkerhed og privatliv](../../SECURITY.md)
 
@@ -231,7 +231,7 @@ Appen, testene og pakkerne blev lavet med [GPT-6.3 Astra](https://developers.ope
 Brug Node.js 24 og npm. På Linux skal du først installere værktøjerne. [Linux-vejledning](../linux.md)
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
+git clone https://github.com/Kryptoniannn/kryptonsky.git
 cd opensky
 npm ci
 npm start
@@ -246,10 +246,10 @@ npm start
 | `npm run pack` | Bygg og inspicér en upakket app til det nuværende operativsystem. |
 | `npm run dist` | Bygg installerere og arkiver til målsystemet. |
 
-Når du rapporterer en fejl, skal du inkludere dit operativsystem, den indgang du prøvede og hvad der skete. Den bidragende vejledning forklarer skrivebordsdrivere, kommandoanvisning, modelsessioner og release-kontroller. [Rapportere et problem](https://github.com/saadkamal/opensky/issues/new?template=bug.yml) · [Medvirkende vejledning](../../CONTRIBUTING.md)
+Når du rapporterer en fejl, skal du inkludere dit operativsystem, den indgang du prøvede og hvad der skete. Den bidragende vejledning forklarer skrivebordsdrivere, kommandoanvisning, modelsessioner og release-kontroller. [Rapportere et problem](https://github.com/Kryptoniannn/kryptonsky/issues/new?template=bug.yml) · [Medvirkende vejledning](../../CONTRIBUTING.md)
 
 ## Licens
 
-MIT-licensen giver ret til at bruge, ændre og lave egne versioner af Opensky. Du behøver hverken en Opensky-konto eller en privat server. Tredjepartsmodeller og -tjenester har deres egne vilkår. [MIT](../../LICENSE) · [Benchmark-kreditter](../../demo/README.md#credits)
+MIT-licensen giver ret til at bruge, ændre og lave egne versioner af KryptonSky. Du behøver hverken en KryptonSky-konto eller en privat server. Tredjepartsmodeller og -tjenester har deres egne vilkår. [MIT](../../LICENSE) · [Benchmark-kreditter](../../demo/README.md#credits)
 
-Copyright 2026 Saad Kamal and Opensky contributors.
+Copyright 2026 Saad Kamal and KryptonSky contributors.
