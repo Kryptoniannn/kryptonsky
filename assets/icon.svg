@@ -1,6 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
-<defs><linearGradient id="sky" x2=".8" y2="1"><stop stop-color="#66d7ff"/><stop offset=".55" stop-color="#268bff"/><stop offset="1" stop-color="#3844df"/></linearGradient></defs>
-<rect width="128" height="128" rx="32" fill="url(#sky)"/>
-<path fill="#fff" d="M18 87 65 29q4-5 7 1l37 57-38-24z"/>
-<path fill="#b8ebff" d="m38 95 33-24 23 17-24-6z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#042f20"/>
+      <stop offset="0.55" stop-color="#065f46"/>
+      <stop offset="1" stop-color="#10b981"/>
+    </linearGradient>
+    <radialGradient id="cloud" gradientUnits="userSpaceOnUse" cx="512" cy="430" r="600">
+      <stop offset="0" stop-color="#f0fdf4"/>
+      <stop offset="0.55" stop-color="#a7f3d0"/>
+      <stop offset="0.85" stop-color="#34d399"/>
+      <stop offset="1" stop-color="#10b981"/>
+    </radialGradient>
+    <radialGradient id="core" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#064e3b" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#064e3b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="kg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#064e3b"/>
+      <stop offset="1" stop-color="#032117"/>
+    </linearGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <g transform="translate(0 24)" opacity="0.35" filter="url(#soft)" fill="#02120a">
+    <circle cx="512.0" cy="512.0" r="276.0"/>
+    <circle cx="693.3" cy="574.2" r="154.1"/>
+    <circle cx="587.8" cy="665.2" r="181.9"/>
+    <circle cx="452.2" cy="665.9" r="161.4"/>
+    <circle cx="320.8" cy="595.6" r="137.7"/>
+    <circle cx="327.1" cy="448.6" r="167.8"/>
+    <circle cx="437.9" cy="362.2" r="154.5"/>
+    <circle cx="581.6" cy="332.8" r="158.6"/>
+    <circle cx="696.8" cy="431.2" r="142.0"/>
+  </g>
+  <g fill="url(#cloud)">
+    <circle cx="512.0" cy="512.0" r="276.0"/>
+    <circle cx="693.3" cy="574.2" r="154.1"/>
+    <circle cx="587.8" cy="665.2" r="181.9"/>
+    <circle cx="452.2" cy="665.9" r="161.4"/>
+    <circle cx="320.8" cy="595.6" r="137.7"/>
+    <circle cx="327.1" cy="448.6" r="167.8"/>
+    <circle cx="437.9" cy="362.2" r="154.5"/>
+    <circle cx="581.6" cy="332.8" r="158.6"/>
+    <circle cx="696.8" cy="431.2" r="142.0"/>
+  </g>
+  <ellipse cx="512" cy="512" rx="230" ry="230" fill="url(#core)"/>
+  <text x="512" y="690" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="470" font-weight="700" fill="url(#kg)">K</text>
 </svg>
