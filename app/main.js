@@ -683,7 +683,13 @@ async function openProgram(name) {
 }
 let executing;
 async function act(steps, localOnly = false) {
-  validate(steps);
+  try {
+    validate(steps);
+  } catch (e) {
+    // A rejected step is feedback for the requester, not a reason to end
+    // the session: a live model can correct the action and continue.
+    return "Rejected: " + e.message + " Fix the action and try again.";
+  }
   return runBatch(steps, localOnly);
 }
 // A workflow resolves names as the desktop changes. Keep ownership of the
@@ -898,11 +904,18 @@ async function execute(steps, localOnly, resolveStep) {
         s.text.trim().toLowerCase() === "escape" &&
         globalShortcut.isRegistered("Escape");
       if (sendEscape) globalShortcut.unregister("Escape");
+      let rejected = false;
       try {
         await driver.press(s.text);
+      } catch (e) {
+        rejected = true;
+        result = [result, "Could not press " + s.text + ". " + e.message]
+          .filter(Boolean)
+          .join(" ");
       } finally {
         if (sendEscape && token === epoch && (busy || voice)) watchEscape();
       }
+      if (rejected) break;
     }
     if (a === "type" && driver.gnome && !(await driver.typable(s.text)))
       // Terminals paste from the selection, other apps from the clipboard.
