@@ -319,7 +319,8 @@ function validate(steps) {
     }
     if (a === "press") {
       s.text = normalizeShortcut(s.text);
-      if (!chordOnly.test(s.text)) throw Error("Unsupported shortcut");
+      if (!chordOnly.test(s.text))
+        throw Error("Unsupported shortcut: " + s.text.slice(0, 40));
     }
     if (a === "scroll" && (!Number.isInteger(s.dy) || Math.abs(s.dy) > 3000))
       throw Error("Invalid scroll amount");

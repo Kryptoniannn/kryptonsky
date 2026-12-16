@@ -78,7 +78,7 @@ function chord(value) {
     parts.some((k) => !Object.hasOwn(modifiers, k)) ||
     (!/^[a-z0-9]$/.test(key) && !Object.hasOwn(symbols, key))
   )
-    throw Error("Unsupported shortcut");
+    throw Error("Unsupported shortcut: " + value.slice(0, 40));
   return { mods: parts.map((k) => modifiers[k]), key: symbols[key] || key };
 }
 const apps = {

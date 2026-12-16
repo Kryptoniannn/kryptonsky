@@ -176,7 +176,7 @@ driver.press = (value) => {
         (i < chord.length - 1 && !Object.hasOwn(modifiers, k)),
     )
   )
-    throw Error("Unsupported shortcut");
+    throw Error("Unsupported shortcut: " + value.slice(0, 40));
   let mask = 0;
   const held = [];
   try {
