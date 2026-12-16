@@ -118,6 +118,9 @@ function linux(env = process.env, exec = run) {
     return {
       ...driver,
       launch: (name) => launch(name, gnomeApps),
+      async drag() {
+        throw Error("Drag is not supported on this desktop.");
+      },
       async press(value) {
         const names = normalizeShortcut(value).split("+");
         chord(names.join("+"));
@@ -203,6 +206,9 @@ function linux(env = process.env, exec = run) {
           "12",
           dy > 0 ? "5" : "4",
         ]);
+    },
+    async drag() {
+      throw Error("Drag is not supported on this desktop.");
     },
     async press(value) {
       supported();

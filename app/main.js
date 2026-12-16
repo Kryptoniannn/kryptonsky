@@ -737,7 +737,7 @@ async function execute(steps, localOnly, resolveStep) {
     }
     const a = s.action;
     if (token !== epoch) throw Error("Cancelled");
-    const pointerInput = a.includes("click") || a === "scroll";
+    const pointerInput = a.includes("click") || a === "scroll" || a === "drag";
     let observed;
     if (!["label", "line", "box", "open", "record"].includes(a))
       observed = await check();
@@ -892,6 +892,27 @@ async function execute(steps, localOnly, resolveStep) {
         a === "right_click" ? "right" : "left",
         a === "double_click" ? 2 : 1,
       );
+    }
+    if (a === "drag") {
+      // Draw or select by holding the left button from (x, y) to (x2, y2).
+      const end = {
+        x:
+          bounds.x +
+          Math.min(bounds.width - 1, Math.round((s.x2 * bounds.width) / 1000)),
+        y:
+          bounds.y +
+          Math.min(
+            bounds.height - 1,
+            Math.round((s.y2 * bounds.height) / 1000),
+          ),
+      };
+      await driver.drag(
+        mac || compositor ? last : screen.dipToScreenPoint(last),
+        mac || compositor ? end : screen.dipToScreenPoint(end),
+      );
+      // The intentional drag moved the pointer: make its end the baseline.
+      last = end;
+      observed = await check();
     }
     if (a === "scroll") {
       await check();

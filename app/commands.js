@@ -248,6 +248,7 @@ const actions = [
   "copy_region",
   "record",
   "wait",
+  "drag",
 ];
 const number = { type: "number", minimum: 0, maximum: 1000 };
 const maxSteps = 8;
@@ -270,6 +271,8 @@ const tool = {
             action: { type: "string", enum: actions },
             x: number,
             y: number,
+            x2: number,
+            y2: number,
             w: number,
             h: number,
             text: {
@@ -300,7 +303,7 @@ function validate(steps) {
     throw Error(`Expected 1–${maxSteps} actions`);
   for (const s of steps) {
     if (!s || !actions.includes(s.action)) throw Error("Unsupported action");
-    const { action: a, x, y, w, h } = s;
+    const { action: a, x, y, x2, y2, w, h } = s;
     if (
       ["open", "type", "press", "label"].includes(a) &&
       (typeof s.text !== "string" || !s.text || s.text.length > 5000)
@@ -344,6 +347,14 @@ function validate(steps) {
         y + h > 1000)
     )
       throw Error("Invalid region");
+    if (
+      a === "drag" &&
+      (![x, y, x2, y2].every(
+        (n) => Number.isFinite(n) && n >= 0 && n <= 1000,
+      ) ||
+        (x === x2 && y === y2))
+    )
+      throw Error("Invalid drag: give a start and a different end point");
   }
   return steps;
 }

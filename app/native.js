@@ -93,6 +93,21 @@ function quartz() {
         }
     },
     scroll: (dy) => emit(wheel(null, 0, 1, "int", -dy)),
+    async drag(from, to) {
+      emit(mouse(null, 1, from, 0));
+      try {
+        for (let i = 1; i <= 16; i++) {
+          const p = {
+            x: from.x + ((to.x - from.x) * i) / 16,
+            y: from.y + ((to.y - from.y) * i) / 16,
+          };
+          emit(mouse(null, 6, p, 0));
+          await new Promise((resolve) => setTimeout(resolve, 6));
+        }
+      } finally {
+        emit(mouse(null, 2, to, 0));
+      }
+    },
     key(code, down, mask) {
       const e = keyboard(null, code, down);
       flags(e, mask);
@@ -151,6 +166,23 @@ function windows() {
       }
     },
     scroll: (dy) => mouse(2048, 0, 0, -dy >>> 0, 0),
+    // Left-button drag: down at the start, a smooth path, up at the end. Used
+    // to draw strokes or select ranges in apps without accessibility APIs.
+    async drag(from, to) {
+      move(from.x, from.y);
+      mouse(2, 0, 0, 0, 0);
+      try {
+        for (let i = 1; i <= 16; i++) {
+          move(
+            Math.round(from.x + ((to.x - from.x) * i) / 16),
+            Math.round(from.y + ((to.y - from.y) * i) / 16),
+          );
+          await new Promise((resolve) => setTimeout(resolve, 6));
+        }
+      } finally {
+        mouse(4, 0, 0, 0, 0);
+      }
+    },
     key: (code, down) => key(code, down),
     type(value) {
       for (let i = 0; i < value.length; i++)

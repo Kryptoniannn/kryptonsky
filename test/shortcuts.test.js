@@ -126,6 +126,25 @@ test("model shortcuts are checked before any step in the batch runs", () => {
     chord(text);
   }
 });
+test("drag needs a start and a different end inside the screen", () => {
+  const [step] = validate([
+    { action: "drag", x: 100, y: 200, x2: 300, y2: 400 },
+  ]);
+  assert.equal(step.action, "drag");
+  for (const bad of [
+    { action: "drag", x: 100, y: 200 },
+    { action: "drag", x: 100, y: 200, x2: 300 },
+    { action: "drag", x: 100, y: 200, x2: 100, y2: 200 },
+    { action: "drag", x: 100, y: 200, x2: 1001, y2: 400 },
+    { action: "drag", x: -1, y: 200, x2: 300, y2: 400 },
+  ])
+    assert.throws(
+      () => validate([bad]),
+      /Invalid (?:drag|position)/,
+      JSON.stringify(bad),
+    );
+});
+
 test("normalizeShortcut maps common aliases onto keys every driver supports", () => {
   for (const [value, expected] of [
     ["control+return", "ctrl+enter"],
